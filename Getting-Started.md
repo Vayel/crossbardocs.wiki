@@ -12,8 +12,8 @@ The installation process depends on the system you're using.
 Please see the relevant installation guide for
 
 * [[Windows|Installation on Windows]]
-* Mac OSX
-* Linux
-* *BSD
+* [[OSX|Installation on OSX]]
+* [[Linux|Installation on Linux]]
+* [[FreeBSD|Installation on FreeBSD]]
 
  
