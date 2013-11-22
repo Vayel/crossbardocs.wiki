@@ -27,7 +27,7 @@ Note that for Oracle you will need Oracle database drivers installed also.
 
 # Crossbar.io
 
-Make sure you have `C:\Python27\Scripts` on your `PATH`, open a Windows command shell and then install **Crossbar.io** by doing:
+Make sure you have `C:\Python27\Scripts` on your `PATH`, open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
 
     easy_install crossbar
 
