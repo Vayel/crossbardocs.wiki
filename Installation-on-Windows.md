@@ -37,4 +37,6 @@ This should install **Crossbar.io** from the Python Package Index and all non-bi
 
 Open a Windows command shell and start the **Crossbar.io** server:
 
-    crossbar -m server
+    crossbar start
+
+and open `http://127.0.0.1:8080` in your browser.
