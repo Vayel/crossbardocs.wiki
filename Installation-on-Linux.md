@@ -1,6 +1,7 @@
 # Self-hosted system
 _Please help write this section_.
 
+<!--
 # Webhosted system at Webfaction
 
 These are **INCOMPLETE** notes on my installation on a CentOS 6.4 system hosted by Webfaction.
@@ -16,3 +17,4 @@ These are **INCOMPLETE** notes on my installation on a CentOS 6.4 system hosted 
 1. _Pending: Edit the configuration file in <venv>/bin/cbdata/web. Change in particular the port number from 9090 to <port>_
 
 To be continued.
+-->
