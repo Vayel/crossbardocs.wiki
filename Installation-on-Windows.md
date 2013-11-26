@@ -7,10 +7,11 @@ The binaries are setting up the latest Python 2.7 32-bit (which we recommend for
 Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip), and then install the following **required packages**:
 
 1. [Python](http://www.python.org/)
-2. [Twisted](http://www.twistedmatrix.com/)
-3. [setuptools](https://pypi.python.org/pypi/setuptools/)
-4. [pyOpenSSL](https://pypi.python.org/pypi/pyOpenSSL/0.13.1)
-5. [pycrypto](https://pypi.python.org/pypi/pycrypto)
+2. [zope.interface](https://pypi.python.org/pypi/zope.interface/4.0.5)
+3. [Twisted](http://www.twistedmatrix.com/)
+4. [setuptools](https://pypi.python.org/pypi/setuptools/)
+5. [pyOpenSSL](https://pypi.python.org/pypi/pyOpenSSL/0.13.1)
+6. [pycrypto](https://pypi.python.org/pypi/pycrypto)
 
 **Optionally**, for higher performance, install:
 
