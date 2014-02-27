@@ -78,3 +78,94 @@ You should see output like this
 oberstet@vbox-ubuntu1310:~/test1$ nodejs gettime.js 
 Current time: 2014-02-27T11:43:23Z
 ```
+
+### Disable Demo Component
+
+Delete the following lines from `~/test1/.cbdata/config.json`
+
+```javascript
+"classes": [
+    "crossbar.demo.TimeService"
+]
+```
+
+### Backend Component
+
+Create a test script `~/test1/timeservice.js`
+
+```javascript
+var autobahn = require('autobahn');
+
+var connection = new autobahn.Connection({
+   url: 'ws://127.0.0.1:9000/',
+   realm: 'realm1'}
+);
+
+connection.onopen = function (session) {
+
+   function utcnow() {
+      console.log("Someone is calling me;)");
+      now = new Date();
+      return now.toISOString();
+   }
+
+   session.register('com.timeservice.now', utcnow).then(
+      function (registration) {
+         console.log("Procedure registered:", registration.id);
+      },
+      function (error) {
+         console.log("Registration failed:", error);
+      }
+   );
+};
+
+connection.open();
+```
+
+### Run demo
+
+Start Crossbar.io in a first terminal
+
+```
+crossbar start
+```
+
+and run the script in a second terminal
+
+```
+nodejs timeservice.js
+```
+
+You should see output like this
+
+```
+### Run demo
+
+Start Crossbar.io in a first terminal
+
+```
+crossbar start
+```
+
+and run the script in a second terminal
+
+```
+nodejs gettime.js
+```
+
+You should see output like this
+
+```
+oberstet@vbox-ubuntu1310:~/test1$ nodejs timeservice.js 
+Procedure registered: 2943169627316209
+```
+
+Open a third terminal and run
+
+```
+nodejs gettime.js
+```
+
+You should see similar output as before, but this time the procedure called is running from our JavaScript timeservice component.
+
+
