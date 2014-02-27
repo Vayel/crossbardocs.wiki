@@ -35,6 +35,8 @@ class TimeService(ApplicationSession):
 
 Lots of more demo application components can be found [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
 
+## Prepare
+
 Prepare a new project directory
 
 ```
