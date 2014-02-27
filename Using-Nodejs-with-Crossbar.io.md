@@ -1,21 +1,28 @@
 1. Create project directory
 
-    mkdir ~/test1
-    cd ~/test1
+```
+mkdir ~/test1
+cd ~/test1
+```
 
 2. Initialize a new Crossbar.io node
 
-    crossbar init
+```
+crossbar init
+```
 
 > This will create a demo configuration which will start two demo application components in the node.
    
 3. Install Nodejs
 
-    sudo apt-get install nodejs npm
-
+```
+sudo apt-get install nodejs npm
+```
 4. Install AutobahnJS
 
-    npm install autobahn
+```
+npm install autobahn
+```
 
 5. Create a test script `~/test1/gettime.js`
 
@@ -46,8 +53,12 @@ connection.open();
 
 6. Start Crossbar.io in a first terminal
 
-   crossbar start
+```
+crossbar start
+```
 
 7. And run the script in a second terminal
 
-    nodejs gettime.js
+```
+nodejs gettime.js
+```
