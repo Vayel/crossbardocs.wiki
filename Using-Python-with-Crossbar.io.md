@@ -33,6 +33,8 @@ class TimeService(ApplicationSession):
       self.register(utcnow, 'com.timeservice.now')
 ```
 
+Lots of more demo application components can be found [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
+
 Prepare a new project directory
 
 ```
