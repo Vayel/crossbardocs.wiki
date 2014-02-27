@@ -71,3 +71,10 @@ and run the script in a second terminal
 ```
 nodejs gettime.js
 ```
+
+You should see output like this
+
+```
+oberstet@vbox-ubuntu1310:~/test1$ nodejs gettime.js 
+Current time: 2014-02-27T11:43:23Z
+```
