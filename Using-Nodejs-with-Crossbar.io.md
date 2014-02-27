@@ -139,23 +139,6 @@ nodejs timeservice.js
 You should see output like this
 
 ```
-### Run demo
-
-Start Crossbar.io in a first terminal
-
-```
-crossbar start
-```
-
-and run the script in a second terminal
-
-```
-nodejs gettime.js
-```
-
-You should see output like this
-
-```
 oberstet@vbox-ubuntu1310:~/test1$ nodejs timeservice.js 
 Procedure registered: 2943169627316209
 ```
