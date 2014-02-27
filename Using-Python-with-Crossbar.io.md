@@ -50,6 +50,119 @@ cd ~/test1
 crossbar start
 ```
 
+## Router with Application Session
+
+To start a router with an embedded application session that runs the application component:
+
+```javascript
+{
+   "processes": [
+      {
+         "type": "router",
+         "options": {
+            "classpaths": ["/home/oberstet/tmp"]
+         },
+         "realms": {
+            "realm1": {
+               "roles": {
+                  "com.example.anonymous": {
+                     "authentication": null,
+                     "grants": {
+                        "create": true,
+                        "join": true,
+                        "access": {
+                           "*": {
+                              "publish": true,
+                              "subscribe": true,
+                              "call": true,
+                              "register": true
+                           }
+                        }
+                     }
+                  }
+               },
+               "classes": [
+                  "timeservice.TimeService"
+               ]
+            }
+         },
+         "transports": [
+            {
+               "type": "websocket",
+               "endpoint": "tcp:9000",
+               "url": "ws://localhost:9000"
+            }
+         ]
+      }
+   ]
+}
+```
+
+This will run a WAMP router for frontends to connect, and run an embedded WAMP session with the application component directly connected to the router.
+
+
+## Router and Application Process
+
+To start a router together with a separate worker process that hosts the application components:
+
+```javascript
+{
+   "processes": [
+      {
+         "type": "router",
+         "realms": {
+            "realm1": {
+               "roles": {
+                  "com.example.anonymous": {
+                     "authentication": null,
+                     "grants": {
+                        "create": true,
+                        "join": true,
+                        "access": {
+                           "*": {
+                              "publish": true,
+                              "subscribe": true,
+                              "call": true,
+                              "register": true
+                           }
+                        }
+                     }
+                  }
+               }
+            }
+         },
+         "transports": [
+            {
+               "type": "websocket",
+               "endpoint": "tcp:9000",
+               "url": "ws://localhost:9000"
+            },
+            {
+               "type": "websocket",
+               "endpoint": "unix:/tmp/mysocket",
+               "url": "ws://localhost"
+            }
+         ]
+      },
+      {
+         "type": "component.python",
+         "options": {
+            "classpaths": ["/home/oberstet/tmp"]
+         },
+         "class": "timeservice.TimeService",
+         "router": {
+            "type": "websocket",
+            "endpoint": "unix:/tmp/mysocket",
+            "url": "ws://localhost",
+            "realm": "realm1"
+         }
+      }
+   ]
+}
+```
+
+The application component will connect over Unix domain socket to the WAMP router. The router will serve standard TCP in addition.
+
 ## Router and Application Nodes
 
 Lets start a Crossbar.io node with a router that listens on two transports, TCP and Unix domain sockets:
@@ -120,114 +233,3 @@ Starting a second Crossbar.io node which will host an application component:
 ```
 
 This node will run a single application host process with our application component. The process will connect over Unix domain sockets to our first node running the router.
-
-## Router and Application Process
-
-To start a router together with a worker process that hosts the application components:
-
-```javascript
-{
-   "processes": [
-      {
-         "type": "router",
-         "realms": {
-            "realm1": {
-               "roles": {
-                  "com.example.anonymous": {
-                     "authentication": null,
-                     "grants": {
-                        "create": true,
-                        "join": true,
-                        "access": {
-                           "*": {
-                              "publish": true,
-                              "subscribe": true,
-                              "call": true,
-                              "register": true
-                           }
-                        }
-                     }
-                  }
-               }
-            }
-         },
-         "transports": [
-            {
-               "type": "websocket",
-               "endpoint": "tcp:9000",
-               "url": "ws://localhost:9000"
-            },
-            {
-               "type": "websocket",
-               "endpoint": "unix:/tmp/mysocket",
-               "url": "ws://localhost"
-            }
-         ]
-      },
-      {
-         "type": "component.python",
-         "options": {
-            "classpaths": ["/home/oberstet/tmp"]
-         },
-         "class": "timeservice.TimeService",
-         "router": {
-            "type": "websocket",
-            "endpoint": "unix:/tmp/mysocket",
-            "url": "ws://localhost",
-            "realm": "realm1"
-         }
-      }
-   ]
-}
-```
-
-The application component will connect over Unix domain socket to the WAMP router. The router will serve standard TCP in addition.
-
-
-## Router with Application Session
-
-To start a router with an embedded application session that runs the application component:
-
-```javascript
-{
-   "processes": [
-      {
-         "type": "router",
-         "options": {
-            "classpaths": ["/home/oberstet/tmp"]
-         },
-         "realms": {
-            "realm1": {
-               "roles": {
-                  "com.example.anonymous": {
-                     "authentication": null,
-                     "grants": {
-                        "create": true,
-                        "join": true,
-                        "access": {
-                           "*": {
-                              "publish": true,
-                              "subscribe": true,
-                              "call": true,
-                              "register": true
-                           }
-                        }
-                     }
-                  }
-               },
-               "classes": [
-                  "timeservice.TimeService"
-               ]
-            }
-         },
-         "transports": [
-            {
-               "type": "websocket",
-               "endpoint": "tcp:9000",
-               "url": "ws://localhost:9000"
-            }
-         ]
-      }
-   ]
-}
-```
