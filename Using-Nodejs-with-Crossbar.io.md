@@ -167,4 +167,17 @@ nodejs gettime.js
 
 You should see similar output as before, but this time the procedure called is running from our JavaScript timeservice component.
 
+## Running Nodesjs components under Crossbar.io
+
+In above examples, we started the Nodejs application components manually from the command line. Crossbar.io can automatically start at system boot time. When a Crossbar.io node starts, application components can be started automatically in background worker processes.
+
+With Nodejs application components, configuration looks like
+
+```javascript
+{
+   "type": "component.program",
+   "command": "nodejs myapp.js --url ws://localohost:8080 --realm com.example.realm1"
+}
+```
+
 
