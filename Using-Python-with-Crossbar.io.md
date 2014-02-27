@@ -60,7 +60,7 @@ To start a router with an embedded application session that runs the application
       {
          "type": "router",
          "options": {
-            "classpaths": ["/home/oberstet/tmp"]
+            "classpaths": ["."]
          },
          "realms": {
             "realm1": {
@@ -147,7 +147,7 @@ To start a router together with a separate worker process that hosts the applica
       {
          "type": "component.python",
          "options": {
-            "classpaths": ["/home/oberstet/tmp"]
+            "classpaths": ["."]
          },
          "class": "timeservice.TimeService",
          "router": {
