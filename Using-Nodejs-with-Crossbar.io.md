@@ -167,6 +167,10 @@ nodejs gettime.js
 
 You should see similar output as before, but this time the procedure called is running from our JavaScript timeservice component.
 
+## More examples
+
+Lots of more demo application components can be found [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
+
 ## Running Nodesjs components under Crossbar.io
 
 In above examples, we started the Nodejs application components manually from the command line. Crossbar.io can automatically start at system boot time. When a Crossbar.io node starts, application components can be started automatically in background worker processes.
