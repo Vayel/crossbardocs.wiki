@@ -4,14 +4,16 @@ Throughout this guide, we will explore the different options for running the fol
 import datetime
 from autobahn.twisted.wamp import ApplicationSession
 
-
 class TimeService(ApplicationSession):
 
+   def __init__(self, realm):
+      ApplicationSession.__init__(self)
+      self._realm = realm
+
    def onConnect(self):
-      self.join("realm1")
+      self.join(self._realm)
 
    def onJoin(self, details):
-
       def utcnow():
          now = datetime.datetime.utcnow()
          return now.strftime("%Y-%m-%dT%H:%M:%SZ")
