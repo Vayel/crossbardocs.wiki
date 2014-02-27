@@ -1,6 +1,8 @@
-[**Crossbar**.io](http://crossbar.io/) allows to integrate application components running inside [Nodejs](http://nodejs.org/) into a WAMP based system. Application components use [**Autobahn**|JS](https://github.com/tavendo/AutobahnJS) to connect to **Crossbar**.io - the same library and API that developers use to connect frontends running in browsers via WAMP.
+[**Crossbar**.io](http://crossbar.io/) allows to integrate application components running inside [Nodejs](http://nodejs.org/) into a WAMP based system.
 
-The following is a step-by-step guide that shows how to run Nodejs-based application components in a Crossbar.io connected system.
+Application components use [**Autobahn**|JS](https://github.com/tavendo/AutobahnJS) to connect to **Crossbar**.io - the same library and API that developers use to connect frontends running in browsers via WAMP.
+
+The following is a step-by-step guide that shows how to run Nodejs-based application components in a **Crossbar**.io connected system.
 
 ## Consuming a time service
 
