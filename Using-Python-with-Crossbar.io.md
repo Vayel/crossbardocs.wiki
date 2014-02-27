@@ -92,7 +92,62 @@ This node will run a single application host process with our application compon
 
 ## Router and Application Process
 
-Write me.
+```javascript
+{
+   "processes": [
+      {
+         "type": "router",
+         "realms": {
+            "realm1": {
+               "roles": {
+                  "com.example.anonymous": {
+                     "authentication": null,
+                     "grants": {
+                        "create": true,
+                        "join": true,
+                        "access": {
+                           "*": {
+                              "publish": true,
+                              "subscribe": true,
+                              "call": true,
+                              "register": true
+                           }
+                        }
+                     }
+                  }
+               }
+            }
+         },
+         "transports": [
+            {
+               "type": "websocket",
+               "endpoint": "tcp:9000",
+               "url": "ws://localhost:9000"
+            },
+            {
+               "type": "websocket",
+               "endpoint": "unix:/tmp/mysocket",
+               "url": "ws://localhost"
+            }
+         ]
+      },
+      {
+         "type": "component.python",
+         "options": {
+            "classpaths": ["/home/oberstet/tmp"]
+         },
+         "class": "timeservice.TimeService",
+         "router": {
+            "type": "websocket",
+            "endpoint": "unix:/tmp/mysocket",
+            "url": "ws://localhost",
+            "realm": "realm1"
+         }
+      }
+   ]
+}
+```
+
 
 ## Router with Application Session
 
