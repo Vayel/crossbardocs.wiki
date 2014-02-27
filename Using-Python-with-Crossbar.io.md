@@ -153,4 +153,46 @@ This node will run a single application host process with our application compon
 
 ## Router with Application Session
 
-Write me.
+```javascript
+{
+   "processes": [
+      {
+         "type": "router",
+         "options": {
+            "classpaths": ["/home/oberstet/tmp"]
+         },
+         "realms": {
+            "realm1": {
+               "roles": {
+                  "com.example.anonymous": {
+                     "authentication": null,
+                     "grants": {
+                        "create": true,
+                        "join": true,
+                        "access": {
+                           "*": {
+                              "publish": true,
+                              "subscribe": true,
+                              "call": true,
+                              "register": true
+                           }
+                        }
+                     }
+                  }
+               },
+               "classes": [
+                  "timeservice.TimeService"
+               ]
+            }
+         },
+         "transports": [
+            {
+               "type": "websocket",
+               "endpoint": "tcp:9000",
+               "url": "ws://localhost:9000"
+            }
+         ]
+      }
+   ]
+}
+```
