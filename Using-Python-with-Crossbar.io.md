@@ -1,4 +1,25 @@
-Write me.
+Throughout this guide, we will explore the different options for running the following application component with Crossbar.io.
+
+```python
+import datetime
+from autobahn.twisted.wamp import ApplicationSession
+
+
+class TimeService(ApplicationSession):
+
+   def onConnect(self):
+      self.join("realm1")
+
+   def onJoin(self, details):
+
+      def utcnow():
+         now = datetime.datetime.utcnow()
+         return now.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+      self.register(utcnow, 'com.timeservice.now')
+```
+
+## Router and Application Nodes
 
 Lets start a Crossbar.io node with a router that listens on two transports, TCP and Unix domain sockets:
 
@@ -69,21 +90,10 @@ Starting a second Crossbar.io node which will host an application component:
 
 This node will run a single application host process with our application component. The process will connect over Unix domain sockets to our first node running the router.
 
-```python
-import datetime
-from autobahn.twisted.wamp import ApplicationSession
+## Router and Application Process
 
+Write me.
 
-class TimeService(ApplicationSession):
+## Router with Application Session
 
-   def onConnect(self):
-      self.join("realm1")
-
-   def onJoin(self, details):
-
-      def utcnow():
-         now = datetime.datetime.utcnow()
-         return now.strftime("%Y-%m-%dT%H:%M:%SZ")
-
-      self.register(utcnow, 'com.timeservice.now')
-```
+Write me.
