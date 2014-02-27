@@ -1,9 +1,3 @@
-Welcome to the crossbar wiki!
+Welcome to [**Crossbar**.io](http://crossbar.io).
 
-Currently available information:
-
-[[Getting started with Crossbar.io|Getting Started]]
-
-Want to try out what Crossbar.io can do? [Install the demos](https://github.com/crossbario/crossbardemo)
-
-It's wiki, so please fix & extend!
+* [[Using Python with Crossbar.io|Getting Started]]
