@@ -235,3 +235,7 @@ Starting a second Crossbar.io node which will host an application component:
 ```
 
 This node will run a single application host process with our application component. The process will connect over Unix domain sockets to our first node running the router.
+
+## More examples
+
+Lots of more demo application components can be found [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
