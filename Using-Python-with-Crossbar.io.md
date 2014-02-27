@@ -37,7 +37,12 @@ crossbar init
 
 and save the above Python component into a file `~/test1/timeservice.py`.
 
-For each experiment below, paste the contents for the listed **Crossbar**.io into the file `~/test1/.cbdata/config.json`.
+For each experiment below, paste the contents for the listed **Crossbar**.io into the file `~/test1/.cbdata/config.json` and start the node
+
+```
+cd ~/test1
+crossbar start
+```
 
 ## Router and Application Nodes
 
