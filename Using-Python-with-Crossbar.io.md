@@ -56,7 +56,7 @@ crossbar start
 
 ## Router with Application Session
 
-To start a router with an embedded application session that runs the application component:
+To start a router with an embedded application session that runs the application component, start a **Crossbar**.io node with the following configuration:
 
 ```javascript
 {
@@ -107,7 +107,7 @@ This will run a WAMP router for frontends to connect, and run an embedded WAMP s
 
 ## Router and Application Process
 
-To start a router together with a separate worker process that hosts the application components:
+To start a router together with a separate worker process that hosts the application components, start a **Crossbar**.io node with the following configuration:
 
 ```javascript
 {
@@ -165,11 +165,11 @@ To start a router together with a separate worker process that hosts the applica
 }
 ```
 
-The application component will connect over Unix domain socket to the WAMP router. The router will serve standard TCP in addition.
+The application component will run in a separate process that connects over Unix domain socket to the WAMP router. The router will serve standard TCP in addition.
 
 ## Router and Application Nodes
 
-Lets start a Crossbar.io node with a router that listens on two transports, TCP and Unix domain sockets:
+Lets start a **Crossbar**.io node with a router that listens on two transports, TCP and Unix domain sockets:
 
 ```javascript
 {
@@ -214,7 +214,7 @@ Lets start a Crossbar.io node with a router that listens on two transports, TCP 
 }
 ```
 
-Starting a second Crossbar.io node which will host an application component:
+Starting a second **Crossbar**.io node which will host an application component:
 
 ```javascript
 {
@@ -237,6 +237,11 @@ Starting a second Crossbar.io node which will host an application component:
 ```
 
 This node will run a single application host process with our application component. The process will connect over Unix domain sockets to our first node running the router.
+
+Running application components in multiple processes will allow to make use of multi-core hardware.
+
+The configuration of the application component could be easily changed to using TCP to connect to the router. That would work for local TCP loopback, but also remotely from a different host.
+
 
 ## More examples
 
