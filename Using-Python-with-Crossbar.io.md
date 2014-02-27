@@ -27,6 +27,18 @@ class TimeService(ApplicationSession):
       self.register(utcnow, 'com.timeservice.now')
 ```
 
+Prepare a new project directory
+
+```
+mkdir ~/test1
+cd test1
+crossbar init
+```
+
+and save the above Python component into a file `~/test1/timeservice.py`.
+
+For each experiment below, paste the contents for the listed **Crossbar**.io into the file `~/test1/.cbdata/config.json`.
+
 ## Router and Application Nodes
 
 Lets start a Crossbar.io node with a router that listens on two transports, TCP and Unix domain sockets:
