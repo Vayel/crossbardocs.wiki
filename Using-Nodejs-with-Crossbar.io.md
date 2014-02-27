@@ -1,4 +1,8 @@
-## Run a component
+Crossbar.io allows to integrate application components running inside Nodejs in a WAMP based system. Application components use AutobahnJS to connect to Crossbar.io - the same library and API that developers use to connect frontends running in browsers via WAMP.
+
+The following is a step-by-step guide that shows how to run Nodejs-based application components in Crossbar.io connected system.
+
+## Consuming a time service
 
 ### Prepare
 
@@ -78,6 +82,8 @@ You should see output like this
 oberstet@vbox-ubuntu1310:~/test1$ nodejs gettime.js 
 Current time: 2014-02-27T11:43:23Z
 ```
+
+## Providing a time service
 
 ### Disable Demo Component
 
