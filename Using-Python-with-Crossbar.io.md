@@ -1,19 +1,25 @@
-Throughout this guide, we will explore the different options for running the following application component with Crossbar.io.
+Throughout this guide, we will explore the different options for running the following application component with **Crossbar**.io.
 
 ```python
 import datetime
 from autobahn.twisted.wamp import ApplicationSession
 
+
 class TimeService(ApplicationSession):
 
    def __init__(self, realm):
+
       ApplicationSession.__init__(self)
       self._realm = realm
 
+
    def onConnect(self):
+
       self.join(self._realm)
 
+
    def onJoin(self, details):
+
       def utcnow():
          now = datetime.datetime.utcnow()
          return now.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -94,6 +100,8 @@ This node will run a single application host process with our application compon
 
 ## Router and Application Process
 
+To start a router together with a worker process that hosts the application components:
+
 ```javascript
 {
    "processes": [
@@ -150,8 +158,12 @@ This node will run a single application host process with our application compon
 }
 ```
 
+The application component will connect over Unix domain socket to the WAMP router. The router will serve standard TCP in addition.
+
 
 ## Router with Application Session
+
+To start a router with an embedded application session that runs the application component:
 
 ```javascript
 {
