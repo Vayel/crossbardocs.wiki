@@ -1,8 +1,12 @@
-Crossbar.io allows to integrate application components running inside Nodejs in a WAMP based system. Application components use AutobahnJS to connect to Crossbar.io - the same library and API that developers use to connect frontends running in browsers via WAMP.
+Crossbar.io allows to integrate application components running inside [Nodejs](http://nodejs.org/) into a WAMP based system. Application components use [AutobahnJS](https://github.com/tavendo/AutobahnJS) to connect to Crossbar.io - the same library and API that developers use to connect frontends running in browsers via WAMP.
 
-The following is a step-by-step guide that shows how to run Nodejs-based application components in Crossbar.io connected system.
+The following is a step-by-step guide that shows how to run Nodejs-based application components in a Crossbar.io connected system.
 
 ## Consuming a time service
+
+Crossbar.io in the default configuration for development will automatically run a couple of demo application components. One of those is a demo time service that provides a single procedure to retrieve the current time.
+
+We will show how to call a time service procedure from a Nodejs script. In the following section, we show how to implement the procedure in a Nodejs script.
 
 ### Prepare
 
@@ -19,7 +23,7 @@ and initialize a new Crossbar.io node
 crossbar init
 ```
 
-> This will create a demo configuration which will start two demo application components in the node.
+> This will create a demo configuration which will start some demo application components in the node.
    
 Install Nodejs
 
@@ -83,15 +87,21 @@ oberstet@vbox-ubuntu1310:~/test1$ nodejs gettime.js
 Current time: 2014-02-27T11:43:23Z
 ```
 
+We have just run a WAMP application component which called a remote procedure on another WAMP application component. Besides this *Caller* role, an application component can also act as a *Callee*, *Publisher* and *Subscriber*. You can find examples of all these [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
+
 ## Providing a time service
+
+A second example will show how to replace the builtin time service application component with our own, written in JavaScript under Nodejs.
 
 ### Disable Demo Component
 
-Delete the following lines from `~/test1/.cbdata/config.json`
+Since we want to provide our own implementation of the time service component, we first need to disable the application component that comes built into Crossbar.io.
+
+Delete the following line from `~/test1/.cbdata/config.json`
 
 ```javascript
 "classes": [
-    "crossbar.demo.TimeService"
+    "crossbar.demo.TimeService"   <= DELETE THIS LINE
 ]
 ```
 
