@@ -1,6 +1,8 @@
 > Caution: **Crossbar**.io is currently under major refactoring, migrating to [WAMP v2](https://github.com/tavendo/WAMP/tree/master/spec). Functionality is only partially migrated (e.g. database connectors are still missing), and **Crossbar**.io is currently only tested on Linux.
 > 
 
+## Installation
+
 To install **Crossbar**.io:
 
 	pip install crossbar
@@ -8,12 +10,16 @@ To install **Crossbar**.io:
 This will install the `crossbar` command. To get help on **Crossbar**.io, type:
 
 	crossbar --help
- 
+
+## Initializing a node
+
 **Crossbar**.io runs from a node data directory, which you can initialize
 
 	crossbar init --cbdata ./test1
 
 This will create a `test1` data directory, together with a configuration file `test1/config.json` (see below).
+
+## Starting a node
 
 To start your **Crossbar**.io node:
 
@@ -42,6 +48,8 @@ To start your **Crossbar**.io node:
 	2014-02-25 18:45:47+0100 [-] Worker 9054: Class 'crossbar.demo.TickService' started in realm 'realm1'
 	...
 
+## Testing
+
 The demo configuration of **Crossbar**.io will automatically start two demo application components, which you can test from the JavaScript frontends:
 
   * [Timeservice Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/rpc/timeservice/frontend.html)
@@ -50,6 +58,8 @@ The demo configuration of **Crossbar**.io will automatically start two demo appl
 The demo configuration file `test1/config.json` created starts a WAMP router with two transports (TCP + Unix domain sockets).
 
 It will also start the `crossbar.demo.TimeService` application component embedded in the router, and start the `crossbar.demo.TickService` application component in a separate worker, connected to the router via Unix domain sockets.
+
+## More Examples
 
 You can run any of the application components from [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
 
