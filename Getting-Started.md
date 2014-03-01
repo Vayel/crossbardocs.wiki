@@ -3,6 +3,8 @@
 
 ## Installation
 
+As a prerequisite, wou will need to have [Python 2](http://python.org/) and [pip](http://www.pip-installer.org/en/latest/installing.html) installed.
+
 To install **Crossbar**.io:
 
 	pip install crossbar
