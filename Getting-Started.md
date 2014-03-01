@@ -13,6 +13,10 @@ This will install the `crossbar` command. To get help on **Crossbar**.io, type:
 
 	crossbar --help
 
+To upgrade **Crossbar**.io from a previous version:
+
+	pip install --upgrade crossbar
+
 ## Initializing a node
 
 **Crossbar**.io runs from a node data directory, which you can initialize
