@@ -10,7 +10,7 @@ Crossbar.io can authenticate WAMP/WebSocket connections in a fully WebSocket bas
 
 All web pages using authenticated WAMP/WebSocket connections can be hosted fully statically. No dynamic Web endpoint is involved. Also, no client side local storage apart from a cookie is utilized.
 
-To enable Mozilla Persona based authentication on a WebSocket transport:
+**To enable Mozilla Persona based authentication on a WebSocket transport:**
 
 ```javascript
 {
@@ -24,7 +24,7 @@ To enable Mozilla Persona based authentication on a WebSocket transport:
 }
 ```
 
-This will enable Cookie tracking and Mozilla Persona.
+This will enable both Cookie tracking and Mozilla Persona.
 
 > Note: You can activate Mozilla Persona without Cookie tracking. But user will then need to login each and every time via Mozilla Persona, since no Cookie is set to track the authentication.
 
