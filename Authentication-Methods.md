@@ -1,4 +1,4 @@
-Crossbar.io supports authentication via:
+**Crossbar**.io supports authentication via:
 
  1. Mozilla Persona
  2. Client TLS Certificates
@@ -6,7 +6,9 @@ Crossbar.io supports authentication via:
 
 ## Mozilla Persona
 
-Crossbar.io can authenticate WAMP/WebSocket connections in a fully WebSocket based authentication procedure using Cookies and Mozilla Persona.
+To quote Mozilla, "[Persona](http://www.mozilla.org/en-US/persona/) allows you to sign in to sites using any of your existing email addresses; and if you use Yahoo! or Gmail for email, you will be able to sign in without having to create a new password."
+
+And **Crossbar**.io can authenticate WAMP/WebSocket connections in a fully WebSocket based authentication procedure using Cookies and [Mozilla Persona](http://www.mozilla.org/en-US/persona/).
 
 All web pages using authenticated WAMP/WebSocket connections can be hosted fully statically. No dynamic Web endpoint is involved. Also, no client side local storage apart from a cookie is utilized.
 
@@ -50,6 +52,6 @@ The Cookie tracking also has some options:
 }
 ```
 
-* `name` is the field name where Crossbar will store it's (random) tracking ID within the Cookie set. The default is `"cbtid"`.
+* `name` is the field name where **Crossbar**.io will store it's (random) tracking ID within the Cookie set. The default is `"cbtid"`.
 * `length` is the length of the value for the tracking ID. The default is 24 (which amounts to 144 bits of randomness). The default should be large enough to reduce the collision probability to essentially zero.
 * `max_age` is the maximum Cookie lifetime in seconds. The default is (approximately) 1 year.
