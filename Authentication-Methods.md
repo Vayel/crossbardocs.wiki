@@ -1,4 +1,10 @@
-# Mozilla Persona
+Crossbar.io supports authentication via:
+
+ 1. Mozilla Persona
+ 2. Client TLS Certificates
+ 3. WAMP Challenge-Response
+
+## Mozilla Persona
 
 Crossbar.io can authenticate WAMP/WebSocket connections in a fully WebSocket based authentication procedure using Cookies and Mozilla Persona.
 
