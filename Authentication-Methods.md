@@ -74,3 +74,4 @@ var connection = new autobahn.Connection({
    onchallenge: onchallenge
 });
 ```
+You can find a complete example [here](https://github.com/crossbario/crossbar/tree/master/example/persona).
