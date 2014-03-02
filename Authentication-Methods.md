@@ -56,3 +56,21 @@ The Cookie tracking also has some options:
 * `name` is the field name where **Crossbar**.io will store it's (random) tracking ID within the Cookie set. The default is `"cbtid"`.
 * `length` is the length of the value for the tracking ID. The default is 24 (which amounts to 144 bits of randomness). The default should be large enough to reduce the collision probability to essentially zero.
 * `max_age` is the maximum Cookie lifetime in seconds. The default is (approximately) 1 year.
+
+To use Persona based authentication in **Autobahn**|JS, set a challenge handlers that processes Mozilla Persona challenges:
+
+```javascript
+function onchallenge (session, method, extra) {
+   if (method === "mozilla-persona") {
+      return autobahn.auth_persona(session, currentUser);
+   } else {
+      console.log("don't know how to authentication using " + method);
+   }
+}
+
+var connection = new autobahn.Connection({
+   url: 'ws://127.0.0.1:8080/ws',
+   realm: 'realm1',
+   onchallenge: onchallenge
+});
+```
