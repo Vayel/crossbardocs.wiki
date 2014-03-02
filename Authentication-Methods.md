@@ -10,33 +10,46 @@ Crossbar.io can authenticate WAMP/WebSocket connections in a fully WebSocket bas
 
 All web pages using authenticated WAMP/WebSocket connections can be hosted fully statically. No dynamic Web endpoint is involved. Also, no client side local storage apart from a cookie is utilized.
 
-To enable Mozilla Persona based authentication on a router and a realm:
+To enable Mozilla Persona based authentication on a WebSocket transport:
 
 ```javascript
-   "processes": [
-      {
-         "type": "router",
-         "realms": {
-            "realm1": {
-               "roles": {
-                  "com.myapp.user": {
-                     "authentication": {
-                        "mozilla-persona": {}
-                     },
-                     "grants": {
-                        "create": true,
-                        "join": true,
-                        "access": {
-                           "*": {
-                              "publish": true,
-                              "subscribe": true,
-                              "call": true,
-                              "register": true
-                           }
-                        }
-                     }
-                  }
-               }
-            }
-         }
+{
+   "type": "websocket",
+   "endpoint": "tcp:9000",
+   "url": "ws://localhost:9000",
+   "cookie": {},
+   "auth": {
+      "mozilla_persona": {}
+   }
+}
 ```
+
+This will enable Cookie tracking and Mozilla Persona.
+
+> Note: You can activate Mozilla Persona without Cookie tracking. But user will then need to login each and every time via Mozilla Persona, since no Cookie is set to track the authentication.
+
+The Mozilla Persona configuration has a couple of options:
+
+```javascript
+"mozilla_persona": {
+   "audience": "http://localhost:8080",
+   "provider": "https://verifier.login.persona.org/verify"
+}
+```
+
+* `audience` is the audience value given to the Persona ID service when verifying authentications. When no value is configured, this is set from the WebSocket `origin` from the WebSocket opening handshake.
+* `provider` is the URL of the Persona ID service to be used. When no value is configured, this is set to the Mozilla Persona ID service
+
+The Cookie tracking also has some options:
+
+```javascript
+"cookie": {
+   "name": "crossbar",
+   "length": 16,
+   "max_age": 86400
+}
+```
+
+* `name` is the field name where Crossbar will store it's (random) tracking ID within the Cookie set. The default is `"cbtid"`.
+* `length` is the length of the value for the tracking ID. The default is 24 (which amounts to 144 bits of randomness). The default should be large enough to reduce the collision probability to essentially zero.
+* `max_age` is the maximum Cookie lifetime in seconds. The default is (approximately) 1 year.
