@@ -5,11 +5,9 @@
  3. WAMP Challenge-Response
 
 During (successful) authentication, **Crossbar**.io will determine an **authid** for the client connecting.
-
 The **authid** is then mapped to an **authrole**, and the **realm** together with the **authrole** will determine the permissions the client will have.
 
 In case of Mozilla Persona, the **authid** will be the email address of the authenticated user.
-
 In case of client TLS certificates, the **authid** will be the Common Name ("CN") of the certificate, most likely the fully qualified domain name of the host connecting.
 
 ## Mozilla Persona
