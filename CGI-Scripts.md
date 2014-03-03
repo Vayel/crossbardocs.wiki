@@ -1,0 +1,73 @@
+**Crossbar**.io's Web server allows to serve plain old CGI scripts. This can be useful if you have some legacy or other scripts that you want to run as part of a **Crossbar**.io node.
+
+Here is an example transport configuration for CGI:
+
+```javascript
+{
+   "type": "web",
+   "endpoint": "tcp:8080",
+   "directory": "..",
+   "paths": {
+      "script": {
+         "type": "cgi",
+         "directory": "../cgi",
+         "processor": "/usr/bin/python"
+      }
+   }
+}
+```
+
+CGI is configured as a path component on a Web transport:
+
+ * `type` must be `"cgi"`
+ * `directory` is the CGI base directory containing your scripts
+ * `processor` is the CGI script processor to use
+
+Here is a complete example:
+
+1. Create a new **Crossbar**.io node
+
+```
+cd ~
+mkdir test1
+cd test1
+crossbar init
+```
+
+2. Activate CGI
+
+Add the following snipped to configuration file at **~/test1/.crossbar./config.json** in the `processes.web.transports.paths` dictionary
+
+```javascript
+"script": {
+   "type": "cgi",
+   "directory": "../cgi",
+   "processor": "/usr/bin/python"
+}
+```
+
+3. Test
+
+Create an example CGI directory **~/test1/cgi** and script **~/test1/cgi/foo**:
+
+```python
+import sys
+
+print "Content-Type: text/html\n\n"
+
+print """<!doctype html>
+<html>
+   <body>
+      <p>This is {} running {}</p>
+   </body>
+</html>
+""".format(sys.executable, __file__)
+```
+
+Then start **Crossbar**.io
+
+```
+crossbar start
+```
+
+and open the page **http://localhost:8080/script/foo** in your browser. You should see a hello from the Python CGI script.
