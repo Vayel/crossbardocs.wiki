@@ -2,6 +2,8 @@
 
 For options related to WebSocket compression, please see [[here|Getting Started]]
 
+## Production Settings
+
 To set options on a WebSocket transport, here is an example:
 
 ```javascript
