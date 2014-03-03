@@ -25,7 +25,7 @@ CGI is configured as a path component on a Web transport:
 
 Here is a complete example:
 
-1. Create a new **Crossbar**.io node
+1) Create a new **Crossbar**.io node
 
 ```
 cd ~
@@ -34,7 +34,7 @@ cd test1
 crossbar init
 ```
 
-2. Activate CGI
+2) Activate CGI
 
 Add the following snipped to configuration file at **~/test1/.crossbar./config.json** in the `processes.web.transports.paths` dictionary
 
@@ -46,7 +46,7 @@ Add the following snipped to configuration file at **~/test1/.crossbar./config.j
 }
 ```
 
-3. Test
+3) Test
 
 Create an example CGI directory **~/test1/cgi** and script **~/test1/cgi/foo**:
 
