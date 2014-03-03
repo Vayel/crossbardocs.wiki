@@ -20,8 +20,8 @@ Here is an example transport configuration for CGI:
 CGI is configured as a path component on a Web transport:
 
  * `type` must be `"cgi"`
- * `directory` is the CGI base directory containing your scripts
- * `processor` is the CGI script processor to use
+ * `directory` is the CGI base directory containing your scripts. The path can be absolute or relative to the **Crossbar**.io node directory (".crossbar").
+ * `processor` is the CGI script processor to use. This MUST be a fully qualified path to an executable.
 
 Here is a complete example:
 
