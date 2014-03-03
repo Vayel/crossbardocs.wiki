@@ -37,3 +37,22 @@ The available options are:
  * `close_handshake_timeout`: WebSocket closing handshake timeout in ms or 0 to disable. (default: **0**)
  * `tcp_nodelay`: Set the TCP NODELAY ("Nagle") socket option (default: **true**)
 ```
+
+For example, here is a configuration for a production WebSocket service with conservative settings:
+
+```javascript
+{
+   "type": "websocket",
+   "url": "ws://localhost:8080",
+   "options": {
+      "enable_webstatus": false,
+      "enable_hixie76": false,
+      "max_frame_size": 1048576,
+      "max_message_size": 1048576,
+      "auto_fragment_size": 65536,
+      "fail_by_drop": true,
+      "open_handshake_timeout": 2500,
+      "close_handshake_timeout": 1000
+   }
+}
+```
