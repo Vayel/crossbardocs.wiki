@@ -2,8 +2,6 @@
 
 For options related to WebSocket compression, please see [[here|Getting Started]]
 
-## Production Settings
-
 To set options on a WebSocket transport, here is an example:
 
 ```javascript
@@ -39,6 +37,8 @@ The available options are:
  * `close_handshake_timeout`: WebSocket closing handshake timeout in ms or 0 to disable. (default: **0**)
  * `tcp_nodelay`: Set the TCP NODELAY ("Nagle") socket option (default: **true**)
 ```
+
+## Production Settings
 
 For example, here is a configuration for a production WebSocket service with conservative settings:
 
