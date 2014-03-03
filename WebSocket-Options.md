@@ -36,7 +36,6 @@ The available options are:
  * `open_handshake_timeout`: WebSocket opening handshake timeout in ms or 0 to disable. (default: **0**)
  * `close_handshake_timeout`: WebSocket closing handshake timeout in ms or 0 to disable. (default: **0**)
  * `tcp_nodelay`: Set the TCP NODELAY ("Nagle") socket option (default: **true**)
-```
 
 ## Production Settings
 
