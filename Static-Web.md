@@ -46,4 +46,34 @@ The available options are:
 
  * `enable_directory_listing`: set to `true` to enable rendering of directory listings.
 
+Now, you likely will want to serve not only static assets, but WAMP as well. The Web transport allows to configure individual paths with different services, including a WebSocket transport:
+
+```javascript
+{
+   "type": "web",
+   "endpoint": "tcp:8080",
+   "directory": "..",
+   "paths": {
+      "ws": {
+         "type": "websocket",
+         "url": "ws://localhost:8080"
+      }
+   }
+}
+```
+
+This will make the subpath **/ws** into a WebSocket transport. All other paths (other than **/ws**) will still serve static assets (from the base directory configured).
+
+The WebSocket transport as used in above (as a subpath service) has all the parameters and options like the standalone WebSocket transport. The only exception is **endpoint**, which must be provided with standalone WebSocket transport, but which is ignored when running as a subpath service (since the endpoint is already configured on the base Web transport).
+
+## Path Services
+
+**Crossbar**.io implements multiple subpath services for use with Web transports:
+
+ 1. WebSocket (`type == "websocket"`)
+ 2. Static (`type == "static"`)
+ 3. JSON (`type == "json"`)
+ 4. CGI (`type == "cgi"`)
+ 5. Long-Poll (`type == "longpoll"`)
+
 
