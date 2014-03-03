@@ -76,4 +76,39 @@ The WebSocket transport as used in above (as a subpath service) has all the para
  4. CGI (`type == "cgi"`)
  5. Long-Poll (`type == "longpoll"`)
 
-
+```javascript
+"paths": {
+   "ws": {
+      "type": "websocket",
+      "url": "ws://localhost:8080",
+      "options": {
+         "enable_webstatus": true
+      },
+      "cookie": {},
+      "auth": {
+         "mozilla_persona": {
+            "mapped_role": "com.myapp.user"
+         }
+      }                 
+   },
+   "fallback": {
+      "type": "longpoll",
+      "timeout": 2000
+   },
+   "downloads": {
+      "type": "static",
+      "directory": "build"
+   },
+   "cgi": {
+      "type": "cgi",
+      "directory": "./cgi_scripts"
+   },
+   "config": {
+      "type": "json",
+      "value": {
+         "param1": "foobar",
+         "param2": [1, 2, 3]
+      }
+   }
+}
+```
