@@ -56,7 +56,7 @@ Now, you likely will want to serve not only static assets, but WAMP as well. The
    "paths": {
       "ws": {
          "type": "websocket",
-         "url": "ws://localhost:8080"
+         "url": "ws://localhost:8080/ws"
       }
    }
 }
@@ -66,42 +66,35 @@ This will make the subpath **/ws** into a WebSocket transport. All other paths (
 
 The WebSocket transport as used in above (as a subpath service) has all the parameters and options like the standalone WebSocket transport. The only exception is **endpoint**, which must be provided with standalone WebSocket transport, but which is ignored when running as a subpath service (since the endpoint is already configured on the base Web transport).
 
+The URL in the WebSocket part of the configuration MUST include the path component. In above, since the WebSocket transport runs on the path **/ws**, the correct URL is **ws://localhost:8080/ws**. A standalone WebSocket transport's URL would have been **ws://localhost:8080**.
+
 ## Path Services
 
 **Crossbar**.io implements multiple subpath services for use with Web transports:
 
- 1. WebSocket (`type == "websocket"`)
- 2. Static (`type == "static"`)
- 3. JSON (`type == "json"`)
- 4. CGI (`type == "cgi"`)
- 5. Long-Poll (`type == "longpoll"`)
+ 1. WebSocket
+ 2. Static
+ 3. JSON
+ 4. CGI
+ 5. Long-Poll
+
+The WebSocket subpath service runs a WebSocket transport as part of a Web transport on a URL subpath.
+
+The Static subpath service can serve static assets from a directory. This directory can be different from the base directory of the containing Web transport.
+
+The JSON subpath service can expose part of the configuration file under a URL path and returning a document of JSON MIME type.
+
+Here is an example that combines three services:
 
 ```javascript
 "paths": {
    "ws": {
       "type": "websocket",
-      "url": "ws://localhost:8080",
-      "options": {
-         "enable_webstatus": true
-      },
-      "cookie": {},
-      "auth": {
-         "mozilla_persona": {
-            "mapped_role": "com.myapp.user"
-         }
-      }                 
-   },
-   "fallback": {
-      "type": "longpoll",
-      "timeout": 2000
+      "url": "ws://localhost:8080/ws",
    },
    "downloads": {
       "type": "static",
       "directory": "build"
-   },
-   "cgi": {
-      "type": "cgi",
-      "directory": "./cgi_scripts"
    },
    "config": {
       "type": "json",
@@ -112,3 +105,7 @@ The WebSocket transport as used in above (as a subpath service) has all the para
    }
 }
 ```
+
+The CGI service is described [[here|CGI Scripts]].
+
+The long-poll service will allow to run WAMP over long-poll fallback.
