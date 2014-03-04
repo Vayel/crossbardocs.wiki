@@ -17,23 +17,25 @@ Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/cr
 9. [Twisted](http://www.twistedmatrix.com/)
 10. [msgpack-python](https://pypi.python.org/pypi/msgpack-python)
 11. [psutil](https://pypi.python.org/pypi/psutil)
+12. [pywin32](http://sourceforge.net/projects/pywin32/)
 
 **Optionally**, for higher performance, install:
 
-1. [pywin32](http://sourceforge.net/projects/pywin32/)
-2. [wsaccel](https://pypi.python.org/pypi/wsaccel/)
-3. [ujson](https://pypi.python.org/pypi/ujson)
+1. [wsaccel](https://pypi.python.org/pypi/wsaccel/)
+32. [ujson](https://pypi.python.org/pypi/ujson)
 
 **Optionally**, for Oracle and/or PostgreSQL integration, install:
 
 1. [cx_Oracle](http://cx-oracle.sourceforge.net/)
 2. [psycopg2](https://pypi.python.org/pypi/psycopg2/)
 
-Note that for Oracle you will need Oracle database drivers installed also.
+Note that for Oracle you will need Oracle database drivers installed as well.
 
 ## Installation
 
-Make sure you have `C:\Python27\` and `C:\Python27\Scripts` on your `PATH`, open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
+> Make sure you have `C:\Python27\` and `C:\Python27\Scripts` on your `PATH`.
+
+Open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
 
     pip install crossbar
 
