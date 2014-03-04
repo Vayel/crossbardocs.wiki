@@ -183,7 +183,10 @@ With Nodejs application components, configuration looks like
 {
    "type": "component.program",
    "workdir": "..",
-   "command": "nodejs myapp.js --url ws://localhost:8080/ws --realm realm1"
+   "command": "nodejs myapp.js --url ws://localhost:8080/ws --realm realm1",
+   "stdin": null,
+   "stdout": "log",
+   "stderr": "log"
 }
 ```
 
@@ -195,8 +198,12 @@ or
    "workdir": "..",
    "command": "nodejs myapp.js",
    "stdin": "config",
-   "url": "ws://localhost:8080/ws",
-   "realm": "realm1"
+   "stdout": "log",
+   "stderr": "log",
+   "config": {
+      "url": "ws://localhost:8080/ws",
+      "realm": "realm1"
+   }
 }
 ```
 
