@@ -62,7 +62,7 @@ Open **http://localhost:8080** in your browser. You should see a 404 page render
 
 ## Testing
 
-The demo configuration of **Crossbar**.io will automatically start two [demo application components](https://github.com/crossbario/crossbar/blob/master/crossbar2/crossbar/demo.py) in **realm1**:
+The demo configuration `.crossbar/config.json` created for **Crossbar**.io will automatically start two [demo application components](https://github.com/crossbario/crossbar/blob/master/crossbar2/crossbar/demo.py) in **realm1**:
 
  * **crossbar.demo.TimeService**
  * **crossbar.demo.TickService**
