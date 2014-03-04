@@ -182,7 +182,8 @@ With Nodejs application components, configuration looks like
 ```javascript
 {
    "type": "component.program",
-   "command": "nodejs ../myapp.js --url ws://localhost:8080/ws --realm realm1"
+   "workdir": "..",
+   "command": "nodejs myapp.js --url ws://localhost:8080/ws --realm realm1"
 }
 ```
 
@@ -191,7 +192,8 @@ or
 ```javascript
 {
    "type": "component.program",
-   "command": "nodejs ../myapp.js",
+   "workdir": "..",
+   "command": "nodejs myapp.js",
    "stdin": "config",
    "url": "ws://localhost:8080/ws",
    "realm": "realm1"
