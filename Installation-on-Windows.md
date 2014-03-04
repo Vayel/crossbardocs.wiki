@@ -7,11 +7,15 @@ The binaries are setting up the latest Python 2.7 32-bit (which we recommend for
 Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip), and then install the following **required packages**:
 
 1. [Python](http://www.python.org/)
-2. [zope.interface](https://pypi.python.org/pypi/zope.interface/4.0.5)
-3. [Twisted](http://www.twistedmatrix.com/)
-4. [setuptools](https://pypi.python.org/pypi/setuptools/)
-5. [pyOpenSSL](https://pypi.python.org/pypi/pyOpenSSL/0.13.1)
-6. [pycrypto](https://pypi.python.org/pypi/pycrypto)
+2. [pip](https://pypi.python.org/pypi/pip)
+3. [OpenSSL](http://www.openssl.org/related/binaries.html)
+4. [cffi](https://pypi.python.org/pypi/cffi)
+5. [cryptography](https://pypi.python.org/pypi/cryptography)
+6. [pyOpenSSL](https://pypi.python.org/pypi/pyOpenSSL)
+7. [zope.interface](https://pypi.python.org/pypi/zope.interface/)
+8. [Twisted](http://www.twistedmatrix.com/)
+9. [msgpack-python](https://pypi.python.org/pypi/msgpack-python)
+10. [psutil](https://pypi.python.org/pypi/psutil)
 
 **Optionally**, for higher performance, install:
 
@@ -22,7 +26,7 @@ Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/cr
 **Optionally**, for Oracle and/or PostgreSQL integration, install:
 
 1. [cx_Oracle](http://cx-oracle.sourceforge.net/)
-2. [psycopg2](https://pypi.python.org/pypi/psycopg2/2.5.1)
+2. [psycopg2](https://pypi.python.org/pypi/psycopg2/)
 
 Note that for Oracle you will need Oracle database drivers installed also.
 
