@@ -10,29 +10,33 @@ Throughout this guide, we will explore the different options for running the fol
 
 ```python
 import datetime
+from twisted.internet.defer import inlineCallbacks
 from autobahn.twisted.wamp import ApplicationSession
 
 
 class TimeService(ApplicationSession):
 
    def __init__(self, realm):
-
       ApplicationSession.__init__(self)
       self._realm = realm
 
 
    def onConnect(self):
-
       self.join(self._realm)
 
 
+   @inlineCallbacks
    def onJoin(self, details):
 
       def utcnow():
          now = datetime.datetime.utcnow()
          return now.strftime("%Y-%m-%dT%H:%M:%SZ")
 
-      self.register(utcnow, 'com.timeservice.now')
+      try:
+         reg = yield self.register(utcnow, 'com.timeservice.now')
+         print("Ok, reigstered procedure ({})".format(reg.id))
+      except Exception as e:
+         print("failed to register procedure: {}".format(e))
 ```
 
 Lots of more demo application components can be found [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
