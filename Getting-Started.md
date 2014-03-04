@@ -3,7 +3,7 @@
 
 ## Installation
 
-For installation on Windows, please the [[here|Installation on Windows]]
+**For installation on Windows, please the [[here|Installation on Windows]].**
 
 As a prerequisite, you will need to have [Python 2](http://python.org/) and [pip](http://www.pip-installer.org/en/latest/installing.html) installed.
 
