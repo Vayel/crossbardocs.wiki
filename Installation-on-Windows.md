@@ -1,4 +1,4 @@
-# Prerequisites
+## Prerequisites
 
 We provide a bundle with binary installers for Windows for convenience [here](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip). For building yourself, see [here](https://github.com/oberstet/scratchbox/wiki/Creating-Windows-Installers-for-Python-Extension-Packages).
 
@@ -31,7 +31,7 @@ Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/cr
 
 Note that for Oracle you will need Oracle database drivers installed also.
 
-# Crossbar.io
+## Installation
 
 Make sure you have `C:\Python27\` and `C:\Python27\Scripts` on your `PATH`, open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
 
@@ -43,7 +43,7 @@ To upgrade **Crossbar**.io to a new version:
 
     pip install --upgrade crossbar
 
-# Test
+## Test
 
 Open a Windows command shell and type
 
@@ -62,7 +62,7 @@ UTF8 Validator  : wsaccel-0.6.2
 XOR Masker      : wsaccel-0.6.2
 ```
 
-# Run
+## Run
 
 Open a Windows command shell and create a new **Crossbar**.io node
 
