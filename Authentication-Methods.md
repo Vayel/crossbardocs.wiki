@@ -25,8 +25,8 @@ All web pages using authenticated WAMP/WebSocket connections can be hosted fully
 ```javascript
 {
    "type": "websocket",
-   "endpoint": "tcp:9000",
-   "url": "ws://localhost:9000",
+   "endpoint": "tcp:8080",
+   "url": "ws://localhost:8080/ws",
    "cookie": {},
    "auth": {
       "mozilla_persona": {}
@@ -76,7 +76,7 @@ function onchallenge (session, method, extra) {
 }
 
 var connection = new autobahn.Connection({
-   url: 'ws://127.0.0.1:8080/ws',
+   url: 'ws://localhost:8080/ws',
    realm: 'realm1',
    onchallenge: onchallenge
 });
