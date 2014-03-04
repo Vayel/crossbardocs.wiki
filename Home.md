@@ -6,10 +6,10 @@ Welcome to [**Crossbar**.io](http://crossbar.io). This Wiki should collect usefu
 
 Advanced topics:
 
-* [[Browser Support|Browser Support]]
 * [[Static Web|Static Web]]
 * [[CGI Scripts|CGI Scripts]]
 * [[Redirection|Redirection]]
 * [[WebSocket Options|WebSocket Options]]
 * [[WebSocket Compression|WebSocket Compression]]
 * [[Authentication Methods|Authentication Methods]]
+* [[Browser Support|Browser Support]]
