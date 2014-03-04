@@ -1,4 +1,4 @@
-> Caution: **Crossbar**.io is currently under major refactoring, migrating to [WAMP v2](https://github.com/tavendo/WAMP/tree/master/spec). Functionality is only partially migrated (e.g. database connectors are still missing), and **Crossbar**.io is currently only tested on Linux.
+> Caution: **Crossbar**.io is currently under major refactoring, migrating to [WAMP v2](https://github.com/tavendo/WAMP/tree/master/spec). Functionality is only partially migrated (e.g. database connectors are still missing), and **Crossbar**.io is currently only tested regularily on Linux.
 > 
 
 ## Installation
@@ -31,7 +31,7 @@ cd test1
 crossbar init
 ```
 
-This will create a `.crossbar` directory which holds **Crossbar**.io node information, including a node configuration file `.crossbar/config.json` (see below).
+This will create a `.crossbar` directory with the node directory `test1` which holds **Crossbar**.io node information, including a node configuration file `.crossbar/config.json`.
 
 
 ## Starting a node
@@ -43,7 +43,7 @@ cd ~/test1
 crossbar start
 ```
 
-**Crossbar**.io will log starting of the node:
+**Crossbar**.io will log the starting of the node:
 
 ```
 $ crossbar start
@@ -57,17 +57,21 @@ $ crossbar start
 ...
 ```
 
-Open **http://localhost:8080** in your browser. You should see a 404 page rendered by **Crossbar**.io.
+Open **http://localhost:8080** in your browser. You should see a 404 page rendered by **Crossbar**.io. Which means: it works!
 
 
 ## Testing
 
-The demo configuration of **Crossbar**.io will automatically start two demo application components
+The demo configuration of **Crossbar**.io will automatically start two demo application components in **realm1**:
 
  * **crossbar.demo.TimeService**
  * **crossbar.demo.TickService**
 
-which you can test from the JavaScript frontends:
+The **TimeService** component provides a procedure `com.timeservice.now` which takes no parameters and returns the current time.
+
+The **TickService** component publishes an event every second on the topic `com.myapp.topic1`.
+
+You can test the application components from the JavaScript frontends:
 
   * [Timeservice Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/rpc/timeservice/frontend.html)
   * [Ticker Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/pubsub/basic/frontend.html)
