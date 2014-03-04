@@ -42,3 +42,6 @@ where
  * `no_context_takeover`: while sending, do not takeover compression context from message to message
  * `max_window_bits`: while sending, use a maximum compression window size of this many bits. Permissible values are 8 .. 15
  * `memory_level`: while sending, limit memory consumption to this level. Permissible values are 1 .. 9
+
+Here is how the WebSocket opening handshake will look like with above parameters (Chrome as client):
+
