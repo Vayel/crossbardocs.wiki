@@ -45,3 +45,4 @@ where
 
 Here is how the WebSocket opening handshake will look like with above parameters (Chrome as client):
 
+![](https://github.com/crossbario/crossbar/raw/master/docs/shots/ws_compr1.png)
