@@ -8,14 +8,15 @@ Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/cr
 
 1. [Python](http://www.python.org/)
 2. [pip](https://pypi.python.org/pypi/pip)
-3. [OpenSSL](http://www.openssl.org/related/binaries.html)
-4. [cffi](https://pypi.python.org/pypi/cffi)
-5. [cryptography](https://pypi.python.org/pypi/cryptography)
-6. [pyOpenSSL](https://pypi.python.org/pypi/pyOpenSSL)
-7. [zope.interface](https://pypi.python.org/pypi/zope.interface/)
-8. [Twisted](http://www.twistedmatrix.com/)
-9. [msgpack-python](https://pypi.python.org/pypi/msgpack-python)
-10. [psutil](https://pypi.python.org/pypi/psutil)
+3. [Microsoft Visual C++ 2008 Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=29)
+4. [OpenSSL](http://www.openssl.org/related/binaries.html)
+5. [cffi](https://pypi.python.org/pypi/cffi)
+6. [cryptography](https://pypi.python.org/pypi/cryptography)
+7. [pyOpenSSL](https://pypi.python.org/pypi/pyOpenSSL)
+8. [zope.interface](https://pypi.python.org/pypi/zope.interface/)
+9. [Twisted](http://www.twistedmatrix.com/)
+10. [msgpack-python](https://pypi.python.org/pypi/msgpack-python)
+11. [psutil](https://pypi.python.org/pypi/psutil)
 
 **Optionally**, for higher performance, install:
 
