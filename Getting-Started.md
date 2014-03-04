@@ -19,23 +19,29 @@ To upgrade **Crossbar**.io from a previous version:
 
 	pip install --upgrade crossbar
 
+
 ## Initializing a node
 
 **Crossbar**.io runs from a node directory, which you can initialize
 
-        cd ~
-        mkdir test1
-        cd test1
-	crossbar init
+```
+cd ~
+mkdir test1
+cd test1
+crossbar init
+```
 
 This will create a `.crossbar` directory which holds **Crossbar**.io node information, including a node configuration file `.crossbar/config.json` (see below).
+
 
 ## Starting a node
 
 To start your **Crossbar**.io node:
 
-        cd ~/test1
-	crossbar start
+```
+cd ~/test1
+crossbar start
+```
 
 **Crossbar**.io will log starting of the node:
 
@@ -51,6 +57,9 @@ $ crossbar start
 ...
 ```
 
+Open **http://localhost:8080** in your browser. You should see a 404 page rendered by **Crossbar**.io.
+
+
 ## Testing
 
 The demo configuration of **Crossbar**.io will automatically start two demo application components, which you can test from the JavaScript frontends:
@@ -58,9 +67,6 @@ The demo configuration of **Crossbar**.io will automatically start two demo appl
   * [Timeservice Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/rpc/timeservice/frontend.html)
   * [Ticker Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/pubsub/basic/frontend.html)
 
-The demo configuration file `.crossbar/config.json` created starts a WAMP router with two transports (TCP + Unix domain sockets).
-
-It will also start the `crossbar.demo.TimeService` application component embedded in the router, and start the `crossbar.demo.TickService` application component in a separate worker, connected to the router via Unix domain sockets.
 
 ## More Examples
 
