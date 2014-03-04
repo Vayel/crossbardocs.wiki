@@ -3,9 +3,11 @@
 
 ## Installation
 
-As a prerequisite, wou will need to have [Python 2](http://python.org/) and [pip](http://www.pip-installer.org/en/latest/installing.html) installed.
+For installation on Windows, please the [[here|Installation on Windows]]
 
-To install **Crossbar**.io:
+As a prerequisite, you will need to have [Python 2](http://python.org/) and [pip](http://www.pip-installer.org/en/latest/installing.html) installed.
+
+The, to install **Crossbar**.io:
 
 	pip install crossbar
 
