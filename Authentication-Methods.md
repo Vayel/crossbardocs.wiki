@@ -3,6 +3,7 @@
  1. Mozilla Persona
  2. Client TLS Certificates
  3. WAMP Challenge-Response
+ 4. One-time-token based
 
 During (successful) authentication, **Crossbar**.io will determine an **authid** for the client connecting.
 The **authid** is then mapped to an **authrole**, and the **realm** together with the **authrole** will determine the permissions the client will have.
