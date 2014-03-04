@@ -24,6 +24,10 @@ Here is an example configuration
                   ...
                },
                "paths": {
+                  "/": {
+                     "type": "static",
+                     "directory": ".."
+                  },
                   ...
                }
             }
