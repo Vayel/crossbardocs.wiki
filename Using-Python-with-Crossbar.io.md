@@ -49,7 +49,7 @@ crossbar init
 
 and save the above Python component into a file `~/test1/timeservice.py`.
 
-For each experiment below, paste the contents for the listed **Crossbar**.io into the file `~/test1/.cbdata/config.json` and start the node
+For each experiment below, paste the contents for the listed **Crossbar**.io configuration into the file `~/test1/.crossbar/config.json` and start the node
 
 ```
 cd ~/test1
@@ -70,19 +70,16 @@ To start a router with an embedded application session that runs the application
          },
          "realms": {
             "realm1": {
-               "roles": {
-                  "com.example.anonymous": {
-                     "authentication": null,
-                     "grants": {
-                        "create": true,
-                        "join": true,
-                        "access": {
-                           "*": {
-                              "publish": true,
-                              "subscribe": true,
-                              "call": true,
-                              "register": true
-                           }
+               "permissions": {
+                  "anonymous": {
+                     "create": true,
+                     "join": true,
+                     "access": {
+                        "*": {
+                           "publish": true,
+                           "subscribe": true,
+                           "call": true,
+                           "register": true
                         }
                      }
                   }
@@ -94,9 +91,18 @@ To start a router with an embedded application session that runs the application
          },
          "transports": [
             {
-               "type": "websocket",
-               "endpoint": "tcp:9000",
-               "url": "ws://localhost:9000"
+               "type": "web",
+               "endpoint": "tcp:8080",
+               "paths": {
+                  "/": {
+                     "type": "static",
+                     "directory": ".."
+                  },
+                  "ws": {
+                     "type": "websocket",
+                     "url": "ws://localhost:8080/ws"
+                  }
+               }
             }
          ]
       }
@@ -118,19 +124,16 @@ To start a router together with a separate worker process that hosts the applica
          "type": "router",
          "realms": {
             "realm1": {
-               "roles": {
-                  "com.example.anonymous": {
-                     "authentication": null,
-                     "grants": {
-                        "create": true,
-                        "join": true,
-                        "access": {
-                           "*": {
-                              "publish": true,
-                              "subscribe": true,
-                              "call": true,
-                              "register": true
-                           }
+               "permissions": {
+                  "anonymous": {
+                     "create": true,
+                     "join": true,
+                     "access": {
+                        "*": {
+                           "publish": true,
+                           "subscribe": true,
+                           "call": true,
+                           "register": true
                         }
                      }
                   }
@@ -139,14 +142,18 @@ To start a router together with a separate worker process that hosts the applica
          },
          "transports": [
             {
-               "type": "websocket",
-               "endpoint": "tcp:9000",
-               "url": "ws://localhost:9000"
-            },
-            {
-               "type": "websocket",
-               "endpoint": "unix:/tmp/mysocket",
-               "url": "ws://localhost"
+               "type": "web",
+               "endpoint": "tcp:8080",
+               "paths": {
+                  "/": {
+                     "type": "static",
+                     "directory": ".."
+                  },
+                  "ws": {
+                     "type": "websocket",
+                     "url": "ws://localhost:8080/ws"
+                  }
+               }
             }
          ]
       },
@@ -158,20 +165,20 @@ To start a router together with a separate worker process that hosts the applica
          "class": "timeservice.TimeService",
          "router": {
             "type": "websocket",
-            "endpoint": "unix:/tmp/mysocket",
-            "url": "ws://localhost",
+            "endpoint": "tcp:localhost:8080",
+            "url": "ws://localhost:8080/ws",
             "realm": "realm1"
          }
       }
-   ]
+  ]
 }
 ```
 
-The application component will run in a separate process that connects over Unix domain socket to the WAMP router. The router will serve standard TCP in addition.
+The application component will run in a separate process that connects over loopback TCP to the WAMP router.
 
 ## Router and Application Nodes
 
-Lets start a **Crossbar**.io node with a router that listens on two transports, TCP and Unix domain sockets:
+Lets start a **Crossbar**.io node with a router that listens on a TCP transport:
 
 ```javascript
 {
@@ -180,19 +187,16 @@ Lets start a **Crossbar**.io node with a router that listens on two transports, 
          "type": "router",
          "realms": {
             "realm1": {
-               "roles": {
-                  "com.example.anonymous": {
-                     "authentication": null,
-                     "grants": {
-                        "create": true,
-                        "join": true,
-                        "access": {
-                           "*": {
-                              "publish": true,
-                              "subscribe": true,
-                              "call": true,
-                              "register": true
-                           }
+               "permissions": {
+                  "anonymous": {
+                     "create": true,
+                     "join": true,
+                     "access": {
+                        "*": {
+                           "publish": true,
+                           "subscribe": true,
+                           "call": true,
+                           "register": true
                         }
                      }
                   }
@@ -201,18 +205,22 @@ Lets start a **Crossbar**.io node with a router that listens on two transports, 
          },
          "transports": [
             {
-               "type": "websocket",
-               "endpoint": "tcp:9000",
-               "url": "ws://localhost:9000"
-            },
-            {
-               "type": "websocket",
-               "endpoint": "unix:/tmp/mysocket",
-               "url": "ws://localhost"
+               "type": "web",
+               "endpoint": "tcp:8080",
+               "paths": {
+                  "/": {
+                     "type": "static",
+                     "directory": ".."
+                  },
+                  "ws": {
+                     "type": "websocket",
+                     "url": "ws://localhost:8080/ws"
+                  }
+               }
             }
          ]
       }
-   ]
+  ]
 }
 ```
 
@@ -229,8 +237,8 @@ Starting a second **Crossbar**.io node which will host an application component:
          "class": "timeservice.TimeService",
          "router": {
             "type": "websocket",
-            "endpoint": "unix:/tmp/mysocket",
-            "url": "ws://localhost",
+            "endpoint": "tcp:localhost:8080",
+            "url": "ws://localhost:8080/ws",
             "realm": "realm1"
          }
       }
