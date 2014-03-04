@@ -47,7 +47,7 @@ Create a test script `~/test1/gettime.js`
 var autobahn = require('autobahn');
 
 var connection = new autobahn.Connection({
-   url: 'ws://127.0.0.1:9000/',
+   url: 'ws://localhost:8080/ws',
    realm: 'realm1'}
 );
 
@@ -115,7 +115,7 @@ Create a test script `~/test1/timeservice.js`
 var autobahn = require('autobahn');
 
 var connection = new autobahn.Connection({
-   url: 'ws://127.0.0.1:9000/',
+   url: 'ws://localhost:8080/ws',
    realm: 'realm1'}
 );
 
@@ -182,8 +182,21 @@ With Nodejs application components, configuration looks like
 ```javascript
 {
    "type": "component.program",
-   "command": "nodejs myapp.js --url ws://localohost:8080 --realm com.example.realm1"
+   "command": "nodejs ../myapp.js --url ws://localhost:8080/ws --realm realm1"
 }
 ```
+
+or
+
+```javascript
+{
+   "type": "component.program",
+   "command": "nodejs ../myapp.js",
+   "stdin": "config",
+   "url": "ws://localhost:8080/ws",
+   "realm": "realm1"
+}
+```
+
 
 
