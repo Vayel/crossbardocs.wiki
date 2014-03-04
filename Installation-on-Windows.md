@@ -41,3 +41,42 @@ Open a Windows command shell and start the **Crossbar.io** server:
     crossbar start
 
 and open `http://127.0.0.1:8080` in your browser.
+
+http://www.lfd.uci.edu/~gohlke/pythonlibs/
+
+http://www.python.org/ftp/python/2.7.6/python-2.7.6.msi
+
+PATH: C:\Python27;C:\Python27\Scripts;
+
+
+http://www.pip-installer.org/en/latest/installing.html
+
+
+
+vcredist_x86.exe
+Win32OpenSSL_Light-1_0_1f.exe
+cffi-0.8.1.win32-py2.7.exe
+cryptography-0.2.2.win32-py2.7.exe
+pyOpenSSL-0.14.win32.exe
+psutil-1.2.1.win32-py2.7.exe
+msgpack-python-0.4.1.win32-py2.7.exe
+pywin32-218.win32-py2.7.exe
+zope.interface-4.0.5.win32-py2.7.exe
+Twisted-13.2.0.win32-py2.7.msi
+wsaccel-0.6.2.win32-py2.7.exe
+ujson-1.33.win32-py2.7.exe
+
+
+pip install crossbar
+
+C:\Dokumente und Einstellungen\Administrator>crossbar version
+
+Crossbar.io software versions:
+
+Crossbar.io     : 0.9.0-5
+Autobahn        : 0.8.4-2
+Twisted         : 13.2.0-IOCPReactor
+Python          : 2.7.6
+UTF8 Validator  : wsaccel-0.6.2
+XOR Masker      : wsaccel-0.6.2
+
