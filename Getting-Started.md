@@ -76,3 +76,8 @@ You can test the application components from the JavaScript frontends:
   * [Timeservice Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/rpc/timeservice/frontend.html)
   * [Ticker Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/pubsub/basic/frontend.html)
 
+## Where to go
+
+Check out more examples from [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic). All those examples work unmodified with **Crossbar**.io and illustrate various features of WAMP RPC and PubSub.
+
+Read more documentation on the [Wiki](https://github.com/crossbario/crossbar/wiki).
