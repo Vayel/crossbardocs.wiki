@@ -62,26 +62,13 @@ Open **http://localhost:8080** in your browser. You should see a 404 page render
 
 ## Testing
 
-The demo configuration of **Crossbar**.io will automatically start two demo application components, which you can test from the JavaScript frontends:
+The demo configuration of **Crossbar**.io will automatically start two demo application components
+
+ * **crossbar.demo.TimeService**
+ * **crossbar.demo.TickService**
+
+which you can test from the JavaScript frontends:
 
   * [Timeservice Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/rpc/timeservice/frontend.html)
   * [Ticker Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/pubsub/basic/frontend.html)
-
-
-## More Examples
-
-You can run any of the application components from [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
-
-If the application component isn't installed as a Python package, you need to provide a class path:
-
-     "options": {
-        "classpaths": [".", "/home/oberstet/scm/tavendo/autobahn/AutobahnPython/examples/twisted/wamp/basic"]
-     },
-
-and then the respective application components
-	
-	"classes": [
-		"rpc.progress.backend.Component",
-		"rpc.pubsub.backend.Component"
-	]
 
