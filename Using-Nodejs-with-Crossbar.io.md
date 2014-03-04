@@ -183,14 +183,22 @@ With Nodejs application components, configuration looks like
 {
    "type": "component.program",
    "workdir": "..",
-   "command": "nodejs myapp.js --url ws://localhost:8080/ws --realm realm1",
+   "command": "nodejs myapp.js --url ws://localhost:8080/ws --realm realm1"
+}
+```
+
+The stdio mapping can be set like this (default values shown):
+
+```javascript
+{
+   ...
    "stdin": null,
    "stdout": "log",
    "stderr": "log"
 }
 ```
 
-or
+A program can also be started getting configuration via stdin
 
 ```javascript
 {
@@ -198,8 +206,6 @@ or
    "workdir": "..",
    "command": "nodejs myapp.js",
    "stdin": "config",
-   "stdout": "log",
-   "stderr": "log",
    "config": {
       "url": "ws://localhost:8080/ws",
       "realm": "realm1"
