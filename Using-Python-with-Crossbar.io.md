@@ -20,10 +20,8 @@ class TimeService(ApplicationSession):
       ApplicationSession.__init__(self)
       self._realm = realm
 
-
    def onConnect(self):
       self.join(self._realm)
-
 
    @inlineCallbacks
    def onJoin(self, details):
