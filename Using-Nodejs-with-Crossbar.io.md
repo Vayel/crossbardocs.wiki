@@ -97,9 +97,9 @@ A second example will show how to replace the builtin time service application c
 
 ### Disable Demo Component
 
-Since we want to provide our own implementation of the time service component, we first need to disable the application component that comes built into Crossbar.io.
+Since we want to provide our own implementation of the time service component, we first need to disable the application component that comes built into **Crossbar**.io.
 
-Delete the following line from `~/test1/.cbdata/config.json`
+Delete the following line from `~/test1/.crossbar/config.json`
 
 ```javascript
 "classes": [
@@ -175,7 +175,7 @@ Lots of more demo application components can be found [here](https://github.com/
 
 ## Running Nodesjs components under Crossbar.io
 
-In above examples, we started the Nodejs application components manually from the command line. Crossbar.io can automatically start at system boot time. When a Crossbar.io node starts, application components can be started automatically in background worker processes.
+In above examples, we started the Nodejs application components manually from the command line. **Crossbar**.io can automatically start at system boot time. When a **Crossbar**.io node starts, application components can be started automatically in background worker processes.
 
 With Nodejs application components, configuration looks like
 
