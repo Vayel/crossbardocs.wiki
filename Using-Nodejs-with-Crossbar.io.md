@@ -6,7 +6,7 @@ The following is a step-by-step guide that shows how to run Nodejs-based applica
 
 ## Consuming a time service
 
-Crossbar.io in the default configuration for development will automatically run a couple of demo application components. One of those is a demo time service that provides a single procedure to retrieve the current time.
+**Crossbar**.io in the default configuration for development will automatically run a couple of demo application components. One of those is a demo time service that provides a single procedure to retrieve the current time.
 
 We will show how to call a time service procedure from a Nodejs script. In the following section, we show how to implement the procedure in a Nodejs script.
 
@@ -33,7 +33,7 @@ Install Nodejs
 sudo apt-get install nodejs npm
 ```
 
-and AutobahnJS
+and **Autobahn**|JS
 
 ```
 npm install autobahn
