@@ -7,7 +7,7 @@
 
 As a prerequisite, you will need to have [Python 2](http://python.org/) and [pip](http://www.pip-installer.org/en/latest/installing.html) installed.
 
-The, to install **Crossbar**.io:
+Then, to install **Crossbar**.io:
 
 	pip install crossbar
 
@@ -21,40 +21,35 @@ To upgrade **Crossbar**.io from a previous version:
 
 ## Initializing a node
 
-**Crossbar**.io runs from a node data directory, which you can initialize
+**Crossbar**.io runs from a node directory, which you can initialize
 
-	crossbar init --cbdata ./test1
+        cd ~
+        mkdir test1
+        cd test1
+	crossbar init
 
-This will create a `test1` data directory, together with a configuration file `test1/config.json` (see below).
+This will create a `.crossbar` directory which holds **Crossbar**.io node information, including a node configuration file `.crossbar/config.json` (see below).
 
 ## Starting a node
 
 To start your **Crossbar**.io node:
 
-	crossbar start --cbdata ./test1
+        cd ~/test1
+	crossbar start
 
 **Crossbar**.io will log starting of the node:
 
-	oberstet@corei7ub1310:~/tmp$ crossbar start --cbdata ./test1
-	2014-02-25 18:45:46+0100 [-] Log opened.
-	2014-02-25 18:45:46+0100 [-] Worker forked with PID 9053
-	2014-02-25 18:45:46+0100 [-] Worker forked with PID 9054
-	2014-02-25 18:45:46+0100 [-] Log opened.
-	2014-02-25 18:45:46+0100 [-] Log opened.
-	2014-02-25 18:45:47+0100 [-] Worker 9053: starting on EPollReactor ..
-	2014-02-25 18:45:47+0100 [-] Worker 9054: starting on EPollReactor ..
-	2014-02-25 18:45:47+0100 [-] Worker 9053: Router started.
-	2014-02-25 18:45:47+0100 [-] Worker 9053: Class 'crossbar.demo.TimeService' (1) started in realm 'realm1'
-	2014-02-25 18:45:47+0100 [-] WampWebSocketServerFactory starting on 9000
-	2014-02-25 18:45:47+0100 [-] Starting factory <autobahn.twisted.websocket.WampWebSocketServerFactory instance at 0x3036d88>
-	2014-02-25 18:45:47+0100 [-] Worker 9053: Transport websocket/tcp:9000 (1) started
-	2014-02-25 18:45:47+0100 [-] WampWebSocketServerFactory starting on '/tmp/mysocket'
-	2014-02-25 18:45:47+0100 [-] Starting factory <autobahn.twisted.websocket.WampWebSocketServerFactory instance at 0x3037908>
-	2014-02-25 18:45:47+0100 [-] Worker 9053: Transport websocket/unix:/tmp/mysocket (2) started
-	2014-02-25 18:45:47+0100 [-] Starting factory <autobahn.twisted.websocket.WampWebSocketClientFactory instance at 0x3485bd8>
-	2014-02-25 18:45:47+0100 [-] Worker 9054: Component container started.
-	2014-02-25 18:45:47+0100 [-] Worker 9054: Class 'crossbar.demo.TickService' started in realm 'realm1'
-	...
+```
+$ crossbar start
+2014-03-04 15:23:05+0100 [-] Log opened.
+2014-03-04 15:23:05+0100 [-] Crossbar.io 0.9.0-5 node starting
+2014-03-04 15:23:06+0100 [-] Worker forked with PID 4868
+2014-03-04 15:23:07+0100 [-] Worker 4868: Router started
+2014-03-04 15:23:07+0100 [-] Worker 4868: Class 'crossbar.demo.TimeService' (1) started in realm 'realm1'
+2014-03-04 15:23:07+0100 [-] Worker 4868: Class 'crossbar.demo.TickService' (2) started in realm 'realm1'
+2014-03-04 15:23:07+0100 [-] Worker 4868: Transport web/tcp:8080 (1) started
+...
+```
 
 ## Testing
 
@@ -63,7 +58,7 @@ The demo configuration of **Crossbar**.io will automatically start two demo appl
   * [Timeservice Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/rpc/timeservice/frontend.html)
   * [Ticker Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/pubsub/basic/frontend.html)
 
-The demo configuration file `test1/config.json` created starts a WAMP router with two transports (TCP + Unix domain sockets).
+The demo configuration file `.crossbar/config.json` created starts a WAMP router with two transports (TCP + Unix domain sockets).
 
 It will also start the `crossbar.demo.TimeService` application component embedded in the router, and start the `crossbar.demo.TickService` application component in a separate worker, connected to the router via Unix domain sockets.
 
