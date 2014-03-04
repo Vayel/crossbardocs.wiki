@@ -19,7 +19,7 @@ mkdir ~/test1
 cd ~/test1
 ```
 
-and initialize a new Crossbar.io node
+and initialize a new **Crossbar**.io node
 
 ```
 crossbar init
@@ -70,7 +70,7 @@ connection.open();
 
 ### Run demo
 
-Start Crossbar.io in a first terminal
+Start **Crossbar**.io in a first terminal
 
 ```
 crossbar start
@@ -142,7 +142,7 @@ connection.open();
 
 ### Run demo
 
-Start Crossbar.io in a first terminal
+Start **Crossbar**.io in a first terminal
 
 ```
 crossbar start
@@ -173,7 +173,7 @@ You should see similar output as before, but this time the procedure called is r
 
 Lots of more demo application components can be found [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
 
-## Running Nodesjs components under Crossbar.io
+## Running Nodesjs components under **Crossbar**.io
 
 In above examples, we started the Nodejs application components manually from the command line. **Crossbar**.io can automatically start at system boot time. When a **Crossbar**.io node starts, application components can be started automatically in background worker processes.
 
