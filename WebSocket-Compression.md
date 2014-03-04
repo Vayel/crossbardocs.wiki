@@ -1,3 +1,11 @@
+WebSocket already has significant lower overhead than HTTP, Comet or REST based solutions.
+
+On the other hand, WAMP, which uses JSON or MsgPack for serialization, still has some potential for compression (in particular JSON).
+
+The WebSocket protocol allows for extensions, and with [permessage-deflate](https://tools.ietf.org/html/draft-ietf-hybi-permessage-compression), there is an upcoming compression extension for WebSocket. Here is a good [overview article](http://www.igvita.com/2013/11/27/configuring-and-optimizing-websocket-compression/).
+
+WebSocket compression compresses the payload of WebSocket messages, and **permessage-deflate** is fully supported by **Crossbar**.io.
+
 Here is how you enable WebSocket compression on a WebSocket transport:
 
 ```javascript
