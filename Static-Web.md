@@ -20,7 +20,6 @@ Here is an example configuration
             {
                "type": "web",
                "endpoint": "tcp:8080",
-               "directory": "..",
                "options": {
                   ...
                },
@@ -39,8 +38,8 @@ The Web transport has a couple of parameters:
  * `type` must be `"web"` (required)
  * `endpoint` is the endpoint to listen on (required)
  * `directory` is the base directory to serve from. Can be an absolute path or a path relative to the **Crossbar**.io node directory. (required)
+ * `paths` is a dictionary for configuring subpaths (see below)
  * `options` is an optional dictionary for additional configuration options (see below)
- * `paths` is an optional dictionary for configuring subpaths (see below)
 
 The available options are:
 
@@ -52,8 +51,11 @@ Now, you likely will want to serve not only static assets, but WAMP as well. The
 {
    "type": "web",
    "endpoint": "tcp:8080",
-   "directory": "..",
    "paths": {
+      "/": {
+         "type": "static",
+         "directory": ".."
+      },
       "ws": {
          "type": "websocket",
          "url": "ws://localhost:8080/ws"
@@ -62,7 +64,7 @@ Now, you likely will want to serve not only static assets, but WAMP as well. The
 }
 ```
 
-This will make the subpath **/ws** into a WebSocket transport. All other paths (other than **/ws**) will still serve static assets (from the base directory configured).
+This will make the subpath **/ws** into a WebSocket transport. All other paths (other than **/ws**) will serve static assets from the directory specified. The directory path can be absolute or relative to the `.crossbar` directory.
 
 The WebSocket transport as used in above (as a subpath service) has all the parameters and options like the standalone WebSocket transport. The only exception is **endpoint**, which must be provided with standalone WebSocket transport, but which is ignored when running as a subpath service (since the endpoint is already configured on the base Web transport).
 
@@ -88,13 +90,17 @@ Here is an example that combines three services:
 
 ```javascript
 "paths": {
+   "/": {
+      "type": "static",
+      "directory": ".."
+   },
    "ws": {
       "type": "websocket",
       "url": "ws://localhost:8080/ws",
    },
    "downloads": {
       "type": "static",
-      "directory": "build"
+      "directory": "/home/someone/downloads"
    },
    "config": {
       "type": "json",
