@@ -42,8 +42,8 @@ The Web transport has a couple of parameters:
  * `type` must be `"web"` (required)
  * `endpoint` is the endpoint to listen on (required)
  * `directory` is the base directory to serve from. Can be an absolute path or a path relative to the **Crossbar**.io node directory. (required)
- * `paths` is a dictionary for configuring subpaths (see below)
- * `options` is an optional dictionary for additional configuration options (see below)
+ * `paths` is a dictionary for configuring subpaths (see below). The path `"/"` MUST be configured with `type` either `"static"` or `"redirect"`.
+ * `options` is an optional dictionary for additional configuration options (see below).
 
 The available options are:
 
