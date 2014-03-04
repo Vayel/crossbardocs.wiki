@@ -1,6 +1,6 @@
 # Prerequisites
 
-We provide a bundle with binary installers for Windows for convenience [here](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip).
+We provide a bundle with binary installers for Windows for convenience [here](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip). For building yourself, see [here](https://github.com/oberstet/scratchbox/wiki/Creating-Windows-Installers-for-Python-Extension-Packages).
 
 The binaries are setting up the latest Python 2.7 32-bit (which we recommend for both Windows 32-bit and Windows 64-bit).
 
@@ -33,49 +33,25 @@ Note that for Oracle you will need Oracle database drivers installed also.
 
 # Crossbar.io
 
-Make sure you have `C:\Python27\Scripts` on your `PATH`, open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
+Make sure you have `C:\Python27\` and `C:\Python27\Scripts` on your `PATH`, open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
 
-    easy_install crossbar
+    pip install crossbar
 
-This should install **Crossbar.io** from the Python Package Index and all non-binary dependencies automatically.
+This should install **Crossbar**.io from the Python Package Index and all non-binary dependencies automatically.
+
+To upgrade **Crossbar**.io to a new version:
+
+    pip install --upgrade crossbar
 
 # Test
 
-Open a Windows command shell and start the **Crossbar.io** server:
+Open a Windows command shell and type
 
-    crossbar start
+    crossbar version
 
-and open `http://127.0.0.1:8080` in your browser.
+This should print **Crossbar**.io software versions:
 
-http://www.lfd.uci.edu/~gohlke/pythonlibs/
-
-http://www.python.org/ftp/python/2.7.6/python-2.7.6.msi
-
-PATH: C:\Python27;C:\Python27\Scripts;
-
-
-http://www.pip-installer.org/en/latest/installing.html
-
-
-
-vcredist_x86.exe
-Win32OpenSSL_Light-1_0_1f.exe
-cffi-0.8.1.win32-py2.7.exe
-cryptography-0.2.2.win32-py2.7.exe
-pyOpenSSL-0.14.win32.exe
-psutil-1.2.1.win32-py2.7.exe
-msgpack-python-0.4.1.win32-py2.7.exe
-pywin32-218.win32-py2.7.exe
-zope.interface-4.0.5.win32-py2.7.exe
-Twisted-13.2.0.win32-py2.7.msi
-wsaccel-0.6.2.win32-py2.7.exe
-ujson-1.33.win32-py2.7.exe
-
-
-pip install crossbar
-
-C:\Dokumente und Einstellungen\Administrator>crossbar version
-
+```
 Crossbar.io software versions:
 
 Crossbar.io     : 0.9.0-5
@@ -84,4 +60,18 @@ Twisted         : 13.2.0-IOCPReactor
 Python          : 2.7.6
 UTF8 Validator  : wsaccel-0.6.2
 XOR Masker      : wsaccel-0.6.2
+```
 
+# Run
+
+Open a Windows command shell and create a new **Crossbar**.io node
+
+```
+cd C:\Temp
+mkdir test1
+cd test1
+crossbar init
+crossbar start
+```
+
+Open `http://localhost:8080` in your browser. You should see a 404 page rendered by **Crossbar**.io.
