@@ -1,6 +1,6 @@
 With Crossbar.io, *authentication* and *authorization* of WAMP connections are orthogonal aspects which can be configured on transports and routers running on a node.
 
-*WAMP authentication* is described [[Authorization|Authorization]]. This chapter is about *WAMP authentication* concepts and configuration.
+WAMP *authorization* is described [[here|Authorization]]. This chapter is about *WAMP authentication* concepts and configuration.
 
 ## Introduction
 
