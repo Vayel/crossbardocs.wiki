@@ -8,6 +8,8 @@ The following is a step-by-step guide that shows how to run Python-based applica
 
 Throughout this guide, we will explore the different options for running the following application component with **Crossbar**.io.
 
+The **TimeService** component provides a procedure `com.timeservice.now` which takes no parameters and returns the current time.:
+
 ```python
 import datetime
 from twisted.internet.defer import inlineCallbacks
@@ -36,6 +38,10 @@ class TimeService(ApplicationSession):
       except Exception as e:
          print("Failed to register procedure: {}".format(e))
 ```
+
+You can test the application component from the JavaScript frontends:
+
+  * [Timeservice Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/rpc/timeservice/frontend.html)
 
 Lots of more demo application components can be found [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
 
