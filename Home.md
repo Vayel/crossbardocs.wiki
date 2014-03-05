@@ -4,7 +4,7 @@ Welcome to [**Crossbar**.io](http://crossbar.io). This Wiki should collect usefu
 * [[Using Python with Crossbar.io|Using Python with Crossbar.io]]
 * [[Using Nodejs with Crossbar.io|Using Nodejs with Crossbar.io]]
 
-Advanced topics:
+Specific topics:
 
 * [[Static Web|Static Web]]
 * [[CGI Scripts|CGI Scripts]]
