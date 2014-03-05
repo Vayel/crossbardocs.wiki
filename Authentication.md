@@ -98,7 +98,7 @@ The Cookie tracking also has some options:
 * `length` is the length of the value for the tracking ID. The default is 24 (which amounts to 144 bits of randomness). The default should be large enough to reduce the collision probability to essentially zero.
 * `max_age` is the maximum Cookie lifetime in seconds. The default is (approximately) 1 year.
 
-To use Persona based authentication in Autobahn|JS, set a challenge handlers that processes Mozilla Persona challenges:
+To use Persona based authentication in Autobahn|JS, set a challenge handler that processes Mozilla Persona challenges:
 
 ```javascript
 function onchallenge (session, method, extra) {
