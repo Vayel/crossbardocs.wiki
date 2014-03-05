@@ -11,5 +11,5 @@ Specific topics:
 * [[Redirection|Redirection]]
 * [[WebSocket Options|WebSocket Options]]
 * [[WebSocket Compression|WebSocket Compression]]
-* [[Authentication Methods|Authentication Methods]]
+* [[Authentication|Authentication]]
 * [[Browser Support|Browser Support]]
