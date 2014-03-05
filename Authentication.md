@@ -35,7 +35,12 @@ All web pages using authenticated WAMP/WebSocket connections can be hosted fully
    "url": "ws://localhost:8080/ws",
    "cookie": {},
    "auth": {
-      "mozilla_persona": {}
+      "mozilla_persona": {
+         "role": {
+            "type": "static",
+            "uri": "com.myapp.user"
+         }
+      }
    }
 }
 ```
@@ -43,6 +48,29 @@ All web pages using authenticated WAMP/WebSocket connections can be hosted fully
 This will enable both Cookie tracking and Mozilla Persona.
 
 > Note: You can activate Mozilla Persona without Cookie tracking. But user will then need to login each and every time via Mozilla Persona, since no Cookie is set to track the authentication.
+
+The above configuration maps any connection which is succesfully authenticated via Mozilla Persona to the **authrole** `com.myapp.user`. The mapped role can then be used on a **realm** to specify permissions the connection will have:
+
+```javascript
+"realms": {
+   "realm1": {
+      "permissions": {
+         "com.myapp.user": {
+            "create": true,
+            "join": true,
+            "access": {
+               "*": {
+                  "publish": true,
+                  "subscribe": true,
+                  "call": true,
+                  "register": true
+               }
+            }
+         }
+      }
+   }
+}
+```
 
 The Mozilla Persona configuration has a couple of options:
 
