@@ -6,10 +6,10 @@ With **Crossbar**.io, *authentication* and *authorization* of WAMP connections a
 
 **Crossbar**.io supports authentication via:
 
- 1. Mozilla Persona
- 2. Client TLS Certificates *(under develeopment)*
- 3. WAMP Challenge-Response *(under develeopment)*
- 4. One-time-token based *(under develeopment)*
+ 1. **Mozilla Persona**
+ 2. **Client TLS Certificates** *(under develeopment)*
+ 3. **WAMP Challenge-Response** *(under develeopment)*
+ 4. **One-time-token based** *(under develeopment)*
 
 During (successful) authentication, **Crossbar**.io will determine an **authid** for the client connecting.
 The **authid** is then mapped to an **authrole**, and the **realm** together with the **authrole** will determine the permissions the client will have.
