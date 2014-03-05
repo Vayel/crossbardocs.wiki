@@ -32,9 +32,9 @@ class TimeService(ApplicationSession):
 
       try:
          reg = yield self.register(utcnow, 'com.timeservice.now')
-         print("Ok, reigstered procedure ({})".format(reg.id))
+         print("Ok, registered procedure for WAMP RPC ({})".format(reg.id))
       except Exception as e:
-         print("failed to register procedure: {}".format(e))
+         print("Failed to register procedure: {}".format(e))
 ```
 
 Lots of more demo application components can be found [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic).
