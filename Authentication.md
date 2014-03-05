@@ -1,17 +1,17 @@
-With **Crossbar**.io, *authentication* and *authorization* of WAMP connections are orthogonal aspects which can be configured on transports and routers running on a node.
+With Crossbar.io, *authentication* and *authorization* of WAMP connections are orthogonal aspects which can be configured on transports and routers running on a node.
 
 *WAMP authentication* is described [[Authorization|Authorization]]. This chapter is about *WAMP authentication* concepts and configuration.
 
 ## Introduction
 
-**Crossbar**.io supports authentication via:
+Crossbar.io supports authentication via:
 
  1. **Mozilla Persona**
  2. **Client TLS Certificates** *(under develeopment)*
  3. **WAMP Challenge-Response** *(under develeopment)*
  4. **One-time-token based** *(under develeopment)*
 
-During (successful) authentication, **Crossbar**.io will determine an **authid** for the client connecting.
+During (successful) authentication, Crossbar.io will determine an **authid** for the client connecting.
 The **authid** is then mapped to an **authrole**, and the **realm** together with the **authrole** will determine the permissions the client will have.
 
 In case of Mozilla Persona, the **authid** will be the email address of the authenticated user.
@@ -66,11 +66,11 @@ The Cookie tracking also has some options:
 }
 ```
 
-* `name` is the field name where **Crossbar**.io will store it's (random) tracking ID within the Cookie set. The default is `"cbtid"`.
+* `name` is the field name where Crossbar.io will store it's (random) tracking ID within the Cookie set. The default is `"cbtid"`.
 * `length` is the length of the value for the tracking ID. The default is 24 (which amounts to 144 bits of randomness). The default should be large enough to reduce the collision probability to essentially zero.
 * `max_age` is the maximum Cookie lifetime in seconds. The default is (approximately) 1 year.
 
-To use Persona based authentication in **Autobahn**|JS, set a challenge handlers that processes Mozilla Persona challenges:
+To use Persona based authentication in Autobahn|JS, set a challenge handlers that processes Mozilla Persona challenges:
 
 ```javascript
 function onchallenge (session, method, extra) {
