@@ -182,12 +182,19 @@ With Nodejs application components, configuration looks like
 ```javascript
 {
    "type": "component.program",
-   "workdir": "..",
-   "command": "nodejs myapp.js --url ws://localhost:8080/ws --realm realm1"
+   "executable": "/usr/bin/node",
+   "arguments": ["timeservice.js"],
+   "workdir": ".."
 }
 ```
 
-The stdio mapping can be set like this (default values shown):
+where
+ * `type` must be `"component.program"`
+ * `executable` must be a fully qualified path to an executable
+ * `arguments` optional list of command line arguments provided to the executable
+ * `workdir` the working directory to run in. This can be an absolute path or a path relative to the Crossbar.io data directory.
+
+The **stdio** mapping can be set like this (default values shown):
 
 ```javascript
 {
@@ -198,19 +205,84 @@ The stdio mapping can be set like this (default values shown):
 }
 ```
 
-A program can also be started getting configuration via stdin
+A program can also be started getting configuration via **stdin**
 
 ```javascript
 {
    "type": "component.program",
+   "executable": "/usr/bin/node",
+   "arguments": ["timeservice.js"],
    "workdir": "..",
-   "command": "nodejs myapp.js",
+   "stdout": "log",
+   "stderr": "log",
    "stdin": "config",
    "config": {
       "url": "ws://localhost:8080/ws",
-      "realm": "realm1"
+      "realm": "realm1",
+      "custom1": 23
    }
 }
+```
+
+This could then be used from Nodejs by reading the configuration from **stdin** before starting services:
+
+```javascript
+var autobahn = require('autobahn');
+var when = require('when');
+
+function read_config() {
+   process.stdin.setEncoding('utf8');
+
+   var buffer = '';
+   var d = when.defer();
+
+   process.stdin.on('readable', function (chunk) {
+      var chunk = process.stdin.read();
+      if (chunk !== null) {
+         buffer += chunk;
+      }
+   });
+
+   process.stdin.on('end', function () {
+      try {
+         var config = JSON.parse(buffer);
+         d.resolve(config);
+      }
+      catch (e) {
+         d.reject(e);
+      }
+   });
+
+   return d.promise;
+}
+
+read_config().then(function (config) {
+
+   var connection = new autobahn.Connection({
+      url: config.url,
+      realm: config.realm}
+   );
+
+   connection.onopen = function (session) {
+
+      function utcnow() {
+         console.log("Someone is calling me;)");
+         now = new Date();
+         return now.toISOString();
+      }
+
+      session.register('com.timeservice.now', utcnow).then(
+         function (registration) {
+            console.log("Procedure registered:", registration.id);
+         },
+         function (error) {
+            console.log("Registration failed:", error);
+         }
+      );
+   };
+
+   connection.open();
+});
 ```
 
 
