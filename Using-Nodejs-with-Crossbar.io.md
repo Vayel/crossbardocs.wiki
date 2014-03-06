@@ -175,9 +175,11 @@ Lots of more demo application components can be found [here](https://github.com/
 
 ## Running Nodesjs components under **Crossbar**.io
 
-In above examples, we started the Nodejs application components manually from the command line. **Crossbar**.io can automatically start at system boot time. When a **Crossbar**.io node starts, application components can be started automatically in background worker processes.
+In above examples, we started the Nodejs application components manually from the command line. This is handy for developement, but for production you probably want an automated start, monitor and restart mechanism.
 
-With Nodejs application components, configuration looks like
+**Crossbar**.io can automatically start at system boot time. Further, when a **Crossbar**.io node starts, application components can be started automatically in background worker processes by **Crossar**.io in turn.
+
+Lets say we want to have our **TimeService** application component be started in Nodejs automatically. Here is a process configuration for that:
 
 ```javascript
 {
@@ -193,6 +195,8 @@ where
  * `executable` must be a fully qualified path to an executable
  * `arguments` optional list of command line arguments provided to the executable
  * `workdir` the working directory to run in. This can be an absolute path or a path relative to the Crossbar.io data directory.
+
+> Note that the executable must be a fully qualified, properly escaped path. E.g. on Windows, the path to the Nodejs executable on my system is `"C:\\Program Files (x86)\\nodejs\\node.exe"`.
 
 The **stdio** mapping can be set like this (default values shown):
 
