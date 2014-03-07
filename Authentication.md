@@ -38,7 +38,7 @@ All web pages using authenticated WAMP/WebSocket connections can be hosted fully
       "mozilla_persona": {
          "role": {
             "type": "static",
-            "uri": "com.myapp.user"
+            "value": "com.myapp.user"
          }
       }
    }
