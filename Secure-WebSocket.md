@@ -103,9 +103,9 @@ openssl x509 -text -noout -in .crossbar/server_cert.pem
 
 ## CA Certificate Import
 
-Both Internet Explorer and Google Chrome on Windows use the Windows OS certificate store.
+On Microsoft Windows, both Internet Explorer and Google Chrome use the Windows OS-wide certificate store. Mozilla Firefox uses an own certificate store unrelated to the Windows OS-wide certificate store.
 
-To import your CA certificate for use with those browsers, renamed the CA certificate file to `*.crt` and double click it:
+To import your CA certificate on Windows for browsers using the Windows certificate store, rename the CA certificate file to `*.crt` and double click it:
 
 ![](https://raw.github.com/crossbario/crossbar/master/docs/shots/windows_cert_import1.png)
 
