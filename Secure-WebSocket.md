@@ -1,5 +1,4 @@
 
-
 Check your OpenSSL version:
 
 ```
@@ -11,15 +10,19 @@ OpenSSL 1.0.1f 6 Jan 2014
 
 ## Self-signed Certificate
 
-To create a new server key pair and a self-signed certificate, follow these steps:
+To create a new server key pair and a self-signed certificate, follow these steps.
 
-1. Create a new key
+### Create key
+
+To create a new key (RSA with 2048 bits):
 
 ```
 openssl genrsa -out server.key 2048
 ```
 
-2. Create a certificate signing request
+### Create Certificate Request
+
+To create a new certificate signing request ("CSR") for the key generated formerly:
 
 ```
 openssl req -new -key server.key -out server.csr
@@ -27,11 +30,15 @@ openssl req -new -key server.key -out server.csr
 
 > Note: to view the contents of a CSR: `openssl req -text -noout -verify -in server.csr`
 
-3. Create a self-signed certificate (valid for 1 year)
+### Create Certificate
+
+To create a new self-signed certificate (valid for 1 year) from the CSR created formerly:
 
 ```
 openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
 ```
+> Note: to view the contents of a certificate: `openssl x509 -text -noout -in server.crt`
+
 
 View a certificate signing request:
 
