@@ -83,12 +83,6 @@ View the CA certificate:
 openssl x509 -in ca_cert.pem -noout -text
 ```
 
-Create a certificate serial file:
-
-```
-echo "00" > ca.srl
-```
-
 Create a server certificate signed by your CA:
 
 ```
