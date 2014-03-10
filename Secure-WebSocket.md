@@ -71,6 +71,8 @@ openssl genrsa -aes256 -out ca_key.pem 4096
 chmod 600 ca_key.pem
 ```
 
+> As "Common Name" (CN), you could choose something like "Tavendo Certificate Authority". This is different from servers, where CN should be the FQDN, and personal certificates, where the CN should be the Email of the person.
+
 Create a certificate for your CA valid for 10 years:
 
 ```
@@ -86,7 +88,9 @@ openssl x509 -in ca_cert.pem -noout -text
 Create a server certificate signed by your CA:
 
 ```
-openssl x509 -req -days 365 -CA ca_cert.pem -CAkey ca_key.pem -CAcreateserial -in .crossbar/server_csr.pem -out .crossbar/server_cert.pem
+openssl x509 -req -days 365 -CA ca_cert.pem -CAkey ca_key.pem -CAcreateserial \
+   -addreject emailProtection -addreject clientAuth -addtrust serverAuth -trustout \
+   -in .crossbar/server_csr.pem -out .crossbar/server_cert.pem
 ```
 
 View the server certificate:
@@ -94,6 +98,10 @@ View the server certificate:
 ```
 openssl x509 -text -noout -verify -in .crossbar/server_cert.pem
 ```
+
+Export the server certificate:
+
+
 
 
 ## Resources
