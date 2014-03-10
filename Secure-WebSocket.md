@@ -16,7 +16,7 @@ To create a new server key pair and a self-signed certificate, follow these step
 To create a new key (RSA with 2048 bits):
 
 ```
-openssl genrsa -out server.key 2048
+openssl genrsa -out .crossbar/server.key 2048
 ```
 
 ### Create Certificate Request
@@ -24,19 +24,19 @@ openssl genrsa -out server.key 2048
 To create a new certificate signing request ("CSR") for the key generated formerly:
 
 ```
-openssl req -new -key server.key -out server.csr
+openssl req -new -key .crossbar/server.key -out .crossbar/server.csr
 ```
 
-> Note: to view the contents of a CSR: `openssl req -text -noout -verify -in server.csr`
+> Note: to view the contents of a CSR: `openssl req -text -noout -verify -in .crossbar/server.csr`
 
 ### Create Certificate
 
 To create a new self-signed certificate (valid for 1 year) from the CSR created formerly:
 
 ```
-openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
+openssl x509 -req -days 365 -in .crossbar/server.csr -signkey .crossbar/server.key -out .crossbar/server.crt
 ```
-> Note: to view the contents of a certificate: `openssl x509 -text -noout -in server.crt`
+> Note: to view the contents of a certificate: `openssl x509 -text -noout -in .crossbar/server.crt`
 
 ### Use Key and Certificate
 
@@ -47,6 +47,13 @@ mv server.key .crossbar
 mv server.crt .crossbar
 ```
 
+### Diffie-Hellman
+
+To use [Diffie-Hellman](http://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange) based key exchange, you need to generate a parameter file:
+
+```
+openssl dhparam -2 1024 -out .crossbar/dh.param
+```
 
 ## Resources
 
