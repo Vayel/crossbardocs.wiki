@@ -67,8 +67,7 @@ See:
 Create a new private key for your CA:
 
 ```
-mkdir ca
-openssl genrsa -aes256 -out ca_key.pem 2048
+openssl genrsa -aes256 -out ca_key.pem 4096
 chmod 600 ca_key.pem
 ```
 
@@ -76,6 +75,12 @@ Create a certificate for your CA valid for 10 years:
 
 ```
 openssl req -new -x509 -days 3650 -extensions v3_ca -key ca_key.pem -out ca_cert.pem
+```
+
+View the CA certificate:
+
+```
+openssl x509 -in ca_cert.pem -noout -text
 ```
 
 Create a certificate serial file:
@@ -87,10 +92,10 @@ echo "00" > ca.srl
 Create a server certificate signed by your CA:
 
 ```
-openssl x509 -req -in .crossbar/server_csr.pem -CA ca_cert.pem -CAkey ca_key.pem -CAserial ca.srl -out .crossbar/server_cert.pem
+openssl x509 -req -days 365 -CA ca_cert.pem -CAkey ca_key.pem -CAcreateserial -in .crossbar/server_csr.pem -out .crossbar/server_cert.pem
 ```
 
-Show the certificate:
+View the server certificate:
 
 ```
 openssl x509 -text -noout -verify -in .crossbar/server_cert.pem
