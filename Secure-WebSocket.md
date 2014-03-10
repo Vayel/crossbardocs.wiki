@@ -78,10 +78,22 @@ Create a certificate for your CA valid for 10 years:
 openssl req -new -x509 -days 3650 -extensions v3_ca -key ca_key.pem -out ca_cert.pem
 ```
 
+Create a certificate serial file:
+
+```
+echo "00" > ca.srl
+```
+
 Create a server certificate signed by your CA:
 
 ```
-openssl x509 -req -days 365 -in .crossbar/server_csr.pem -signkey ca_key.pem -out .crossbar/server_cert.pem
+openssl x509 -req -in .crossbar/server_csr.pem -CA ca_cert.pem -CAkey ca_key.pem -CAserial ca.srl -out .crossbar/server_cert.pem
+```
+
+Show the certificate:
+
+```
+openssl x509 -text -noout -verify -in .crossbar/server_cert.pem
 ```
 
 
