@@ -16,27 +16,30 @@ To create a new server key pair and a self-signed certificate, follow these step
 To create a new key (RSA with 2048 bits):
 
 ```
-openssl genrsa -out .crossbar/server.key 2048
+openssl genrsa -out .crossbar/server_key.pem 2048
+chmod 600 .crossbar/server_key.pem
 ```
+
+> A server key must not be protected with a passphrase, since it needs to be loaded unattended. However, you should make sure that file permissions are set so that only the user under which the server starts is able to read the key.
 
 ### Create Certificate Request
 
 To create a new certificate signing request ("CSR") for the key generated formerly:
 
 ```
-openssl req -new -key .crossbar/server.key -out .crossbar/server.csr
+openssl req -new -key .crossbar/server_key.pem -out .crossbar/server_csr.pem
 ```
 
-> Note: to view the contents of a CSR: `openssl req -text -noout -verify -in .crossbar/server.csr`
+> Note: to view the contents of a CSR: `openssl req -text -noout -verify -in .crossbar/server_csr.pem`
 
 ### Create Certificate
 
 To create a new self-signed certificate (valid for 1 year) from the CSR created formerly:
 
 ```
-openssl x509 -req -days 365 -in .crossbar/server.csr -signkey .crossbar/server.key -out .crossbar/server.crt
+openssl x509 -req -days 365 -in .crossbar/server_csr.pem -signkey .crossbar/server_key.pem -out .crossbar/server_cert.pem
 ```
-> Note: to view the contents of a certificate: `openssl x509 -text -noout -in .crossbar/server.crt`
+> Note: to view the contents of a certificate: `openssl x509 -text -noout -in .crossbar/server_cert.pem`
 
 ### Use Key and Certificate
 
@@ -52,12 +55,29 @@ mv server.crt .crossbar
 To use [Diffie-Hellman](http://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange) based key exchange, you need to generate a parameter file:
 
 ```
-openssl dhparam -2 1024 -out .crossbar/dh.param
+openssl dhparam -2 1024 -out .crossbar/dhparam.pem
 ```
 
 See:
  * [OpenSSL man page](http://linux.die.net/man/1/dhparam)
  * [OpenSSL API documentation](http://linux.die.net/man/3/ssl_ctx_set_tmp_dh)
+
+## Certificate Authority
+
+Create a new private key for your CA:
+
+```
+openssl genrsa -aes256 -out .crossbar/ca_key.pem 2048
+chmod 600 .crossbar/ca_key.pem
+```
+
+Create a certificate for your CA valid for 10 years:
+
+```
+openssl req -new -x509 -days 3650 -extensions v3_ca -key .crossbar/ca_key.pem -out .crossbar/ca_cert.pem
+```
+
+
 
 ## Resources
 
