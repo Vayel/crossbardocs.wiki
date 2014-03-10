@@ -1,4 +1,3 @@
-
 Check your OpenSSL version:
 
 ```
@@ -39,16 +38,16 @@ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
 ```
 > Note: to view the contents of a certificate: `openssl x509 -text -noout -in server.crt`
 
+### Use Key and Certificate
 
-View a certificate signing request:
-
-```
-openssl req -text -noout -verify -in server.csr
-```
+To use the new key and certificate on your **Crossbar**.io server, move the key and certificate files to the **Crossbar**.io data directory:
 
 ```
-openssl req -new -key server.key -out server.csr
-openssl x509 -req -days 3650 -in server.csr -signkey server.key -out server.crt
-openssl x509 -in server.crt -out server.pem
+mv server.key .crossbar
+mv server.crt .crossbar
 ```
-https://www.sslshopper.com/article-most-common-openssl-commands.html
+
+
+## Resources
+
+ * [The Most Common OpenSSL Commands](https://www.sslshopper.com/article-most-common-openssl-commands.html)
