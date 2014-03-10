@@ -91,20 +91,15 @@ Create a server certificate signed by your CA:
 
 ```
 openssl x509 -req -days 365 -CA ca_cert.pem -CAkey ca_key.pem -CAcreateserial \
-   -addreject emailProtection -addreject clientAuth -addtrust serverAuth -trustout \
+   -addreject emailProtection -addreject clientAuth -addtrust serverAuth \
    -in .crossbar/server_csr.pem -out .crossbar/server_cert.pem
 ```
 
 View the server certificate:
 
 ```
-openssl x509 -text -noout -verify -in .crossbar/server_cert.pem
+openssl x509 -text -noout -in .crossbar/server_cert.pem
 ```
-
-Export the server certificate:
-
-
-
 
 ## Resources
 
