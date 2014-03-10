@@ -55,6 +55,10 @@ To use [Diffie-Hellman](http://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_
 openssl dhparam -2 1024 -out .crossbar/dh.param
 ```
 
+See:
+ * [OpenSSL man page](http://linux.die.net/man/1/dhparam)
+ * [OpenSSL API documentation](http://linux.die.net/man/3/ssl_ctx_set_tmp_dh)
+
 ## Resources
 
  * [The Most Common OpenSSL Commands](https://www.sslshopper.com/article-most-common-openssl-commands.html)
