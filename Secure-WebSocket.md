@@ -101,6 +101,31 @@ View the server certificate:
 openssl x509 -text -noout -in .crossbar/server_cert.pem
 ```
 
+## CA Certificate Import
+
+Both Internet Explorer and Google Chrome on Windows use the Windows OS certificate store.
+
+To import your CA certificate for use with those browsers, renamed the CA certificate file to `*.crt` and double click it:
+
+![](https://github.com/crossbario/crossbar/blob/master/docs/shots/windows_cert_import1.png)
+
+start the import wizard:
+
+![](https://github.com/crossbario/crossbar/blob/master/docs/shots/windows_cert_import2.png)
+
+make sure you manually select the "Trusted Root Certificate" store:
+
+![](https://github.com/crossbario/crossbar/blob/master/docs/shots/windows_cert_import3.png)
+
+.. continue ..
+
+![](https://github.com/crossbario/crossbar/blob/master/docs/shots/windows_cert_import4.png)
+
+verify the CA certificate fingerprint:
+
+![](https://github.com/crossbario/crossbar/blob/master/docs/shots/windows_cert_import5.png)
+
+
 ## Resources
 
  * [The Most Common OpenSSL Commands](https://www.sslshopper.com/article-most-common-openssl-commands.html)
