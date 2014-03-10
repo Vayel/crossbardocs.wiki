@@ -15,7 +15,7 @@ The **web** transport allows to create a Web server with distinct paths providin
 
 **Example 1**
 
-```
+```javascript
 {
    "type": "websocket",
    "endpoint": {
@@ -28,6 +28,7 @@ The **web** transport allows to create a Web server with distinct paths providin
 
 **Example 2**
 
+```javascript
 {
    "type": "websocket",
    "endpoint": {
@@ -38,12 +39,13 @@ The **web** transport allows to create a Web server with distinct paths providin
    },
    "url": "ws://myhost.example.com:8080"
 }
+```
 
 ### Web Transport
 
 **Example 1**
 
-```
+```javascript
 {
    "type": "web",
    "endpoint": {
