@@ -30,6 +30,8 @@ To create a new certificate signing request ("CSR") for the key generated former
 openssl req -new -key .crossbar/server_key.pem -out .crossbar/server_csr.pem
 ```
 
+You must set the "Common Name" (CN) to the fully qualified domain name of the server, e.g. `server23.tavendo.com`. Do NOT include a port number - a certificate is always for a server, not a service running on a specific port.
+
 > Note: to view the contents of a CSR: `openssl req -text -noout -verify -in .crossbar/server_csr.pem`
 
 ### Create Certificate
