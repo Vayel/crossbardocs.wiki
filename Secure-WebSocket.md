@@ -107,23 +107,23 @@ Both Internet Explorer and Google Chrome on Windows use the Windows OS certifica
 
 To import your CA certificate for use with those browsers, renamed the CA certificate file to `*.crt` and double click it:
 
-![](https://github.com/crossbario/crossbar/blob/master/docs/shots/windows_cert_import1.png)
+![](https://raw.github.com/crossbario/crossbar/master/docs/shots/windows_cert_import1.png)
 
 start the import wizard:
 
-![](https://github.com/crossbario/crossbar/blob/master/docs/shots/windows_cert_import2.png)
+![](https://raw.github.com/crossbario/crossbar/master/docs/shots/windows_cert_import2.png)
 
 make sure you manually select the "Trusted Root Certificate" store:
 
-![](https://github.com/crossbario/crossbar/blob/master/docs/shots/windows_cert_import3.png)
+![](https://raw.github.com/crossbario/crossbar/master/docs/shots/windows_cert_import3.png)
 
 .. continue ..
 
-![](https://github.com/crossbario/crossbar/blob/master/docs/shots/windows_cert_import4.png)
+![](https://raw.github.com/crossbario/crossbar/master/docs/shots/windows_cert_import4.png)
 
 verify the CA certificate fingerprint:
 
-![](https://github.com/crossbario/crossbar/blob/master/docs/shots/windows_cert_import5.png)
+![](https://raw.github.com/crossbario/crossbar/master/docs/shots/windows_cert_import5.png)
 
 
 ## Resources
