@@ -10,6 +10,8 @@ pypy get-pip.py
 pip install crossbar
 ```
 
+> If you run into troubles with above binary distribution, you might also try [this](https://github.com/squeaky-pl/portable-pypy).
+
 To check the installation:
 
 ```
