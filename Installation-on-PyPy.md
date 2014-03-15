@@ -62,7 +62,7 @@ crossbar init
 crossbar start
 ```
 
-You should see **Crossbar**.io starting:
+You should see **Crossbar**.io starting (give it 10-20s to start):
 
 ```
 oberstet@corei7ub1310:~/cb1$ crossbar start
@@ -87,5 +87,10 @@ oberstet@corei7ub1310:~/cb1$ crossbar start
 
 Now open `http://localhost:8080` in your browser.
 
+**Crossbar**.io will have started two processes:
 
-
+```
+ubuntu@ip-10-34-229-238:~/scm/crossbar/crossbar2$ pgrep -lf Crossbar
+13743 Crossbar.io Node Controller
+13748 Crossbar.io Worker
+```
