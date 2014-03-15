@@ -1,4 +1,25 @@
-To install **Crossbar**.io together with [PyPy](http://pypy.org/) on Linux:
+To install **Crossbar**.io together with [PyPy](http://pypy.org/) on Linux, follow this recipe. This was tested on Ubuntu 13.10 desktop and on Amazon EC2 with Ubuntu 13.10 server, both 64 bit.
+
+Check your kernel version (for multi-core support, you will need at least Linux Kernel 3.9):
+
+```
+sudo -r
+```
+
+Optionally, update your system:
+
+```
+sudo apt-get update
+```
+
+Install development tools (if you don't have those):
+
+```
+sudo apt-get install build-essential
+sudo apt-get install libssl-dev
+```
+
+Then install PyPy:
 
 ```
 cd $HOME
@@ -7,10 +28,14 @@ tar xvjf pypy-2.2.1-linux64.tar.bz2
 export PATH=$HOME/pypy-2.2.1-linux64/bin:${PATH}
 wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
 pypy get-pip.py
+```
+> If you run into troubles with above binary distribution, you might also try [this](https://github.com/squeaky-pl/portable-pypy).
+
+And install **Crossbar**.io:
+
+```
 pip install crossbar
 ```
-
-> If you run into troubles with above binary distribution, you might also try [this](https://github.com/squeaky-pl/portable-pypy).
 
 To check the installation:
 
