@@ -26,4 +26,7 @@ Login to the server and make sure you restrict the key's file permissions
 ```
 cd /home/serveruser
 chmod 600 server_key.pem
+chmod 644 server_cert.pem
 ```
+
+> This step is extremely important, especially since we removed the passphrase from the private key! The certificate file is non-critical.
