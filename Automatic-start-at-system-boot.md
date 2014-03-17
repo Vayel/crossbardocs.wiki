@@ -16,7 +16,10 @@ sudo vi /etc/service/crossbar/run
 ```
 #!/bin/sh
 
-exec /usr/bin/setuidgid ubuntu /home/ubuntu/pypy-2.2.1-linux64/bin/crossbar start --cbdir /home/ubuntu/cbdemo/.crossbar
+exec /usr/bin/setuidgid ubuntu \
+   /home/ubuntu/pypy-2.2.1-linux64/bin/crossbar start \
+   --cbdir /home/ubuntu/cbdemo/.crossbar \
+   --logdir /home/ubuntu/cbdemo/.crossbar/log
 ```
 
 ```
@@ -41,6 +44,9 @@ exit 0
 sudo svstat /etc/service/crossbar/
 ```
 
+## Logging
+
+
 
 ```
 sudo mkdir /etc/service/crossbar/log
@@ -53,9 +59,18 @@ sudo vi /etc/service/crossbar/log/run
 ```
 #!/bin/sh
 
-exec /usr/bin/multilog t /home/ubuntu/cbdemo/.crossbar
+mkdir -p /home/ubuntu/cbdemo/.crossbar/log
+chown -R ubuntu:ubuntu /home/ubuntu/cbdemo/.crossbar/log
+exec 2>&1
+exec /usr/bin/setuidgid ubuntu /usr/bin/multilog t s10485760 n5 '!tai64nlocal' /home/ubuntu/cbdemo/.crossbar/log
 ```
 
 ```
 sudo chmod +x /etc/service/crossbar/log/run
+```
+
+```
+ubuntu@ip-10-229-126-122:~$ sudo svstat /etc/service/crossbar /etc/service/crossbar/log/
+/etc/service/crossbar: up (pid 1016) 170 seconds
+/etc/service/crossbar/log/: up (pid 1014) 170 seconds
 ```
