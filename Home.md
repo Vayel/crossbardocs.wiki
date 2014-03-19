@@ -9,8 +9,6 @@ Specific topics:
 * [[Static Web|Static Web]]
 * [[CGI Scripts|CGI Scripts]]
 * [[Redirection|Redirection]]
-* [[WebSocket Options|WebSocket Options]]
-* [[WebSocket Compression|WebSocket Compression]]
 * [[Authentication|Authentication]]
 * [[Browser Support|Browser Support]]
 
@@ -21,6 +19,8 @@ Specific topics:
 ## Going to Production
 * [[Running on privileged ports|Running on privileged ports]]
 * [[Secure WebSocket and HTTPS|Secure WebSocket and HTTPS]]
+* [[WebSocket Options|WebSocket Options]]
+* [[WebSocket Compression|WebSocket Compression]]
 * [[Automatic startup and restart|Automatic startup and restart]]
 
 ## Compliance and Performance Testing
