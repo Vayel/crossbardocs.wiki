@@ -1,9 +1,11 @@
-For production use, it is strongly recommended to run WebSocket *always* over TLS ("secure WebSocket"). This is for mainly two reasons:
+For production use, it is strongly recommended to run WebSocket *always* over TLS ("secure WebSocket"). 
+
+This is for mainly two reasons:
 
 * keeping your and your user's data confidential
 * avoiding issues with WebSocket on networks that employ so-called intermediaries (proxies, caches, firewalls)
 
-The latter is especially important on locked down enterprise environments and on mobile operator networks. By using secure WebSocket ("wss"), WebSocket will work in almost all circumstances (exceptions potentially being TLS interception / MITM proxies).
+> The latter is especially important on locked down enterprise environments and on mobile operator networks. By using secure WebSocket ("wss"), WebSocket will work in almost all circumstances (exceptions potentially being TLS interception / MITM proxies).
 
 **Crossbar**.io has full support for running secure WebSocket and HTTPS.
 
@@ -100,8 +102,13 @@ The `ciphers` parameter must be in the format as used by OpenSSL, and the OpenSS
 
 We strongly recommend to test your server using the [SSL Server Test](https://www.ssllabs.com/ssltest/) provided by Qualys SSL Labs.
 
+## Using Self-signed Certificates
 
-Check your OpenSSL version:
+For production use, the use of self-signed certificates is *not recommended*. However, for testing, development, Intranet or controlled deployments, you can of course.
+
+The following provides a recipe for creating a new server key and self-signed certificate for use with **Crossbar**.io.
+
+First, check your OpenSSL version:
 
 ```
 C:\Users\oberstet>openssl version
@@ -110,13 +117,7 @@ OpenSSL 1.0.1f 6 Jan 2014
 
 > If running on Windows, make sure you start the command shell "as administrator". It seems OpenSSL requires this at least during key generation.
 
-## Self-signed Certificate
-
-To create a new server key pair and a self-signed certificate, follow these steps.
-
-### Create key
-
-To create a new key (RSA with 2048 bits):
+Then, create a new server key (RSA with 2048 bits in this case):
 
 ```
 openssl genrsa -out .crossbar/server_key.pem 2048
@@ -125,9 +126,7 @@ chmod 600 .crossbar/server_key.pem
 
 > A server key must not be protected with a passphrase, since it needs to be loaded unattended. However, you should make sure that file permissions are set so that only the user under which the server starts is able to read the key.
 
-### Create Certificate Request
-
-To create a new certificate signing request ("CSR") for the key generated formerly:
+Next, create a new certificate signing request ("CSR") for the key generated formerly:
 
 ```
 openssl req -new -key .crossbar/server_key.pem -out .crossbar/server_csr.pem
@@ -137,35 +136,18 @@ You must set the "Common Name" (CN) to the fully qualified domain name (or IP ad
 
 > Note: to view the contents of a CSR: `openssl req -text -noout -verify -in .crossbar/server_csr.pem`
 
-### Create Certificate
-
-To create a new self-signed certificate (valid for 1 year) from the CSR created formerly:
+Finally, create a new self-signed certificate (valid for 1 year) from the CSR created formerly:
 
 ```
 openssl x509 -req -days 365 -in .crossbar/server_csr.pem -signkey .crossbar/server_key.pem -out .crossbar/server_cert.pem
 ```
 > Note: to view the contents of a certificate: `openssl x509 -text -noout -in .crossbar/server_cert.pem`
 
-### Use Key and Certificate
+## Useful Resources
 
-To use the new key and certificate on your **Crossbar**.io server, move the key and certificate files to the **Crossbar**.io data directory:
-
-```
-mv server.key .crossbar
-mv server.crt .crossbar
-```
-
-### Diffie-Hellman
-
-To use [Diffie-Hellman](http://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange) based key exchange, you need to generate a parameter file:
-
-```
-openssl dhparam -2 1024 -out .crossbar/dhparam.pem
-```
-
-See:
  * [OpenSSL man page](http://linux.die.net/man/1/dhparam)
  * [OpenSSL API documentation](http://linux.die.net/man/3/ssl_ctx_set_tmp_dh)
+
 
 ## Certificate Authority
 
