@@ -12,7 +12,8 @@ Specific topics:
 * [[Installation on PyPy|Installation on PyPy]]
 * [[Installation on Windows|Installation on Windows]]
 
-## Web Serving
+## Transport & Service Configuration
+* [[WebSocket Transports|WebSocket Transports]]
 * [[Web Transports and Services|Web Transports and Services]]
   - [[Static Web Service|Static Web Service]]
   - [[CGI Script Service|CGI Script Service]]
