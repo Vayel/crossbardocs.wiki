@@ -1,5 +1,3 @@
-## Prerequisites
-
 We provide a bundle with binary installers for Windows for convenience [here](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip). For building yourself, see [here](https://github.com/oberstet/scratchbox/wiki/Creating-Windows-Installers-for-Python-Extension-Packages).
 
 The binaries are setting up the latest Python 2.7 32-bit (which we recommend for both Windows 32-bit and Windows 64-bit).
@@ -31,8 +29,6 @@ Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/cr
 
 Note that for Oracle you will need Oracle database drivers installed as well.
 
-## Installation
-
 > Make sure you have `C:\Python27\` and `C:\Python27\Scripts` on your `PATH`.
 
 Open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
@@ -45,9 +41,7 @@ To upgrade **Crossbar**.io to a new version:
 
     pip install --upgrade crossbar
 
-## Test
-
-Open a Windows command shell and type
+To test the installation, open a Windows command shell and type
 
     crossbar version
 
@@ -64,16 +58,42 @@ UTF8 Validator  : wsaccel-0.6.2
 XOR Masker      : wsaccel-0.6.2
 ```
 
-## Run
-
-Open a Windows command shell and create a new **Crossbar**.io node
+To create a new **Crossbar**.io node and start it:
 
 ```
 cd C:\Temp
-mkdir test1
-cd test1
+mkdir cb1
+cd cb1
 crossbar init
 crossbar start
+```
+
+You should see Crossbar.io starting (when running on PyPy, give it 10-20s to start):
+
+```
+2014-03-19 11:32:48+0100 [Controller 2724] Log opened.
+2014-03-19 11:32:48+0100 [Controller 2724] ============================== Crossbar.io ==============================
+
+2014-03-19 11:32:48+0100 [Controller 2724] Crossbar.io 0.9.1 node starting
+2014-03-19 11:32:49+0100 [Controller 2724] Warning, could not set process title (setproctitle not installed)
+2014-03-19 11:32:49+0100 [Controller 2724] WampWebSocketServerFactory starting on 9000
+2014-03-19 11:32:49+0100 [Controller 2724] Starting factory <autobahn.twisted.websocket.WampWebSocketServerFactory instance at 0x03388AF8>
+2014-03-19 11:32:49+0100 [Controller 2724] Worker PID 3392 process connected
+2014-03-19 11:32:49+0100 [Worker 3392] Log opened.
+2014-03-19 11:32:49+0100 [Worker 3392] Warning, could not set process title (setproctitle not installed)
+2014-03-19 11:32:49+0100 [Worker 3392] Starting from node directory c:\Temp\cb1\.crossbar.
+2014-03-19 11:32:49+0100 [Worker 3392] Running on IOCPReactor reactor.
+2014-03-19 11:32:50+0100 [Worker 3392] Entering event loop ..
+2014-03-19 11:32:50+0100 [Worker 3392] Connected to node router.
+2014-03-19 11:32:50+0100 [Worker 3392] Procedures registered.
+2014-03-19 11:32:50+0100 [Controller 2724] Worker 3392: Router started (101)
+2014-03-19 11:32:50+0100 [Controller 2724] Worker 3392: Realm started on router 101 (None)
+2014-03-19 11:32:50+0100 [Controller 2724] Worker 3392: Class 'crossbar.demo.TimeService' (1) started in realm 'realm1' on router 101
+2014-03-19 11:32:50+0100 [Controller 2724] Worker 3392: Class 'crossbar.demo.TickService' (2) started in realm 'realm1' on router 101
+2014-03-19 11:32:50+0100 [Controller 2724] Worker 3392: Transport web/tcp (1) started on router 101
+2014-03-19 11:32:50+0100 [Worker 3392] Site starting on 8080
+2014-03-19 11:32:50+0100 [Worker 3392] Starting factory <twisted.web.server.Site instance at 0x034385D0>
+...
 ```
 
 Open `http://localhost:8080` in your browser. You should see a 404 page rendered by **Crossbar**.io.
