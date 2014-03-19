@@ -22,7 +22,7 @@ sudo apt-get install build-essential
 sudo apt-get install libssl-dev
 ```
 
-Then install PyPy:
+Then install PyPy and [pip](http://pip.readthedocs.org/en/latest/installing.html):
 
 ```
 cd $HOME
