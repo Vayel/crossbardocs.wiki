@@ -13,9 +13,10 @@ Specific topics:
 * [[Installation on Windows|Installation on Windows]]
 
 ## Web Serving
-* [[Static Web|Static Web]]
-* [[CGI Scripts|CGI Scripts]]
-* [[Redirection|Redirection]]
+* [[Web Transports and Services|Web Transports and Services]]
+* [[Static Web Service|Static Web Service]]
+* [[CGI Script Service|CGI Script Service]]
+* [[Web Redirection Service|Web Redirection Service]]
 
 ## Going to Production
 * [[Running on privileged ports|Running on privileged ports]]
