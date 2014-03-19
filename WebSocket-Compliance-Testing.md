@@ -16,7 +16,7 @@ Install the testsuite:
 
 ```
 pip install -U autobahntestsuite
-`` 
+```
 
 Create a **Crossbar**.io node with a testee configuration
 
