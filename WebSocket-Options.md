@@ -17,6 +17,8 @@ To set options on a WebSocket transport, add an `options` dictionary to the tran
 
 Above will run a WebSocket transport, but disable the automatic rendering of a server status page when the WebSocket server is accessed from a regular Web client that does not upgrade to WebSocket.
 
+## Available Options
+
 The available options are:
 
  * `external_port`: The *external* visible port this service be reachable under (i.e. when running behind a L2/L3 forwarding device) (default: **null**)
