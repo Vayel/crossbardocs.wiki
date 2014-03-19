@@ -4,7 +4,7 @@ This can be useful to have custom parameters accessible from JavaScript running 
 
 Here is an example **Web Transport** configuration that includes a **JSON Value Service** on the subpath `config`:
 
-```
+```javascript
 {
    "type": "web",
    "endpoint": {
@@ -36,7 +36,7 @@ Here is an example **Web Transport** configuration that includes a **JSON Value 
 
 When you open `http://localhost:8080/config` in your browser, you should get
 
-```
+```javascript
 {
    "param1": "foobar", 
    "param2": [
