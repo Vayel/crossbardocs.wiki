@@ -20,6 +20,7 @@ Specific topics:
  
 ## Going to Production
 * [[Running on privileged ports|Running on privileged ports]]
+* [[Secure WebSocket and HTTPS|Secure WebSocket and HTTPS]]
 * [[Automatic startup and restart|Automatic startup and restart]]
 
 ## Compliance and Performance Testing
