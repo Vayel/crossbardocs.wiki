@@ -93,6 +93,6 @@ For production, you might want to limit this. Here is what we recommend:
 }
 ```
 
-Note: turning off "context takeover" will severly limit the usefulness of compression altogether.
+> Note: turning off "context takeover" will severly limit the usefulness of compression altogether.
 
 Above parameter suggestions are based on [expert advice](http://www.ietf.org/mail-archive/web/hybi/current/msg10222.html). You can use [this tool](https://github.com/zaphoyd/ws-pmce-stats) to test parameter sets yourself.
