@@ -98,9 +98,35 @@ openssl dhparam -2 1024 -out .crossbar/dhparam.pem
 
 The use of Diffie-Hellman key exchange is desirable, since this provides [Perfect Forward Secrecy (PFS)](http://en.wikipedia.org/wiki/Forward_secrecy). Without a DH parameter file, no Diffie-Hellman based ciphers will be used, even if configured to do so.
 
+### Elliptic Curve Ciphers
+
+Using elliptic curve based ciphers ("ECDH/ECDHE") is generally considered desirable, since shorter keys than RSA support strong encryption already consuming less CPU cycles.
+
+EC crypto is fully supported by **Crossbar**.io, if the underlying OpenSSL library supports EC. You can check like this:
+
+```
+openssl ecparam -list_curves
+```
+
+**Crossbar**.io uses the `prime256v1` curve by default.
+
+`prime256v1`(X9.62/SECG) is an elliptic curve over a 256 bit prime field. This is elliptic curve "NIST P-256" from [here](http://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-4.pdf).
+
+This seems to be the most [widely used curve](http://crypto.stackexchange.com/questions/11310/with-openssl-and-ecdhe-how-to-show-the-actual-curve-being-used) and researchers [think](https://twitter.com/hyperelliptic/status/394258454342148096) it is "ok" (other than wrt timing attacks etc that might lurk inside OpenSSL itself).
+
 ### Ciphers
 
-**Crossbar**.io will by default already run a very strong set of ciphers. You should only change the `ciphers` if you know what you are doing.
+**Crossbar**.io will by default runs a very strong and conservative set of ciphers:
+
+```
+ECDHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-SHA256:DHE-RSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:DHE-RSA-AES128-SHA
+```
+
+Above configuration activates exactly 6 ciphers to be used, all of which provide **Forward Secrecy**.
+
+**Note that the default configuration does not support Windows XP!**. If you must support XP, you will need to modify the ciphers configuration.
+
+In general, you should only change the `ciphers` if you know what you are doing.
 
 The `ciphers` parameter must be in the format as used by OpenSSL, and the OpenSSL library version installed on the system must support the ciphers configured to make same actually available. If your OpenSSL version installed does not support a configured cipher (e.g. ECDH elliptic curve based), the ciphers not available will simply be skipped.
 
