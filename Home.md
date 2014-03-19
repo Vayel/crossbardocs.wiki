@@ -14,7 +14,11 @@ Specific topics:
 * [[Authentication|Authentication]]
 * [[Browser Support|Browser Support]]
 
-Production:
+## Installation
+* [[Installation on PyPy|Installation on PyPy]]
+* [[Installation on Windows|Installation on Windows]]
+ 
+## Production
 
 * [[Automatic startup and restart|Automatic startup and restart]]
 
