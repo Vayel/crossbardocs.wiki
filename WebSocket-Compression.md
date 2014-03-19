@@ -35,10 +35,9 @@ That's it.
 
 **Crossbar**.io will now negotiate the **permessage-deflate** extension with any client connecting during the WebSocket opening handshake.
 
-Here is how the WebSocket opening handshake will look like with above parameters (Chrome as client):
+Here is how the WebSocket opening handshake will look like (Chrome as client) with further parameters set (see below):
 
 ![](https://github.com/crossbario/crossbar/raw/master/docs/shots/ws_compr1.png)
-
 
 ## Compression Options
 
