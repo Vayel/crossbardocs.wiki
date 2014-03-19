@@ -111,3 +111,20 @@ To check status:
 sudo svstat /etc/service/crossbar
 ```
 
+By default - if given `--logdir` option - **Crossbar**.io will create daily rotated log files in the directory specified:
+
+```
+ubuntu@ip-10-229-126-122:~$ ls -la /home/ubuntu/cbdemo/.crossbar/log
+total 28
+drwxr-xr-x 2 ubuntu ubuntu  4096 Mar 18 04:15 .
+drwxrwxr-x 3 ubuntu ubuntu  4096 Mar 17 16:14 ..
+-rw-r--r-- 1 ubuntu ubuntu  2737 Mar 18 08:13 node.log
+-rw-r--r-- 1 ubuntu ubuntu 13915 Mar 17 16:14 node.log.2014_3_17
+```
+
+To watch the log file:
+
+```
+tail -f /home/ubuntu/cbdemo/.crossbar/log/node.log
+```
+
