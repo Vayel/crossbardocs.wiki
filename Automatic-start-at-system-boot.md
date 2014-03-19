@@ -1,4 +1,15 @@
+For running **Crossbar**.io in production, you might want to:
+
+* automatically start **Crossbar**.io at system boot as a daemon (background service) and under a dedicated service user (non-root)
+* automatically restart **Crossbar**.io if it exits (either deliberately, or by accident)
+
+There are different approaches and tools to accomplish above.
+
 The following describes how to monitor and restart **Crossbar**.io automatically using [Daemontools](http://cr.yp.to/daemontools.html).
+
+**Daemontools** is a simple, effective, highly secure tool create by [Dan Bernstein](http://en.wikipedia.org/wiki/Daniel_J._Bernstein) (aka "djb").
+
+## Installation
 
 ```
 sudo apt-get install daemontools
