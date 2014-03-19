@@ -142,6 +142,51 @@ openssl x509 -req -days 365 -in .crossbar/server_csr.pem -signkey .crossbar/serv
 > Note: to view the contents of a certificate: `openssl x509 -text -noout -in .crossbar/server_cert.pem`
 
 
+## Using commercial certificates
+
+For production use, you will usually deploy certificates issues by commercial CAs, since only for those, browsers will have the CA certificates preinstalled, and hence users won't be bothered with invalid certificate dialogs.
+
+> If you are looking for a free certificate, we recommend [StartSSL](http://www.startssl.com/).
+
+Remove the passphrase protection from the private key with the OpenSSL (should there be any):
+
+```
+openssl rsa -in server_key_with_passphrase.pem -out server_key.pem
+```
+
+> Note: This is needed since we want the server to start automatically without administrator interaction.
+
+Append any intermediate CA certificates to the server certificate:
+
+```
+cat ../sub.class1.server.sha2.ca.pem >> server_cert.pem
+```
+
+> The certificates must be in PEM format and must be sorted starting with the subject's certificate (actual client or server certificate), followed by *intermediate* CA certificates if applicable, but *excluding* the
+> highest level (root) CA.
+
+Upload the key and certificate to your server host:
+
+```
+scp server_cert.pem server_key.pem serveruser@server.example.com:/home/serveruser
+```
+
+Login to the server and make sure you restrict the key's file permissions
+
+```
+cd /home/serveruser
+chmod 600 server_key.pem
+chmod 644 server_cert.pem
+```
+
+> This step is extremely important, especially since we removed the passphrase from the private key! The certificate file is non-critical.
+
+Move the files to your **Crossbar**.io node directory:
+
+```
+mv server_key.pem server_cert.pem .crossbar
+```
+
 ## Creating your own Certificate Authority
 
 The following recipe is for creating your own root certificate authority ("CA"), and certify your server certificates with your own CA to create server certificates.
