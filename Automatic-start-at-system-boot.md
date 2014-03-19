@@ -14,8 +14,7 @@ The following describes how to monitor and restart **Crossbar**.io automatically
 To install Daemontools on Debian based systems (Ubuntu et al):
 
 ```
-sudo apt-get install daemontools
-sudo apt-get install daemontools-run
+sudo apt-get install csh daemontools daemontools-run
 ```
 
 This will install a couple of tools including
@@ -65,15 +64,7 @@ Make the run script executable:
 sudo chmod +x /etc/service/crossbar/run
 ```
 
-## Boot startup
-
-Install the C shell:
-
-```
-sudo apt-get install csh
-```
-
-Make Daemontools start automatically at system boot:
+To make Daemontools start automatically at system boot:
 
 ```
 sudo vi /etc/rc.local
