@@ -67,7 +67,7 @@ UTF8 Validator  : autobahn
 XOR Masker      : autobahn
 ```
 
-To start **Crossbar**.io
+To create a new **Crossbar**.io node and start it:
 
 ```
 cd $HOME
