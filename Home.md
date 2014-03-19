@@ -20,7 +20,7 @@ Specific topics:
   - [[Web Redirection Service|Web Redirection Service]]
   - [[JSON Value Service|JSON Value Service]]
   - [[WSGI Host Service|WSGI Host Service]]
-  - [[WAMP-Long-Poll Service|WAMP-Long-Poll Service]]
+  - [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
 
 ## Going to Production
 * [[Running on privileged ports|Running on privileged ports]]
