@@ -1,8 +1,8 @@
 **Crossbar**.io is built on an advanced and complete WebSocket implementation that exposes various options and tunables you might be interested in, especially if you take your server to production.
 
-For options related to WebSocket compression, please see [[here|Getting Started]]
+> For options related to WebSocket compression, please see [[here|WebSocket Compression]].
 
-To set options on a WebSocket transport, here is an example:
+To set options on a WebSocket transport, add an `options` dictionary to the transport configuration part. Here is an example:
 
 ```javascript
 {
