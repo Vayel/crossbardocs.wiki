@@ -5,17 +5,18 @@ Welcome to [**Crossbar**.io](http://crossbar.io). This Wiki should collect usefu
 * [[Using Nodejs with Crossbar.io|Using Nodejs with Crossbar.io]]
 
 Specific topics:
-
-* [[Static Web|Static Web]]
-* [[CGI Scripts|CGI Scripts]]
-* [[Redirection|Redirection]]
 * [[Authentication|Authentication]]
 * [[Browser Support|Browser Support]]
 
 ## Installation
 * [[Installation on PyPy|Installation on PyPy]]
 * [[Installation on Windows|Installation on Windows]]
- 
+
+## Web Serving
+* [[Static Web|Static Web]]
+* [[CGI Scripts|CGI Scripts]]
+* [[Redirection|Redirection]]
+
 ## Going to Production
 * [[Running on privileged ports|Running on privileged ports]]
 * [[Secure WebSocket and HTTPS|Secure WebSocket and HTTPS]]
