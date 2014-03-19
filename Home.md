@@ -22,3 +22,6 @@ Specific topics:
 * [[Running on privileged ports|Running on privileged ports]]
 * [[Automatic startup and restart|Automatic startup and restart]]
 
+## Compliance and Performance Testing
+* [[WebSocket Compliance Testing|WebSocket Compliance Testing]]
+
