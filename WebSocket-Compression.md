@@ -6,7 +6,9 @@ The WebSocket protocol allows for extensions, and with [permessage-deflate](http
 
 WebSocket compression compresses the payload of WebSocket messages which can lead to a further reduction of wire level payload by a factor of 2-15x. Here is a good [overview article](http://www.igvita.com/2013/11/27/configuring-and-optimizing-websocket-compression/).
 
-WebSocket compression (**permessage-deflate**) is fully supported by **Crossbar**.io. Browser support is coming: Chrome has it, Firefox [will](https://bugzilla.mozilla.org/show_bug.cgi?id=792831) get it.
+WebSocket compression (**permessage-deflate**) is fully supported by **Crossbar**.io.
+
+Browser support is coming: Chrome has it, Firefox [will](https://bugzilla.mozilla.org/show_bug.cgi?id=792831) get it.
 
 ## Activating Compression
 
