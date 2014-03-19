@@ -9,6 +9,8 @@ This is for mainly two reasons:
 
 **Crossbar**.io has full support for running secure WebSocket and HTTPS.
 
+We also strongly recommend to test your server using the [SSL Server Test](https://www.ssllabs.com/ssltest/) provided by Qualys SSL Labs. This will point out any weaknesses of your configuration or issues with your certificate.
+
 ## Configuration
 
 To configure a WebSocket transport for TLS, include a `tls` dictionary with (mandatory) attributes `key` and `certificate` in your transport configuration. Here is an example:
@@ -98,10 +100,6 @@ The use of Diffie-Hellman key exchange is desirable, since this provides [Perfec
 
 The `ciphers` parameter must be in the format as used by OpenSSL, and the OpenSSL library version installed on the system must support the ciphers configured to make same actually available. If your OpenSSL version installed does not support a configured cipher (e.g. ECDH elliptic curve based), the ciphers not available will simply be skipped.
 
-## Testing
-
-We strongly recommend to test your server using the [SSL Server Test](https://www.ssllabs.com/ssltest/) provided by Qualys SSL Labs.
-
 ## Using Self-signed Certificates
 
 For production use, the use of self-signed certificates is *not recommended*. However, for testing, development, Intranet or controlled deployments, you can of course.
@@ -143,15 +141,12 @@ openssl x509 -req -days 365 -in .crossbar/server_csr.pem -signkey .crossbar/serv
 ```
 > Note: to view the contents of a certificate: `openssl x509 -text -noout -in .crossbar/server_cert.pem`
 
-## Useful Resources
 
- * [OpenSSL man page](http://linux.die.net/man/1/dhparam)
- * [OpenSSL API documentation](http://linux.die.net/man/3/ssl_ctx_set_tmp_dh)
+## Creating your own Certificate Authority
 
+The following recipe is for creating your own root certificate authority ("CA"), and certify your server certificates with your own CA to create server certificates.
 
-## Certificate Authority
-
-Create a new private key for your CA:
+First, create a new private key for your CA:
 
 ```
 openssl genrsa -aes256 -out ca_key.pem 4096
@@ -160,13 +155,13 @@ chmod 600 ca_key.pem
 
 > As "Common Name" (CN), you could choose something like "Tavendo Certificate Authority". This is different from servers, where CN should be the FQDN, and personal certificates, where the CN should be the Email of the person.
 
-Create a certificate for your CA valid for 10 years:
+Next, create a certificate for your CA valid for 10 years:
 
 ```
 openssl req -new -x509 -days 3650 -extensions v3_ca -key ca_key.pem -out ca_cert.pem
 ```
 
-View the CA certificate:
+To check and view your CA certificate:
 
 ```
 openssl x509 -in ca_cert.pem -noout -text
@@ -186,7 +181,11 @@ View the server certificate:
 openssl x509 -text -noout -in .crossbar/server_cert.pem
 ```
 
-## CA Certificate Import
+### CA Certificate Import
+
+Browser will by default not accept your server certificate, since your CA certificate is not preinstalled in their trust store.
+
+The following describes how to import your CA certificate into browsers. After doing so, browsers will silently accept any server certificate you issue with your CA.
 
 On Microsoft Windows, both Internet Explorer and Google Chrome use the Windows OS-wide certificate store. Mozilla Firefox uses an own certificate store unrelated to the Windows OS-wide certificate store.
 
@@ -211,6 +210,8 @@ verify the CA certificate fingerprint:
 ![](https://raw.github.com/crossbario/crossbar/master/docs/shots/windows_cert_import5.png)
 
 
-## Resources
+## Useful Resources
 
+ * [OpenSSL man page](http://linux.die.net/man/1/dhparam)
+ * [OpenSSL API documentation](http://linux.die.net/man/3/ssl_ctx_set_tmp_dh)
  * [The Most Common OpenSSL Commands](https://www.sslshopper.com/article-most-common-openssl-commands.html)
