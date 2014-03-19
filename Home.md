@@ -14,10 +14,10 @@ Specific topics:
 
 ## Web Serving
 * [[Web Transports and Services|Web Transports and Services]]
-* [[Static Web Service|Static Web Service]]
-* [[CGI Script Service|CGI Script Service]]
-* [[Web Redirection Service|Web Redirection Service]]
-* [[JSON Value Service|JSON Value Service]]
+  - [[Static Web Service|Static Web Service]]
+  - [[CGI Script Service|CGI Script Service]]
+  - [[Web Redirection Service|Web Redirection Service]]
+  - [[JSON Value Service|JSON Value Service]]
 
 ## Going to Production
 * [[Running on privileged ports|Running on privileged ports]]
