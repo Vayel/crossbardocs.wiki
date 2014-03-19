@@ -116,7 +116,7 @@ This seems to be the most [widely used curve](http://crypto.stackexchange.com/qu
 
 ### Ciphers
 
-**Crossbar**.io will by default runs a very strong and conservative set of ciphers:
+**Crossbar**.io will by default run a very strong and conservative set of ciphers:
 
 ```
 ECDHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-SHA256:DHE-RSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:DHE-RSA-AES128-SHA
