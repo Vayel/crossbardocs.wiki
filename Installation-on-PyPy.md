@@ -77,7 +77,7 @@ crossbar init
 crossbar start
 ```
 
-You should see **Crossbar**.io starting (give it 10-20s to start):
+You should see **Crossbar**.io starting (when running on PyPy, give it 10-20s to start):
 
 ```
 ubuntu@ip-10-229-126-122:~/cb1$ crossbar start
