@@ -1,1 +1,54 @@
-gfhfh
+The **JSON Value Service** is configured on a subpath of a **Web Transport** and allows you to expose a custom JSON value from your node configuration dynamically over HTTP(S).
+
+This can be useful to have custom parameters accessible from JavaScript running in browsers or other Web clients.
+
+Here is an example **Web Transport** configuration that includes a **JSON Value Service** on the subpath `config`:
+
+```
+{
+   "type": "web",
+   "endpoint": {
+      "type": "tcp",
+      "port": 8080
+   },
+   "paths": {
+      "/": {
+         "type": "static",
+         "directory": ".."
+      },
+      "ws": {
+         "type": "websocket",
+         "url": "ws://localhost:8080/ws"
+      },
+      "config": {
+         "type": "json",
+         "value": {
+            "param1": "foobar",
+            "param2": [1, 2, 3],
+            "param3": {
+               "awesome": true,
+               "nifty": "yes"
+            }
+         }
+      }
+   }
+```
+
+When you open `http://localhost:8080/config` in your browser, you should get
+
+```
+{
+   "param1": "foobar", 
+   "param2": [
+      1, 
+      2, 
+      3
+   ], 
+   "param3": {
+      "awesome": true, 
+      "nifty": "yes"
+   }
+}
+```
+
+You can retrieve above JSON e.g. by issueing an [XMLHttpRequest](http://www.w3.org/TR/XMLHttpRequest/) from JavaScript.
