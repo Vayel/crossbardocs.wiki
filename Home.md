@@ -16,9 +16,9 @@ Specific topics:
 * [[WebSocket Transports|WebSocket Transports]]
 * [[Web Transports and Services|Web Transports and Services]]
   - [[Static Web Service|Static Web Service]]
-  - [[CGI Script Service|CGI Script Service]]
   - [[Web Redirection Service|Web Redirection Service]]
   - [[JSON Value Service|JSON Value Service]]
+  - [[CGI Script Service|CGI Script Service]]
   - [[WSGI Host Service|WSGI Host Service]]
   - [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
 
