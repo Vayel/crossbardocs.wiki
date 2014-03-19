@@ -102,8 +102,6 @@ ubuntu@ip-10-229-126-122:~/cb1$ crossbar start
 ...
 ```
 
-Now open `http://localhost:8080` in your browser.
-
 **Crossbar**.io will have started two processes:
 
 ```
@@ -111,3 +109,6 @@ ubuntu@ip-10-34-229-238:~/cb1$ pgrep -lf Crossbar
 13743 Crossbar.io Node Controller
 13748 Crossbar.io Worker
 ```
+
+Now open `http://localhost:8080` in your browser. You should see a 404 page rendered by Crossbar.io
+
