@@ -1,3 +1,106 @@
+For production use, it is strongly recommended to run WebSocket *always* over TLS ("secure WebSocket"). This is for mainly two reasons:
+
+* keeping your and your user's data confidential
+* avoiding issues with WebSocket on networks that employ so-called intermediaries (proxies, caches, firewalls)
+
+The latter is especially important on locked down enterprise environments and on mobile operator networks. By using secure WebSocket ("wss"), WebSocket will work in almost all circumstances (exceptions potentially being TLS interception / MITM proxies).
+
+**Crossbar**.io has full support for running secure WebSocket and HTTPS.
+
+## Configuration
+
+To configure a WebSocket transport for TLS, include a `tls` dictionary with (mandatory) attributes `key` and `certificate` in your transport configuration. Here is an example:
+
+```
+{
+   "type": "websocket",
+   "endpoint": {
+      "type": "tcp",
+      "port": 443,
+      "tls": {
+         "key": "server_key.pem",
+         "certificate": "server_cert.pem"
+      }
+   },
+   "url": "wss://example.com"
+}
+```
+
+The `key` must point to the server's private key file (PEM format, no passphrase), and the `certificate` must point to the server's certificate file (PEM format). The paths can be relative to the node directory, or absolute.
+
+To configure a Web transport for TLS, here is an example:
+
+```
+{
+   "type": "web",
+   "endpoint": {
+      "type": "tcp",
+      "port": 443,
+      "tls": {
+         "key": "server_key.pem",
+         "certificate": "server_cert.pem"
+      }
+   },
+   "paths": {
+      "/": {
+         "type": "static",
+         "directory": ".."
+      },
+      "ws": {
+         "type": "websocket",
+         "url": "wss://example.com/ws"
+      }
+   }
+}
+```
+
+## Options
+
+The TLS configuration has a couple of options:
+
+```
+{
+   "type": "websocket",
+   "endpoint": {
+      "type": "tcp",
+      "port": 443,
+      "tls": {
+         "key": "server_key.pem",
+         "certificate": "server_cert.pem"
+         "dhparam": "dhparam.pem",
+         "ciphers": "ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:ECDH+3DES:DH+3DES:RSA+AES:RSA+3DES:!ADH:!AECDH:!MD5:!DSS"
+      }
+   },
+   "url": "wss://example.com"
+}
+```
+where
+* `key` is the filesystem path to the server private key file (PEM format, no passphrase) (**mandatory**)
+* `certificate` is the filesystem path to the server certificate file (PEM format) (**mandatory**)
+* `dhparam` is the filesystem path to a Diffie-Hellman parameter file - see explanation below (**optional**)
+* `ciphers` is a list of ciphers the server is willing to use with a client - see explanation below (**optional**)
+
+### Diffie-Hellman
+
+To use [Diffie-Hellman](http://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange) based key exchange, you need to generate a parameter file:
+
+```
+openssl dhparam -2 1024 -out .crossbar/dhparam.pem
+```
+
+The use of Diffie-Hellman key exchange is desirable, since this provides [Perfect Forward Secrecy (PFS)](http://en.wikipedia.org/wiki/Forward_secrecy). Without a DH parameter file, no Diffie-Hellman based ciphers will be used, even if configured to do so.
+
+### Ciphers
+
+**Crossbar**.io will by default already run a very strong set of ciphers. You should only change the `ciphers` if you know what you are doing.
+
+The `ciphers` parameter must be in the format as used by OpenSSL, and the OpenSSL library version installed on the system must support the ciphers configured to make same actually available. If your OpenSSL version installed does not support a configured cipher (e.g. ECDH elliptic curve based), the ciphers not available will simply be skipped.
+
+## Testing
+
+We strongly recommend to test your server using the [SSL Server Test](https://www.ssllabs.com/ssltest/) provided by Qualys SSL Labs.
+
+
 Check your OpenSSL version:
 
 ```
