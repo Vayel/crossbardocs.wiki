@@ -1,6 +1,6 @@
 WebSocket already has hugely lower overhead than HTTP, Comet or REST based solutions.
 
-On the other hand, [WAMP](http://wamp.ws/), the application protocol used by **Crossbar**.io uses JSON or MsgPack for serialization, and that still has some potential for compression (in particular JSON).
+On the other hand, [WAMP](http://wamp.ws/), the application protocol used by **Crossbar**.io uses JSON or MsgPack for serialization, and that still has significant potential for compression (in particular JSON).
 
 The WebSocket protocol allows for extensions, and with [permessage-deflate](https://tools.ietf.org/html/draft-ietf-hybi-permessage-compression), there is an upcoming compression extension for WebSocket. 
 
@@ -8,7 +8,7 @@ WebSocket compression compresses the payload of WebSocket messages which can lea
 
 WebSocket compression (**permessage-deflate**) is fully supported by **Crossbar**.io.
 
-Browser support is coming: Chrome has it, Firefox [will](https://bugzilla.mozilla.org/show_bug.cgi?id=792831) get it.
+Browser support is coming: Chrome has it since version 32, Firefox [will](https://bugzilla.mozilla.org/show_bug.cgi?id=792831) get it.
 
 ## Activating Compression
 
