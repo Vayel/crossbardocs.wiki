@@ -1,8 +1,8 @@
 **Crossbar**.io has best-in-class compliance to the WebSocket protocol (RFC6455).
 
-This is testified via the [**Autobahn**|Testsuite](http://autobahn.ws/testsuite/), the [industry standard](http://autobahn.ws/testsuite/#users) WebSocket compliance testsuite which includes more than 500 automated test cases. In the end, we should know, since we created **Autobahn**|Testsuite;)
+This is testified via the [**Autobahn**|Testsuite](http://autobahn.ws/testsuite/), the [industry standard](http://autobahn.ws/testsuite/#users) WebSocket compliance testsuite which includes more than 500 automated test cases. **Crossbar**.io passed *all* tests - 100% strict. No matter what WebSocket server you use, we encourage you to run the testsuite against it and compare, since ..
 
-Protocol compliance is important for mainly two reasons:
+Protocol compliance is very important for two reasons:
 * interoperability
 * security
 
@@ -86,3 +86,5 @@ oberstet@COREI7 /c/Temp
 $ ls -la reports/servers/index.html
 -rw-r--r--    1 oberstet Administ   452867 Mar 19 11:02 reports/servers/index.html
 ```
+
+Open the `reports/servers/index.html` overview page in your browser - click on the green "Pass" links to view the case detail reports.
