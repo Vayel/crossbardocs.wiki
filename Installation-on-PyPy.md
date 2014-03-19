@@ -5,7 +5,8 @@ This was tested on Ubuntu 13.10 desktop and on Amazon EC2 with Ubuntu 13.10 serv
 Check your kernel version (for multi-core support, you will need at least Linux Kernel 3.9):
 
 ```
-sudo -r
+ubuntu@ip-10-229-126-122:~$ uname -r
+3.11.0-15-generic
 ```
 
 Optionally, update your system:
