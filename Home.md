@@ -13,3 +13,8 @@ Specific topics:
 * [[WebSocket Compression|WebSocket Compression]]
 * [[Authentication|Authentication]]
 * [[Browser Support|Browser Support]]
+
+Production:
+
+* [[Automatic startup and restart|Automatic startup and restart]]
+
