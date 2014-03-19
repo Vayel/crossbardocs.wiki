@@ -7,7 +7,11 @@ This is for mainly two reasons:
 
 > The latter is especially important on locked down enterprise environments and on mobile operator networks. By using secure WebSocket ("wss"), WebSocket will work in almost all circumstances (exceptions potentially being TLS interception / MITM proxies).
 
-**Crossbar**.io has full support for running secure WebSocket and HTTPS.
+**Crossbar**.io has full support for running secure WebSocket and HTTPS. This guide describes the 3 main options:
+
+* Using self-signed certificates
+* Using certificates from commercial CAs
+* Creating and using your own CA
 
 We also strongly recommend to test your server using the [SSL Server Test](https://www.ssllabs.com/ssltest/) provided by Qualys SSL Labs. This will point out any weaknesses of your configuration or issues with your certificate.
 
@@ -242,7 +246,7 @@ start the import wizard:
 
 ![](https://raw.github.com/crossbario/crossbar/master/docs/shots/windows_cert_import2.png)
 
-make sure you manually select the "Trusted Root Certificate" store:
+make sure you manually **select the "Trusted Root Certificate" store (!)**:
 
 ![](https://raw.github.com/crossbario/crossbar/master/docs/shots/windows_cert_import3.png)
 
