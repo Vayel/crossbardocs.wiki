@@ -25,17 +25,17 @@ The available options are:
  * `enable_rfc6455`: Enable RFC6455 version of WebSocket (the final spec). (default: **true**)
  * `enable_webstatus`: Enable the WebSocket server's status rendering page. (default: **true**)
  * `validate_utf8`: Validate incoming WebSocket text messages for UTF8 conformance. (default: **true**)
- * `mask_server_frames`: Mask server-sent WebSocket frames. (default: **false**)
+ * `mask_server_frames`: Mask server-sent WebSocket frames. WARNING: Enabling this will break protocol compliance! (default: **false**)
  * `require_masked_client_frames`: Require all WebSocket frames received to be masked. (default: **true**)
  * `apply_mask`: Actually apply WebSocket masking (both in- and outgoing). (default: **true**)
  * `max_frame_size`: Maximum size in bytes of incoming WebSocket frames accepted or 0 to allow any size. (default: **0**)
  * `max_message_size`: Maximum size in bytes of incoming WebSocket messages accepted or 0 to allow any size. (default: **0**)
  * `auto_fragment_size`: Automatically fragment outgoing WebSocket messages into WebSocket frames of payload maximum specified size in bytes or 0 to disable. (default: **0**)
- * `fail_by_drop`: On sever errors (like WebSocket protocol violations), brutally drop the TCP connection instead of performing a full WebSocket closing handshake. (default: **false**)
+ * `fail_by_drop`: On severe errors (like WebSocket protocol violations), brutally drop the TCP connection instead of performing a full WebSocket closing handshake. (default: **false**)
  * `echo_close_codereason`:  During a WebSocket closing handshake initiated by a peer, echo the peer's close code and reason. Otherwise reply with code 1000 and no reason. (default: **false**)
  * `open_handshake_timeout`: WebSocket opening handshake timeout in ms or 0 to disable. (default: **0**)
  * `close_handshake_timeout`: WebSocket closing handshake timeout in ms or 0 to disable. (default: **0**)
- * `tcp_nodelay`: Set the TCP NODELAY ("Nagle") socket option (default: **true**)
+ * `tcp_nodelay`: Set the TCP No-Delay ("Nagle") socket option (default: **true**)
 
 ## Production Settings
 
@@ -44,7 +44,7 @@ For example, here is a configuration for a production WebSocket service with con
 ```javascript
 {
    "type": "websocket",
-   "url": "ws://localhost:8080",
+   "url": "ws://myserver.com:8080",
    "options": {
       "enable_webstatus": false,
       "enable_hixie76": false,
