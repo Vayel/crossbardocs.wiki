@@ -93,3 +93,30 @@ Reboot your system and check the **Crossbar**.io has been started:
 ubuntu@ip-10-229-126-122:~$ sudo svstat /etc/service/crossbar
 /etc/service/crossbar: up (pid 1006) 91391 seconds
 ```
+
+## Administration
+
+To stop **Crossbar**.io:
+
+```
+sudo svc -d /etc/service/crossbar
+```
+
+To (manually) start again:
+
+```
+sudo svc -u /etc/service/crossbar
+```
+
+To restart:
+
+```
+sudo svc -t /etc/service/crossbar
+```
+
+To check status:
+
+```
+sudo svstat /etc/service/crossbar
+```
+
