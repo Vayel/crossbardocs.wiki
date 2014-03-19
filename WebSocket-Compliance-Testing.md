@@ -27,7 +27,7 @@ cd test
 crossbar init --template testee
 ```
 
-This will create a configuration with a **testee transport**:
+This will create a **Crossbar**.io node configuration which includes a **testee transport**:
 
 ```javascript
 "transports": [
@@ -48,7 +48,7 @@ This will create a configuration with a **testee transport**:
 ]
 ```
 
-Create a file `fuzzingclient.json`:
+Now create a file `fuzzingclient.json`:
 
 ```javascript
 {
@@ -64,13 +64,15 @@ Create a file `fuzzingclient.json`:
 }
 ```
 
-Start **Crossbar**.io in a first terminal:
+This test specification defines which test cases to run against what servers.
+
+Then, start **Crossbar**.io in a first terminal
 
 ```
 crossbar start
 ```
 
-Start the testsuite in a second terminal:
+and start the testsuite in a second terminal
 
 ```
 wstest -m fuzzingclient -s fuzzingclient.json
