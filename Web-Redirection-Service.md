@@ -1,30 +1,36 @@
-Here is how you would redirect HTTP (and WebSocket) on port 80 to secure HTTPS on port 443:
+Here is how you define a **Web Transport** that redirects HTTP (and WebSocket) on port 80 to secure HTTPS (and secure WebSocket) on port 443:
 
 ```javascript
 {
    "type": "web",
-   "endpoint": "tcp:80",
+   "endpoint": {
+      "type": "tcp",
+      "port": 80
+   },
    "paths": {
       "/": {
          "type": "redirect",
-         "url": "https://tavendo.com"
+         "url": "https://example.com"
       }
    }
 }
 ```
 
-> This assumes the host's name is **tavendo.com**
+> This assumes the host's name is **example.com**
 
-You can also redirect subpaths:
+You can also redirect *subpaths* on a **Web Transport**:
 
 ```javascript
 {
    "type": "web",
-   "endpoint": "tcp:8080",
+   "endpoint": {
+      "type": "tcp",
+      "port": 80
+   },
    "paths": {
       "/": {
          "type": "static",
-         "directory": "../../example"
+         "directory": ".."
       },
       "ws": {
          "type": "websocket",
@@ -32,7 +38,7 @@ You can also redirect subpaths:
       },
       "tavendo": {
          "type": "redirect",
-         "url": "http://tavendo.com"
+         "url": "http://somewhere.com/to/something"
       }
    }
 }
