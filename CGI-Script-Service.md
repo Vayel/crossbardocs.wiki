@@ -1,13 +1,23 @@
-**Crossbar**.io's Web server allows to serve plain old CGI scripts. This can be useful if you have some legacy or other scripts that you want to run as part of a **Crossbar**.io node.
+**Crossbar**.io's Web server allows you to serve plain old CGI scripts. This can be useful if you have some legacy or other scripts that you want to run as part of a **Crossbar**.io node.
 
-Here is an example transport configuration for CGI:
+Here is an example configuration for a **Web Transport** that includes a CGI processor on a *subpath*:
 
 ```javascript
 {
    "type": "web",
-   "endpoint": "tcp:8080",
-   "directory": "..",
+   "endpoint": {
+      "type": "tcp",
+      "port": 8080
+   },
    "paths": {
+      "/": {
+         "type": "static",
+         "directory": ".."
+      },
+      "ws": {
+         "type": "websocket",
+         "url": "ws://localhost:8080/ws"
+      },
       "script": {
          "type": "cgi",
          "directory": "../cgi",
