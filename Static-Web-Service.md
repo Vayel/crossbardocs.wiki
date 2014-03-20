@@ -75,3 +75,82 @@ You can also put (another) **Static Web Service** on a **subpath** serving asset
 ```
 
 Here, the **Web Transport** has it's base path `/` configured to be `static` and pointing to directory `..` relative to the node directory. Whereas the *subpath* `download` is configured to be of type `static` and pointing to the directory `/var/download`.
+
+## Serving from Python Packages
+
+Python packages can contain "resources" (non-Python file assets) and the **Static Web Service** can serve assets directly from any Python package installed (in the Python installation that **Crossbar**.io runs from).
+
+```javascript
+{
+   "type": "web",
+   "endpoint": {
+      "type": "tcp",
+      "port": 8080
+   },
+   "paths": {
+      "/": {
+         "type": "static",
+         "module": "crossbardemo",
+         "resource": "web"
+      },
+      "ws": {
+         "type": "websocket",
+         "url": "ws://localhost:8080/ws"
+      }
+   }
+}
+```
+
+```
+setup.py
+MANIFEST.in
+foobar/__init__.py
+foobar/web/index.html
+```
+
+`setup.py`:
+
+```python
+from setuptools import setup
+
+setup(
+   name = 'foobar',
+   version = '0.0.1',
+   packages = ['foobar'],
+   include_package_data = True,
+   zip_safe = False
+)
+```
+
+
+`MANIFEST.in`:
+
+```
+recursive-include foobar/web *
+```
+
+`foobar/__init__.py`:
+
+```python
+__version__ = '0.0.1'
+```
+
+`foobar/web/index.html`:
+
+```html
+<!doctype html>
+<html>
+   <body>
+      <h1>The awesome Foobar content</h1>
+   </body>
+</html>
+```
+
+
+
+```
+...
+2014-03-20 10:37:28+0100 [Worker 3528] Loaded static Web resource 'web' from module 'foobar 0.0.1' (filesystem path c:\Python27\lib\site-packages\foobar-0.0.1-py2.7.egg\foobar\web)
+2014-03-20 10:37:28+0100 [Worker 3528] Site starting on 8080
+...
+```
