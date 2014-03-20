@@ -1,5 +1,9 @@
 **Crossbar**.io is able to *host* [WSGI](http://legacy.python.org/dev/peps/pep-0333/) based Python application, such as [Flask](http://flask.pocoo.org/), [Pyramid](http://www.pylonsproject.org/projects/pyramid/about) or [Django](https://docs.djangoproject.com/).
 
+Here is a minimal example using Flask.
+
+Create a file `myapp.py` with your Flask application object:
+
 ```python
 from flask import Flask, render_template
 
@@ -14,6 +18,8 @@ def page_home():
    return render_template('index.html', message = "Hello from Crossbar.io")
 ```
 
+Create a Jinja template file `templates/index.html` (note the `templates` subfolder):
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -22,3 +28,27 @@ def page_home():
    </body>
 </html>
 ```
+
+Add a **Web Transport** with a **WSGI Host Service** on a subpath within your node configuration:
+
+```javascript
+{
+   "type": "web",
+   "endpoint": {
+      "type": "tcp",
+      "port": 8080
+   },
+   "paths": {
+      "/": {
+         "type": "wsgi",
+         "module": "myapp",
+         "object": "app"
+      },
+      "ws": {
+         "type": "websocket",
+         "url": "ws://localhost:8080/ws"
+      }
+   }
+}
+```
+
