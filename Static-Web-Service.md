@@ -80,26 +80,7 @@ Here, the **Web Transport** has it's base path `/` configured to be `static` and
 
 Python packages can contain "resources" (non-Python file assets) and the **Static Web Service** can serve assets directly from any Python package installed (in the Python installation that **Crossbar**.io runs from).
 
-```javascript
-{
-   "type": "web",
-   "endpoint": {
-      "type": "tcp",
-      "port": 8080
-   },
-   "paths": {
-      "/": {
-         "type": "static",
-         "module": "crossbardemo",
-         "resource": "web"
-      },
-      "ws": {
-         "type": "websocket",
-         "url": "ws://localhost:8080/ws"
-      }
-   }
-}
-```
+Say you are creating a **`foobar`** package that contains static Web resources:
 
 ```
 setup.py
@@ -108,7 +89,9 @@ foobar/__init__.py
 foobar/web/index.html
 ```
 
-`setup.py`:
+with the 4 files having the following contents:
+
+**`setup.py`**:
 
 ```python
 from setuptools import setup
@@ -122,20 +105,19 @@ setup(
 )
 ```
 
-
-`MANIFEST.in`:
+**`MANIFEST.in`**:
 
 ```
 recursive-include foobar/web *
 ```
 
-`foobar/__init__.py`:
+**`foobar/__init__.py`**:
 
 ```python
 __version__ = '0.0.1'
 ```
 
-`foobar/web/index.html`:
+**`foobar/web/index.html`**:
 
 ```html
 <!doctype html>
@@ -146,7 +128,30 @@ __version__ = '0.0.1'
 </html>
 ```
 
+After installing the package locally (`python setup.py install`), you can configure your resources to be served like this:
 
+```javascript
+{
+   "type": "web",
+   "endpoint": {
+      "type": "tcp",
+      "port": 8080
+   },
+   "paths": {
+      "/": {
+         "type": "static",
+         "module": "foobar",
+         "resource": "web"
+      },
+      "ws": {
+         "type": "websocket",
+         "url": "ws://localhost:8080/ws"
+      }
+   }
+}
+```
+
+When you start **Crossbar**.io, you should see log lines similar to:
 
 ```
 ...
@@ -154,3 +159,5 @@ __version__ = '0.0.1'
 2014-03-20 10:37:28+0100 [Worker 3528] Site starting on 8080
 ...
 ```
+
+Point your browser to `http://localhost:8080`. You should see an "awesome" message;)
