@@ -1,4 +1,4 @@
-**Crossbar**.io includes a full-featured WAMP router to wire up your application components. But if you serve HTML5 Web clients from **Crossbar**.io, the **static web assets** for your frontends like HTML, JavaScript and image files needs to be hosted somewhere as well.
+**Crossbar**.io includes a full-featured WAMP router to wire up your application components. However, if you serve HTML5 Web clients from **Crossbar**.io, the **static web assets** for your frontends like HTML, JavaScript and image files needs to be hosted somewhere as well.
 
 You can host static content on your existing (external) Web server or a static hosting service like Amazon S3. It does not matter if your **Crossbar**.io nodes reside on domain names different from the static content.
 
