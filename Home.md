@@ -5,8 +5,9 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 * [[First Steps|First Steps]]
 
 ## Programming
-* [[Using Python with Crossbar.io|Using Python with Crossbar.io]]
+* [[Using HTML5 with Crossbar.io|Using HTML5 with Crossbar.io]]
 * [[Using Nodejs with Crossbar.io|Using Nodejs with Crossbar.io]]
+* [[Using Python with Crossbar.io|Using Python with Crossbar.io]]
 
 ## Configuration
 * [[Configuration Overview|Configuration Overview]]
