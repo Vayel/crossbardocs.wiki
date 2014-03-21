@@ -1,9 +1,10 @@
 Welcome to [**Crossbar**.io](http://crossbar.io). This Wiki should collect useful bits of information around **Crossbar**.io in an informal way.
 
 ## Getting Started
-* [[Installation on PyPy|Installation on PyPy]]
-* [[Installation on Windows|Installation on Windows]]
-* [[Getting Started|Getting Started]]
+* Installation
+  - [[Installation on PyPy|Installation on PyPy]]
+  - [[Installation on Windows|Installation on Windows]]
+* [[First Steps|First Steps]]
 
 ## Programming
 * [[Using Python with Crossbar.io|Using Python with Crossbar.io]]
