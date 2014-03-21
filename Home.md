@@ -8,12 +8,15 @@ Specific topics:
 * [[Authentication|Authentication]]
 * [[Browser Support|Browser Support]]
 
-## Configuration
-* [[Configuration Overview|Configuration Overview]]
-
 ## Installation
 * [[Installation on PyPy|Installation on PyPy]]
 * [[Installation on Windows|Installation on Windows]]
+
+## Configuration
+* [[Configuration Overview|Configuration Overview]]
+* [[Router Configuration|Router Configuration]]
+* [[Python Component Configuration|Python Component Configuration]]
+* [[Program Component Configuration|Program Component Configuration]]
 
 ## Transport & Service Configuration
 * [[WebSocket Transports|WebSocket Transports]]
