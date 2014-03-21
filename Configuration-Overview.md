@@ -8,7 +8,9 @@ A **Crossbar**.io configuration defines a list of **Node Processes**
 }
 ```
 
-Each **Node Process** must have a `type` defined, may contain `options` and `type` specific attributes. E.g. here is part of a **Router Process** configuration
+Each **Node Process** must have a `type` defined, may contain `options` and usually will have `type` specific attributes.
+
+E.g. here is part of a **Router Process** configuration
 
 ```javascript
 {
