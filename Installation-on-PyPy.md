@@ -1,6 +1,6 @@
 To install **Crossbar**.io together with [PyPy](http://pypy.org/) on Linux, follow this recipe.
 
-> This was tested on Ubuntu 13.10 desktop and on Amazon EC2 with Ubuntu 13.10 server, both 64 bit.
+> This was tested on [Ubuntu](http://www.ubuntu.com/) Desktop (13.10, 64 bit) and on [Amazon EC2 with Ubuntu Server](http://cloud-images.ubuntu.com/locator/ec2/) (13.10, 64 bit).
 
 Update your system (optional, but recommended anyway):
 
@@ -8,11 +8,10 @@ Update your system (optional, but recommended anyway):
 sudo apt-get update
 ```
 
-Install development tools (if you don't have those):
+Install build dependencies (if you don't have those):
 
 ```
-sudo apt-get install build-essential
-sudo apt-get install libssl-dev
+sudo apt-get install build-essential libssl-dev
 ```
 
 Then install [PyPy](http://pypy.org/) and [pip](http://pip.readthedocs.org/en/latest/installing.html):
@@ -25,7 +24,6 @@ export PATH=$HOME/pypy-2.2.1-linux64/bin:${PATH}
 wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
 pypy get-pip.py
 ```
-> If you run into troubles with above binary distribution, you might also try [this](https://github.com/squeaky-pl/portable-pypy).
 
 Add the following to `$HOME/.profile`:
 
