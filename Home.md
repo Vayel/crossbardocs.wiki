@@ -33,6 +33,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 * [[Automatic startup and restart|Automatic startup and restart]]
 * [[Network Tuning|Network Tuning]]
 
-## Compliance and Performance Testing
+## Compliance and Performance
 * [[WebSocket Compliance Testing|WebSocket Compliance Testing]]
+* [[Browser Support|Browser Support]]
 
