@@ -1,7 +1,8 @@
 Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 ## Getting Started
-* [[Installation|Installation]]
+* [[Installation on Linux|Installation on Linux]]
+* [[Installation on Windows|Installation on Windows]]
 * [[First Steps|First Steps]]
 
 ## Programming
