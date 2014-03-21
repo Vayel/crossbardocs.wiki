@@ -1,4 +1,4 @@
-Welcome to [**Crossbar**.io](http://crossbar.io). This Wiki should collect useful bits of information around **Crossbar**.io in an informal way.
+Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 ## Getting Started
 * [[Installation|Installation]]
