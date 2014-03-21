@@ -2,6 +2,8 @@ To install **Crossbar**.io together with [PyPy](http://pypy.org/) on Linux, foll
 
 > This was tested on [Ubuntu](http://www.ubuntu.com/) Desktop (13.10, 64 bit) and on [Amazon EC2 with Ubuntu Server](http://cloud-images.ubuntu.com/locator/ec2/) (13.10, 64 bit).
 
+## Prerequisites
+
 Update your system (optional, but recommended anyway):
 
 ```
@@ -13,6 +15,8 @@ Install build dependencies (if you don't have those):
 ```
 sudo apt-get install build-essential libssl-dev
 ```
+
+## PyPy
 
 Then install [PyPy](http://pypy.org/) and [pip](http://pip.readthedocs.org/en/latest/installing.html):
 
@@ -36,6 +40,8 @@ and
 ```
 source $HOME/.profile
 ```
+
+## Crossbar.io
 
 Now install **Crossbar**.io:
 
