@@ -8,6 +8,9 @@ Specific topics:
 * [[Authentication|Authentication]]
 * [[Browser Support|Browser Support]]
 
+## Configuration
+* [[Configuration Overview|Configuration Overview]]
+
 ## Installation
 * [[Installation on PyPy|Installation on PyPy]]
 * [[Installation on Windows|Installation on Windows]]
