@@ -5,9 +5,9 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 * [[First Steps|First Steps]]
 
 ## Programming
-* [[HTML5 Application Programming|HTML5 Application Programming]]
-* [[Nodejs Application Programming|Nodejs Application Programming]]
-* [[Python Application Programming|Python Application Programming]]
+* [[HTML5 Application Components|HTML5 Application Components]]
+* [[Node.js Application Components|Node.js Application Components]]
+* [[Python Application Components|Python Application Components]]
 
 ## Configuration
 * [[Configuration Overview|Configuration Overview]]
