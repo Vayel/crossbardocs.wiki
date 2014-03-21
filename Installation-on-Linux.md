@@ -70,6 +70,6 @@ Now update **Crossbar**.io:
 pip install -U crossbar
 ```
 
-## What now?
+## Next
 
 Ready to go? Please follow the [[First Steps|First Steps]].
