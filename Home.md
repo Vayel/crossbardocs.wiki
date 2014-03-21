@@ -1,16 +1,14 @@
 Welcome to [**Crossbar**.io](http://crossbar.io). This Wiki should collect useful bits of information around **Crossbar**.io in an informal way.
 
-* [[Getting Started|Getting Started]]
-* [[Using Python with Crossbar.io|Using Python with Crossbar.io]]
-* [[Using Nodejs with Crossbar.io|Using Nodejs with Crossbar.io]]
-
-Specific topics:
-* [[Authentication|Authentication]]
-* [[Browser Support|Browser Support]]
+## [[Getting Started|Getting Started]]
 
 ## Installation
 * [[Installation on PyPy|Installation on PyPy]]
 * [[Installation on Windows|Installation on Windows]]
+
+## Programming
+* [[Using Python with Crossbar.io|Using Python with Crossbar.io]]
+* [[Using Nodejs with Crossbar.io|Using Nodejs with Crossbar.io]]
 
 ## Configuration
 * [[Configuration Overview|Configuration Overview]]
@@ -23,6 +21,8 @@ Specific topics:
      - [[CGI Script Service|CGI Script Service]]
      - [[WSGI Host Service|WSGI Host Service]]
      - [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
+  - [[Authentication|Authentication]]
+  - [[Authorization|Authorization]]
 * [[Python Component Configuration|Python Component Configuration]]
 * [[Program Component Configuration|Program Component Configuration]]
 
