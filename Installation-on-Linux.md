@@ -2,7 +2,7 @@ To install **Crossbar**.io together with [PyPy](http://pypy.org/) on Linux, foll
 
 > * **Crossbar**.io runs on [CPython](https://www.python.org/) as well. It'll just run much faster on PyPy.
 > * Your Linux distribution might have a PyPy package also. However, those are often well behind the official vanilla PyPy release.
-> * This recipe was tested on [Ubuntu](http://www.ubuntu.com/) Desktop (13.10, 64 bit) and on [Amazon EC2 with Ubuntu Server](http://cloud-images.ubuntu.com/locator/ec2/) (13.10, 64 bit).
+> * This recipe was tested on [Ubuntu Desktop](http://www.ubuntu.com/download/desktop) (13.10, 64 bit) and on [Amazon EC2 with Ubuntu Server](http://cloud-images.ubuntu.com/locator/ec2/) (13.10, 64 bit).
 
 ## Prerequisites
 
