@@ -66,7 +66,7 @@ UTF8 Validator  : autobahn
 XOR Masker      : autobahn
 ```
 
-Now update **Crossbar**.io:
+To update an existing **Crossbar**.io installation:
 
 ```
 pip install -U crossbar
