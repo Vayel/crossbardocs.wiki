@@ -15,18 +15,16 @@ Specific topics:
 ## Configuration
 * [[Configuration Overview|Configuration Overview]]
 * [[Router Configuration|Router Configuration]]
+  - [[WebSocket Transports|WebSocket Transports]]
+  - [[Web Transports and Services|Web Transports and Services]]
+     - [[Static Web Service|Static Web Service]]
+     - [[Web Redirection Service|Web Redirection Service]]
+     - [[JSON Value Service|JSON Value Service]]
+     - [[CGI Script Service|CGI Script Service]]
+     - [[WSGI Host Service|WSGI Host Service]]
+     - [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
 * [[Python Component Configuration|Python Component Configuration]]
 * [[Program Component Configuration|Program Component Configuration]]
-
-## Transport & Service Configuration
-* [[WebSocket Transports|WebSocket Transports]]
-* [[Web Transports and Services|Web Transports and Services]]
-  - [[Static Web Service|Static Web Service]]
-  - [[Web Redirection Service|Web Redirection Service]]
-  - [[JSON Value Service|JSON Value Service]]
-  - [[CGI Script Service|CGI Script Service]]
-  - [[WSGI Host Service|WSGI Host Service]]
-  - [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
 
 ## Going to Production
 * [[Running on privileged ports|Running on privileged ports]]
