@@ -31,7 +31,10 @@ All web pages using authenticated WAMP/WebSocket connections can be hosted fully
 ```javascript
 {
    "type": "websocket",
-   "endpoint": "tcp:8080",
+   "endpoint": {
+      "type": "tcp",
+      "port": 8080
+   },
    "url": "ws://localhost:8080/ws",
    "cookie": {},
    "auth": {
