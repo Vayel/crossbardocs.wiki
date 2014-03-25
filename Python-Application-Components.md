@@ -29,6 +29,7 @@ class TimeService(ApplicationSession):
    def onJoin(self, details):
 
       def utcnow():
+         print("I am being called;)")
          now = datetime.datetime.utcnow()
          return now.strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -74,7 +75,7 @@ To start a router with an embedded application session that runs the application
       {
          "type": "router",
          "options": {
-            "classpaths": ["."]
+            "pythonpath": [".."]
          },
          "realms": {
             "realm1": {
@@ -100,7 +101,10 @@ To start a router with an embedded application session that runs the application
          "transports": [
             {
                "type": "web",
-               "endpoint": "tcp:8080",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 8080
+               },
                "paths": {
                   "/": {
                      "type": "static",
