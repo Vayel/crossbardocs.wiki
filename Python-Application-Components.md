@@ -124,6 +124,41 @@ To start a router with an embedded application session that runs the application
 
 This will run a WAMP router for frontends to connect, and run an embedded WAMP session with the application component directly connected to the router.
 
+Here is log output
+
+```shell
+$ crossbar start
+2014-03-25 16:54:59+0100 [Controller 11104] Log opened.
+2014-03-25 16:54:59+0100 [Controller 11104] ============================== Crossbar.io ==============================
+
+2014-03-25 16:54:59+0100 [Controller 11104] Crossbar.io 0.9.2 node starting
+2014-03-25 16:55:00+0100 [Controller 11104] Warning, could not set process title (setproctitle not installed)
+2014-03-25 16:55:00+0100 [Controller 11104] WampWebSocketServerFactory starting on 9000
+2014-03-25 16:55:00+0100 [Controller 11104] Starting factory <autobahn.twisted.websocket.WampWebSocketServerFactory instance at 0x02F48260>
+2014-03-25 16:55:00+0100 [Controller 11104] Worker PID 3956 process connected
+2014-03-25 16:55:01+0100 [Worker 3956] Log opened.
+2014-03-25 16:55:01+0100 [Worker 3956] Warning, could not set process title (setproctitle not installed)
+2014-03-25 16:55:01+0100 [Worker 3956] Starting from node directory c:\Temp\test3\.crossbar.
+2014-03-25 16:55:02+0100 [Worker 3956] Running on IOCPReactor reactor.
+2014-03-25 16:55:02+0100 [Worker 3956] Entering event loop ..
+2014-03-25 16:55:02+0100 [Worker 3956] Connected to node router.
+2014-03-25 16:55:02+0100 [Controller 11104] Worker 3956: Started.
+2014-03-25 16:55:02+0100 [Worker 3956] Worker procedures registered.
+2014-03-25 16:55:02+0100 [Controller 11104] Worker 3956: PYTHONPATH extended.
+2014-03-25 16:55:02+0100 [Worker 3956] Worker ready published (6257926285537248)
+2014-03-25 16:55:02+0100 [Controller 11104] Worker 3956: CPU affinity is [0, 1, 2, 3]
+2014-03-25 16:55:03+0100 [Controller 11104] Worker 3956: Router started (101)
+2014-03-25 16:55:03+0100 [Controller 11104] Worker 3956: Realm started on router 101 (None)
+2014-03-25 16:55:03+0100 [Controller 11104] Worker 3956: Class 'timeservice.TimeService' (1) started in realm 'realm1' on router 101
+2014-03-25 16:55:03+0100 [Worker 3956] Ok, registered procedure for WAMP RPC (8930558121656713)
+2014-03-25 16:55:03+0100 [Controller 11104] Worker 3956: Transport web/tcp (1) started on router 101
+2014-03-25 16:55:03+0100 [Worker 3956] Site starting on 8080
+2014-03-25 16:55:03+0100 [Worker 3956] Starting factory <twisted.web.server.Site instance at 0x039123A0>
+2014-03-25 16:55:13+0100 [Worker 3956] I am being called
+2014-03-25 16:55:15+0100 [Worker 3956] I am being called
+2014-03-25 16:55:17+0100 [Worker 3956] I am being called
+```
+
 
 ## Router and Application Process
 
