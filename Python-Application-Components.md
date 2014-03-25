@@ -339,26 +339,88 @@ Starting a second **Crossbar**.io node which will host an application component:
       {
          "type": "component.python",
          "options": {
-            "classpaths": ["."]
+            "pythonpath": [".."]
          },
          "class": "timeservice.TimeService",
          "router": {
             "type": "websocket",
-            "endpoint": "tcp:localhost:8080",
+            "endpoint": {
+               "type": "tcp",
+               "host": "localhost",
+               "port": 8080
+            },
             "url": "ws://localhost:8080/ws",
             "realm": "realm1"
          }
-      }
+      }   
    ]
 }
 ```
 
-This node will run a single application host process with our application component. The process will connect over Unix domain sockets to our first node running the router.
+This node will run a single application host process with our application component. The process will connect over TCP loopback to our first node running the router.
 
-Running application components in multiple processes will allow to make use of multi-core hardware.
+> Notes:
+> * Running application components in multiple processes will allow to make use of multi-core hardware.
+> * The configuration of the application component could be easily changed to using e.g. Unix domain socket to connect to the router.
 
-The configuration of the application component could be easily changed to using TCP to connect to the router. That would work for local TCP loopback, but also remotely from a different host.
+Here is log output from the first node (the router):
 
+```shell
+$ crossbar start
+2014-03-25 17:09:08+0100 [Controller 5468] Log opened.
+2014-03-25 17:09:08+0100 [Controller 5468] ============================== Crossbar.io ==============================
+
+2014-03-25 17:09:08+0100 [Controller 5468] Crossbar.io 0.9.2 node starting
+2014-03-25 17:09:10+0100 [Controller 5468] Warning, could not set process title (setproctitle not installed)
+2014-03-25 17:09:10+0100 [Controller 5468] Worker PID 1536 process connected
+2014-03-25 17:09:10+0100 [Worker 1536] Log opened.
+2014-03-25 17:09:10+0100 [Worker 1536] Warning, could not set process title (setproctitle not installed)
+2014-03-25 17:09:10+0100 [Worker 1536] Starting from node directory c:\Temp\test3\.crossbar.
+2014-03-25 17:09:12+0100 [Worker 1536] Running on IOCPReactor reactor.
+2014-03-25 17:09:12+0100 [Worker 1536] Entering event loop ..
+2014-03-25 17:09:12+0100 [Worker 1536] Connected to node router.
+2014-03-25 17:09:12+0100 [Controller 5468] Worker 1536: Started.
+2014-03-25 17:09:12+0100 [Worker 1536] Worker procedures registered.
+2014-03-25 17:09:12+0100 [Controller 5468] Worker 1536: CPU affinity is [0, 1, 2, 3]
+2014-03-25 17:09:12+0100 [Worker 1536] Worker ready published (2567887790300937)
+2014-03-25 17:09:12+0100 [Controller 5468] Worker 1536: Router started (101)
+2014-03-25 17:09:12+0100 [Controller 5468] Worker 1536: Realm started on router 101 (None)
+2014-03-25 17:09:12+0100 [Controller 5468] Worker 1536: Transport web/tcp (1) started on router 101
+2014-03-25 17:09:12+0100 [Worker 1536] Site starting on 8080
+2014-03-25 17:09:12+0100 [Worker 1536] Starting factory <twisted.web.server.Site instance at 0x03A0C0A8>
+...
+```
+
+And here is log output from the second node (Python component host):
+
+```shell
+$ crossbar start
+2014-03-25 17:09:23+0100 [Controller 8176] Log opened.
+2014-03-25 17:09:23+0100 [Controller 8176] ============================== Crossbar.io ==============================
+
+2014-03-25 17:09:23+0100 [Controller 8176] Crossbar.io 0.9.2 node starting
+2014-03-25 17:09:24+0100 [Controller 8176] Warning, could not set process title (setproctitle not installed)
+2014-03-25 17:09:24+0100 [Controller 8176] Worker PID 9332 process connected
+2014-03-25 17:09:25+0100 [Worker 9332] Log opened.
+2014-03-25 17:09:25+0100 [Worker 9332] Warning, could not set process title (setproctitle not installed)
+2014-03-25 17:09:25+0100 [Worker 9332] Starting from node directory c:\Temp\test4\.crossbar.
+2014-03-25 17:09:26+0100 [Worker 9332] Running on IOCPReactor reactor.
+2014-03-25 17:09:26+0100 [Worker 9332] Entering event loop ..
+2014-03-25 17:09:26+0100 [Worker 9332] Connected to node router.
+2014-03-25 17:09:26+0100 [Controller 8176] Worker 9332: Started.
+2014-03-25 17:09:26+0100 [Worker 9332] Worker procedures registered.
+2014-03-25 17:09:26+0100 [Controller 8176] Worker 9332: PYTHONPATH extended.
+2014-03-25 17:09:26+0100 [Worker 9332] Worker ready published (6941199339040298)
+2014-03-25 17:09:26+0100 [Controller 8176] Worker 9332: CPU affinity is [0, 1, 2, 3]
+2014-03-25 17:09:26+0100 [Worker 9332] Starting factory <autobahn.twisted.websocket.WampWebSocketClientFactory instance at 0x0372A058>
+2014-03-25 17:09:26+0100 [Controller 8176] Worker 9332: Component container started ().
+2014-03-25 17:09:26+0100 [Controller 8176] Worker 9332: Class 'timeservice.TimeService' started in realm 'realm1'
+2014-03-25 17:09:26+0100 [Worker 9332] Ok, registered procedure for WAMP RPC (7714386604670815)
+2014-03-25 17:09:38+0100 [Worker 9332] I am being called
+2014-03-25 17:09:42+0100 [Worker 9332] I am being called
+2014-03-25 17:09:43+0100 [Worker 9332] I am being called
+...
+```
 
 ## More examples
 
