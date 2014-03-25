@@ -310,7 +310,10 @@ Lets start a **Crossbar**.io node with a router that listens on a TCP transport:
          "transports": [
             {
                "type": "web",
-               "endpoint": "tcp:8080",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 8080
+               },
                "paths": {
                   "/": {
                      "type": "static",
@@ -324,7 +327,7 @@ Lets start a **Crossbar**.io node with a router that listens on a TCP transport:
             }
          ]
       }
-  ]
+   ]
 }
 ```
 
