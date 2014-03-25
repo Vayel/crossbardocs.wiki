@@ -157,6 +157,7 @@ $ crossbar start
 2014-03-25 16:55:13+0100 [Worker 3956] I am being called
 2014-03-25 16:55:15+0100 [Worker 3956] I am being called
 2014-03-25 16:55:17+0100 [Worker 3956] I am being called
+...
 ```
 
 
@@ -190,7 +191,10 @@ To start a router together with a separate worker process that hosts the applica
          "transports": [
             {
                "type": "web",
-               "endpoint": "tcp:8080",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 8080
+               },
                "paths": {
                   "/": {
                      "type": "static",
@@ -207,21 +211,74 @@ To start a router together with a separate worker process that hosts the applica
       {
          "type": "component.python",
          "options": {
-            "classpaths": ["."]
+            "pythonpath": [".."]
          },
          "class": "timeservice.TimeService",
          "router": {
             "type": "websocket",
-            "endpoint": "tcp:localhost:8080",
+            "endpoint": {
+               "type": "tcp",
+               "host": "localhost",
+               "port": 8080
+            },
             "url": "ws://localhost:8080/ws",
             "realm": "realm1"
          }
-      }
-  ]
+      }   
+   ]
 }
 ```
 
 The application component will run in a separate process that connects over loopback TCP to the WAMP router.
+
+Here is log output:
+
+```shell
+$ crossbar start
+2014-03-25 17:00:58+0100 [Controller 8316] Log opened.
+2014-03-25 17:00:58+0100 [Controller 8316] ============================== Crossbar.io ==============================
+
+2014-03-25 17:00:58+0100 [Controller 8316] Crossbar.io 0.9.2 node starting
+2014-03-25 17:01:00+0100 [Controller 8316] Warning, could not set process title (setproctitle not installed)
+2014-03-25 17:01:00+0100 [Controller 8316] WampWebSocketServerFactory starting on 9000
+2014-03-25 17:01:00+0100 [Controller 8316] Starting factory <autobahn.twisted.websocket.WampWebSocketServerFactory instance at 0x02F88210>
+2014-03-25 17:01:00+0100 [Controller 8316] Worker PID 11868 process connected
+2014-03-25 17:01:00+0100 [Worker 11868] Log opened.
+2014-03-25 17:01:00+0100 [Worker 11868] Warning, could not set process title (setproctitle not installed)
+2014-03-25 17:01:00+0100 [Worker 11868] Starting from node directory c:\Temp\test3\.crossbar.
+2014-03-25 17:01:02+0100 [Worker 11868] Running on IOCPReactor reactor.
+2014-03-25 17:01:02+0100 [Worker 11868] Entering event loop ..
+2014-03-25 17:01:02+0100 [Worker 11868] Connected to node router.
+2014-03-25 17:01:02+0100 [Controller 8316] Worker 11868: Started.
+2014-03-25 17:01:02+0100 [Worker 11868] Worker procedures registered.
+2014-03-25 17:01:02+0100 [Controller 8316] Worker 11868: CPU affinity is [0, 1, 2, 3]
+2014-03-25 17:01:02+0100 [Worker 11868] Worker ready published (6368298371809969)
+2014-03-25 17:01:02+0100 [Controller 8316] Worker 11868: Router started (101)
+2014-03-25 17:01:02+0100 [Controller 8316] Worker 11868: Realm started on router 101 (None)
+2014-03-25 17:01:02+0100 [Controller 8316] Worker 11868: Transport web/tcp (1) started on router 101
+2014-03-25 17:01:02+0100 [Controller 8316] Worker PID 1396 process connected
+2014-03-25 17:01:02+0100 [Worker 11868] Site starting on 8080
+2014-03-25 17:01:02+0100 [Worker 11868] Starting factory <twisted.web.server.Site instance at 0x039BC0A8>
+2014-03-25 17:01:03+0100 [Worker 1396] Log opened.
+2014-03-25 17:01:03+0100 [Worker 1396] Warning, could not set process title (setproctitle not installed)
+2014-03-25 17:01:03+0100 [Worker 1396] Starting from node directory c:\Temp\test3\.crossbar.
+2014-03-25 17:01:04+0100 [Worker 1396] Running on IOCPReactor reactor.
+2014-03-25 17:01:04+0100 [Worker 1396] Entering event loop ..
+2014-03-25 17:01:04+0100 [Worker 1396] Connected to node router.
+2014-03-25 17:01:04+0100 [Controller 8316] Worker 1396: Started.
+2014-03-25 17:01:04+0100 [Worker 1396] Worker procedures registered.
+2014-03-25 17:01:04+0100 [Controller 8316] Worker 1396: PYTHONPATH extended.
+2014-03-25 17:01:04+0100 [Worker 1396] Worker ready published (8827950169654184)
+2014-03-25 17:01:04+0100 [Controller 8316] Worker 1396: CPU affinity is [0, 1, 2, 3]
+2014-03-25 17:01:04+0100 [Controller 8316] Worker 1396: Component container started ().
+2014-03-25 17:01:04+0100 [Controller 8316] Worker 1396: Class 'timeservice.TimeService' started in realm 'realm1'
+2014-03-25 17:01:04+0100 [Worker 1396] Starting factory <autobahn.twisted.websocket.WampWebSocketClientFactory instance at 0x0371A058>
+2014-03-25 17:01:04+0100 [Worker 1396] Ok, registered procedure for WAMP RPC (6070253069351296)
+2014-03-25 17:01:24+0100 [Worker 1396] I am being called
+2014-03-25 17:01:25+0100 [Worker 1396] I am being called
+2014-03-25 17:01:27+0100 [Worker 1396] I am being called
+...
+```
 
 ## Router and Application Nodes
 
