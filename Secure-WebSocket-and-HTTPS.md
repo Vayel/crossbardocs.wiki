@@ -285,6 +285,24 @@ verify the CA certificate fingerprint:
 ![](https://raw.github.com/crossbario/crossbar/master/docs/shots/windows_cert_import5.png)
 
 
+## Testing
+
+You can use `openssl client` command to check your server in the end:
+
+```shell
+oberstet@corei7ub1310:~/scm/3rdparty/openssl$ ~/openssl/bin/openssl s_client -brief -connect demo.crossbar.io:443
+depth=1 C = IL, O = StartCom Ltd., OU = Secure Digital Certificate Signing, CN = StartCom Class 1 Primary Intermediate Server CA
+verify error:num=20:unable to get local issuer certificate
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: ECDHE-RSA-AES128-GCM-SHA256
+Peer certificate: description = 3FfmiF3b24n8r1Hz, C = DE, CN = demo.crossbar.io, emailAddress = postmaster@crossbar.io
+Hash used: SHA384
+Supported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2
+Server Temp Key: ECDH, P-256, 256 bits
+...
+```
+
 ## Useful Resources
 
  * [OpenSSL man page](http://linux.die.net/man/1/dhparam)
