@@ -27,17 +27,6 @@ Create a file `$HOME/test1/index.html`:
             realm: 'realm1'}
          );
 
-         function publish1() {
-            if (connection.session) {
-               // publish an event to a topic ..
-               //
-               connection.session.publish("com.myapp.mytopic1", ["Hello, world!"]);
-               console.log("event published!");
-            } else {
-               console.log("cannot publish: no session");
-            }
-         }
-
          connection.onopen = function (session) {
 
             console.log("session established!");
@@ -63,6 +52,19 @@ Create a file `$HOME/test1/index.html`:
          }
 
          connection.open();
+
+         // button click handler .. will publish an event
+         //
+         function publish1() {
+            if (connection.session) {
+               // publish an event to a topic ..
+               //
+               connection.session.publish("com.myapp.mytopic1", ["Hello, world!"]);
+               console.log("event published!");
+            } else {
+               console.log("cannot publish: no session");
+            }
+         }
       </script>
       <button onclick="publish1()">Publish</button>
    </body>
