@@ -15,6 +15,13 @@ crossbar init
 
 **2. Create a file `$HOME/test1/index.html`**
 
+```shell
+cd $HOME/test1
+touch index.html
+```
+
+and insert the following contents
+
 ```html
 <!DOCTYPE html>
 <html>
