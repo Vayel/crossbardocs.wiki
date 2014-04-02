@@ -17,7 +17,8 @@ crossbar init
 <!DOCTYPE html>
 <html>
    <body>
-      <h1>PubSub</h1>
+      <h1>Real-time messaging with Crossbar.io</h1>
+      <p>Open console (hit F12) ..</p>
       <script>
          AUTOBAHN_DEBUG = true;
       </script>
