@@ -94,7 +94,36 @@ cd $HOME/test1
 crossbar start
 ```
 
-and open `http://127.0.0.1:8080` in your browser in **two** tabs. In each browser tab, open the JavaScript console (hit F12) to see logging messages. Hit the "Publish" button and watch the event arrive in the other tab.
+**Crossbar**.io will log to console while starting:
+
+```shell
+oberstet@COREI7 ~/test1
+$ crossbar start
+2014-04-02 13:46:44+0200 [Controller 2596] Log opened.
+2014-04-02 13:46:44+0200 [Controller 2596] ============================== Crossbar.io ==============================
+
+2014-04-02 13:46:44+0200 [Controller 2596] Crossbar.io 0.9.2 node starting
+2014-04-02 13:46:44+0200 [Controller 2596] Warning, could not set process title (setproctitle not installed)
+2014-04-02 13:46:44+0200 [Controller 2596] WampWebSocketServerFactory starting on 9000
+2014-04-02 13:46:44+0200 [Controller 2596] Starting factory <autobahn.twisted.websocket.WampWebSocketServerFactory instance at 0x032B47B0>
+2014-04-02 13:46:44+0200 [Controller 2596] Worker PID 4752 process connected
+2014-04-02 13:46:44+0200 [Worker 4752] Log opened.
+2014-04-02 13:46:44+0200 [Worker 4752] Warning, could not set process title (setproctitle not installed)
+2014-04-02 13:46:44+0200 [Worker 4752] Starting from node directory c:\Users\oberstet\test1\.crossbar.
+2014-04-02 13:46:45+0200 [Worker 4752] Running on IOCPReactor reactor.
+2014-04-02 13:46:45+0200 [Worker 4752] Entering event loop ..
+2014-04-02 13:46:45+0200 [Worker 4752] Connected to node router.
+2014-04-02 13:46:45+0200 [Worker 4752] Procedures registered.
+2014-04-02 13:46:45+0200 [Controller 2596] Worker 4752: CPU affinity is [0, 1, 2, 3, 4, 5, 6, 7]
+2014-04-02 13:46:46+0200 [Controller 2596] Worker 4752: Router started (101)
+2014-04-02 13:46:46+0200 [Controller 2596] Worker 4752: Realm started on router 101 (None)
+2014-04-02 13:46:46+0200 [Controller 2596] Worker 4752: Transport web/tcp (1) started on router 101
+2014-04-02 13:46:46+0200 [Worker 4752] Site starting on 8080
+2014-04-02 13:46:46+0200 [Worker 4752] Starting factory <twisted.web.server.Site instance at 0x034BAC10>
+...
+```
+
+Now open `http://127.0.0.1:8080` in your browser in **two** tabs. In each browser tab, open the JavaScript console (hit F12) to see logging messages. Hit the "Publish" button and watch the event arrive in the other tab.
 
 ![](https://raw.github.com/crossbario/crossbar/master/docs/shots/html5_minimal_example.png)
 
