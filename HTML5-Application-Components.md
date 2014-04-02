@@ -1,6 +1,8 @@
-Write me.
+# Minimal Example
 
-Create a new **Crossbar**.io node:
+The following is a minimalistic example showing how to send and receive events in real-time in JavaScript running in a browser.
+
+**1. Create a new Crossbar.io node**
 
 ```shell
 cd $HOME
@@ -9,7 +11,7 @@ cd test1
 crossbar init
 ```
 
-Create a file `$HOME/test1/index.html`:
+**2. Create a file `$HOME/test1/index.html`**
 
 ```html
 <!DOCTYPE html>
@@ -70,3 +72,18 @@ Create a file `$HOME/test1/index.html`:
    </body>
 </html>
 ```
+
+**3. Start the demo**
+
+Start **Crossbar**.io
+
+```shell
+cd $HOME/test1
+crossbar start
+```
+
+and open `http://127.0.0.1:8080` in your browser in **two** tabs. In each browser tab, open the JavaScript console (hit F12) to see logging messages. Hit the "Publish" button and watch the event arrive in the other tab.
+
+> Note: By default, an event published will not be sent to the publisher, even if the latter is also subscribed. This behavior can be modified using the `exclude_me` option.
+
+
