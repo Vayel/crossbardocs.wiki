@@ -25,15 +25,15 @@ crossbar init
       <script src="https://autobahn.s3.amazonaws.com/autobahnjs/latest/autobahn.min.jgz">
       </script>
       <script>
-         var connection = new autobahn.Connection({
-            url: 'ws://127.0.0.1:8080/ws',
-            realm: 'realm1'}
-         );
+         var connection = new autobahn.Connection({url: 'ws://127.0.0.1:8080/ws', realm: 'realm1'});
 
+         // "onopen" handler will fire when WAMP session has been established ..
          connection.onopen = function (session) {
 
             console.log("session established!");
 
+            // our event handler we will subscribe on our topic
+            //
             function onevent1(args, kwargs) {
                console.log("got event:", args, kwargs);
             }
@@ -50,10 +50,12 @@ crossbar init
             ); 
          };
 
+         // "onclose" handler will fire when connection was lost ..
          connection.onclose = function (reason, details) {
             console.log("connection lost", reason);
          }
 
+         // initiate opening of WAMP connection ..
          connection.open();
 
          // button click handler .. will publish an event
