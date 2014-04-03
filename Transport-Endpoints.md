@@ -44,6 +44,20 @@ Option | Description
 
 **Unix Domain Socket Endpoints** can be used for both listening and connecting endpoints.
 
+For example, here is a **WebSocket Transport** that is listening on Unix domain socket `/tmp/socket1`:
+
+```javascript
+"transports": [
+   {
+      "type": "websocket",
+      "endpoint": {
+         "type": "unix",
+         "path": "/tmp/socket1"
+      }
+   }
+]
+```
+
 **Listening Endpoint Parameters:**
 
 Option | Description
