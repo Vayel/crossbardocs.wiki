@@ -44,7 +44,6 @@ The Web transport has a couple of parameters:
 
  * `type` must be `"web"` (required)
  * `endpoint` is the endpoint to listen on (required)
- * `directory` is the base directory to serve from. Can be an absolute path or a path relative to the **Crossbar**.io node directory. (required)
  * `paths` is a dictionary for configuring subpaths (see below). The path `"/"` MUST always be specified, and configured with `type` either `"static"` or `"redirect"`. The keys in `paths` MUST be proper (atomic) components from the HTTP URI scheme. Nestings subpaths is [currently](https://github.com/crossbario/crossbar/issues/10) not possible.
  * `options` is an optional dictionary for additional configuration options (see below).
 
@@ -57,7 +56,10 @@ Now, you likely will want to serve not only static assets, but WAMP as well. The
 ```javascript
 {
    "type": "web",
-   "endpoint": "tcp:8080",
+   "endpoint": {
+      "type": "tcp",
+      "port": 8080
+   },
    "paths": {
       "/": {
          "type": "static",
