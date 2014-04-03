@@ -31,10 +31,10 @@ E.g. here is part of a **Router Process** configuration
 
 The following process types are defined:
 
-1. **`"router"`**
-2. **`"component.python"`**
-3. **`"component.program"`**
-3. **`"adapter.postgres"`** *(planned)*
-3. **`"adapter.oracle"`** *(planned)*
-3. **`"adapter.rest"`** *(planned)*
-3. **`"adapter.srdp"`** *(planned)*
+1. **`"router"`**, see [[Router Configuration|Router Configuration]]
+2. **`"component.python"`**, see [[Python Component Configuration]]
+3. **`"component.program"`**, see [[Program Component Configuration]]
+4. **`"adapter.postgres"`** *(planned)*
+5. **`"adapter.oracle"`** *(planned)*
+6. **`"adapter.rest"`** *(planned)*
+7. **`"adapter.srdp"`** *(planned)*
