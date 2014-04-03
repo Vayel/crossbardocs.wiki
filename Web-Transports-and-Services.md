@@ -19,7 +19,10 @@ Here is an example configuration
          "transports": [
             {
                "type": "web",
-               "endpoint": "tcp:8080",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 8080
+               },
                "options": {
                   ...
                },
