@@ -49,12 +49,12 @@ The Web transport has a couple of parameters:
 
 The available options are:
 
- * `access_log`: set to `true` to enable Web access logging (default: **false**)
- * `display_tracebacks`: set to `true` to enable rendering of Python tracebacks (default: **false**)
- * `hsts`: set to `true` to enable HSTS (only applicable when using a TLS endpoint) (default: **false**)
- * `hsts_max_age`: for HSTS, use this maximum age (only applicable when using a TLS endpoint). (default: **31536000**)
- * `hixie76_aware`: set to `true` to support use of WebSocket Hixie-76 on any path services configured (default: **false**)
- * `enable_directory_listing`: set to `true` to enable rendering of directory listings. (default: **false**)
+ * **`access_log`**: set to `true` to enable Web access logging (default: **false**)
+ * **`display_tracebacks`**: set to `true` to enable rendering of Python tracebacks (default: **false**)
+ * **`hsts`**: set to `true` to enable HSTS (only applicable when using a TLS endpoint) (default: **false**)
+ * **`hsts_max_age`**: for HSTS, use this maximum age (only applicable when using a TLS endpoint). (default: **31536000**)
+ * **`hixie76_aware`**: set to `true` to support use of WebSocket Hixie-76 on any path services configured (default: **false**)
+ * **`enable_directory_listing`**: set to `true` to enable rendering of directory listings. (default: **false**)
 
 Now, you likely will want to serve not only static assets, but WAMP as well. The Web transport allows to configure individual paths with different services, including a WebSocket transport:
 
