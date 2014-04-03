@@ -8,7 +8,7 @@ The **Node Controller** is the main process managing and controlling a single **
 
 **Node Workers** are **Crossbar**.io worker processes spawned to isolate functionality and scale up performance on multi-core systems. Node Workers can run WAMP routers and host WAMP application components written in Python (using **Autobahn**|Python/Twisted).
 
-**Node Guests** are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components. E.g. a Node Guest might be a program written in C++ using **Autobahn**Cpp, and connecting to the Node's application router via Unix domain sockets.
+**Node Guests** are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components. E.g. a Node Guest might be a program written in C++ using **Autobahn**|Cpp, and connecting to the Node's application router via Unix domain sockets.
 
 A **Crossbar**.io configuration defines a list of **Node Processes**
 
