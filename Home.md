@@ -25,6 +25,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
      - [[CGI Script Service|CGI Script Service]]
      - [[WSGI Host Service|WSGI Host Service]]
      - [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
+  - [[Transport Endpoints|Transport Endpoints]]
   - [[Authentication|Authentication]]
   - [[Authorization|Authorization]]
 * [[Python Component Configuration|Python Component Configuration]]
