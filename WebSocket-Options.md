@@ -7,7 +7,10 @@ To set options on a WebSocket transport, add an `options` dictionary to the tran
 ```javascript
 {
    "type": "websocket",
-   "endpoint": "tcp:8080",
+   "endpoint": {
+      "type": "tcp",
+      "port": 8080"
+   },
    "url": "ws://localhost:8080",
    "options": {
       "enable_webstatus": false
@@ -46,6 +49,10 @@ For example, here is a configuration for a production WebSocket service with con
 ```javascript
 {
    "type": "websocket",
+   "endpoint": {
+      "type": "tcp",
+      "port": 8080"
+   },
    "url": "ws://myserver.com:8080",
    "options": {
       "enable_webstatus": false,
