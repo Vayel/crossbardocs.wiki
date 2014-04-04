@@ -9,7 +9,7 @@ To set options on a WebSocket transport, add an `options` dictionary to the tran
    "type": "websocket",
    "endpoint": {
       "type": "tcp",
-      "port": 8080"
+      "port": 8080
    },
    "url": "ws://localhost:8080",
    "options": {
@@ -51,7 +51,7 @@ For example, here is a configuration for a production WebSocket service with con
    "type": "websocket",
    "endpoint": {
       "type": "tcp",
-      "port": 8080"
+      "port": 8080
    },
    "url": "ws://myserver.com:8080",
    "options": {
