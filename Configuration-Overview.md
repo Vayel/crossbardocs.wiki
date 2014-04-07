@@ -20,6 +20,39 @@ A **Crossbar**.io configuration defines a list of **Node Processes**
 }
 ```
 
+There are three types of processes running in a **Crossbar**.io node:
+
+1. node controller
+2. node **workers**
+3. node guests
+
+```javascript
+{
+   "processes": [
+      {
+         "type": "worker",
+         "modules": [
+            {
+               // a first module in the first worker
+            },
+            {
+               // a second module in the first worker
+            }
+         ]
+      },
+      {
+         "type": "worker",
+         "modules": [
+            {
+               // a first module in the second worker
+            }
+         ]
+      }   
+   ]
+}
+```
+
+
 Each **Node Process** must have a `type` defined, may contain `options` and usually will have `type` specific attributes.
 
 E.g. here is part of a **Router Process** configuration
