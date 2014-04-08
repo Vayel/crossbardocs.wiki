@@ -59,13 +59,13 @@ Each **Node Process** must have a `type` defined, may contain `options` and usua
    "processes": [
       {
          "type": "worker",
+         "options": {
+            "pythonpath": [".."],
+            "cpu_affinity": [3]
+         },
          "modules": [
             {
                "type": "router",
-               "options": {
-                  "pythonpath": [".."],
-                  "cpu_affinity": [3]
-               },
                "realms": {...},
                "transports": [...],
                "links": [...]
