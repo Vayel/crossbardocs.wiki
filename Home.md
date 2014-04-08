@@ -1,5 +1,8 @@
 Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
+* [[How does Crossbar.io compare or relate to other projects]]
+* [[Contributors welcome!]]
+
 ## Getting Started
 
 **Crossbar**.io runs on Linux, FreeBSD and Windows. Get started by following the installation recipes below and then move on to [[First Steps|First Steps]].
