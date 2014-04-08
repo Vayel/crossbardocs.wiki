@@ -10,7 +10,11 @@ The **Node Controller** is the main process managing and controlling a single **
 
 **Node Guests** are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components. E.g. a Node Guest might be a program written in C++ using [**Autobahn**|Cpp](https://github.com/tavendo/AutobahnCpp), and connecting to the Node's application router via Unix domain sockets.
 
-A **Crossbar**.io configuration defines a list of **Node Processes**
+## Configuration File Format
+
+The local configuration of a **Crossbar**.io node is defined in a **JSON file `.crossbar/config.json`** within the node directory.
+
+A configuration defines a list of **Node Processes**
 
 ```javascript
 {
@@ -20,11 +24,7 @@ A **Crossbar**.io configuration defines a list of **Node Processes**
 }
 ```
 
-There are three types of processes running in a **Crossbar**.io node:
-
-1. node controller
-2. node **workers**
-3. node guests
+Only *Worker-* and *Guest Processes* are listed in the configuration. Each  *Worker Process* defines a list of *Modules* it runs:
 
 ```javascript
 {
@@ -52,23 +52,27 @@ There are three types of processes running in a **Crossbar**.io node:
 }
 ```
 
-
 Each **Node Process** must have a `type` defined, may contain `options` and usually will have `type` specific attributes.
 
-E.g. here is part of a **Router Process** configuration
+E.g. here is part of a **Worker Process** configuration
 
 ```javascript
 {
    "processes": [
       {
-         "type": "router",
-         "options": {
-            "pythonpath": [".."],
-            "cpu_affinity": [3]
-         },
-         "realms": [...],
-         "transports": [...],
-         "links": [...]
+         "type": "worker",
+         "modules": [
+            {
+               "type": "router",
+               "options": {
+                  "pythonpath": [".."],
+                  "cpu_affinity": [3]
+               },
+               "realms": {...},
+               "transports": [...],
+               "links": [...]
+            }
+         ]
       }
    ]
 }
