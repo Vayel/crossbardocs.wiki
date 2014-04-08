@@ -8,8 +8,11 @@ PyPy is a JITting Python implementation that has incredible performance and a le
 
 ## RaspberryPi
 
-The Pi is a powerful but low-cost little computer. You can do awesome projects with the Pi and some accessoirs. If you want to connect your Pi in real-time to the Web, Autobahn|Python provides you with the basis of WebSocket and WAMP implementations. Of course, **Crossbar**.io runs great on the Pi as well. Then, if you want to go with JavaScript, Autobahn|JS provides you with a WAMP implementation that runs on Node on the Pi. Finally, if your are into C++, Autobahn|Cpp provides a WAMP implementation that works natively on the Pi as well.
+The Pi is a powerful but low-cost little computer. You can do awesome projects with the Pi and some accessoirs. If you want to connect your Pi in real-time to the Web, the **Autobahn** project provides open-source libraries in various languages.
 
+**Autobahn**|Python provides you with the basis of WebSocket and WAMP implementations in Python. If you want to go with JavaScript, **Autobahn**|JS provides you with a WAMP implementation that runs on Node on the Pi. Finally, if your are into C++, **Autobahn**|Cpp provides a WAMP implementation that works natively on the Pi as well.
+
+Of course, **Crossbar**.io runs great on the Pi as well.
 Shared objects instead of duplicate parsing.
 
 
