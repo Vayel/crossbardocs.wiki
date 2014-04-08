@@ -1,3 +1,12 @@
+
+## Example Configuration
+
+The following is a complete **Crossbar**.io configuration that starts
+* a Web server
+* a WAMP-WebSocket service
+* 2 WAMP-RawSocket services (one over TCP, the other over Unix Domain Socket)
+* an C++ application component connecting over Unix Domain Socket
+
 ```javascript
 {
    "processes": [
