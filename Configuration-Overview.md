@@ -52,9 +52,7 @@ Only *Worker-* and *Guest Processes* are listed in the configuration. Each  *Wor
 }
 ```
 
-Each **Node Process** must have a `type` defined, may contain `options` and usually will have `type` specific attributes.
-
-E.g. here is part of a **Worker Process** configuration
+Each **Node Process** must have a `type` defined, may contain `options` and usually will have `type` specific attributes. E.g. here is part of a **Worker Process** configuration
 
 ```javascript
 {
@@ -78,12 +76,11 @@ E.g. here is part of a **Worker Process** configuration
 }
 ```
 
-The following process types are defined:
+The following *Module Types* are defined:
 
 1. **`"router"`**, see [[Router Configuration|Router Configuration]]
-2. **`"component.python"`**, see [[Python Component Configuration]]
-3. **`"component.program"`**, see [[Program Component Configuration]]
-4. **`"adapter.postgres"`** *(planned)*
-5. **`"adapter.oracle"`** *(planned)*
-6. **`"adapter.rest"`** *(planned)*
-7. **`"adapter.srdp"`** *(planned)*
+2. **`"container"`**, see [[Python Component Configuration]]
+3. **`"connector.postgres"`** *(planned)*
+4. **`"connector.oracle"`** *(planned)*
+5. **`"connector.rest"`** *(planned)*
+6. **`"connector.srdp"`** *(planned)*
