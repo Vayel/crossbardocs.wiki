@@ -1,6 +1,6 @@
 Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
-* [[How does Crossbar.io compare or relate to other projects]]
+* [[How Crossbar.io compares with and relates to other projects]]
 * [[Contributors welcome!]]
 
 ## Getting Started
