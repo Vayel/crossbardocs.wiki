@@ -13,7 +13,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 * [[HTML5 Application Components|HTML5 Application Components]]
 * [[Node.js Application Components|Node.js Application Components]]
 * [[Python Application Components|Python Application Components]]
-* [[C++ Application Components|C++ Application Components]]
+* [[Cplusplus Application Components|Cplusplus Application Components]]
 
 ## Configuration
 * [[Configuration Overview|Configuration Overview]]
