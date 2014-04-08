@@ -1,7 +1,7 @@
 Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 * How Crossbar.io [[compares with|Comparison]] and [[relates to|Project Relations]] other projects
-* [[Contributors welcome]]!!
+* [[Contributors welcome|Contributing]]!!
 
 ## Getting Started
 
