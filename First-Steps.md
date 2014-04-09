@@ -13,7 +13,7 @@ cd test1
 crossbar init
 ```
 
-This will create a `.crossbar` directory with the node directory `test1` which holds **Crossbar**.io node information, including a node configuration file `.crossbar/config.json`.
+This will create a `.crossbar` directory within the node directory `test1` which holds **Crossbar**.io node information, including a node configuration file `.crossbar/config.json`.
 
 
 ## Starting a node
