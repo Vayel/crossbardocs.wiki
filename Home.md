@@ -9,6 +9,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 * [[Installation on Linux|Installation on Linux]]
 * [[Installation on FreeBSD|Installation on FreeBSD]]
+* [[Installation on Mac OS X|Installation on Mac OS X]]
 * [[Installation on Windows|Installation on Windows]]
 * [[First Steps|First Steps]]
 
