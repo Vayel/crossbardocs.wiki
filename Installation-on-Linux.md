@@ -1,8 +1,8 @@
-## Prerequisite
+## Prerequisites
 
 ### Running under CPython
 
-On RedHat based systems, please install the following first:
+On RedHat based systems, please install the following:
 
 ```shell
 yum install libffi-devel -y
