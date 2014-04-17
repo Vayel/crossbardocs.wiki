@@ -1,3 +1,26 @@
+## Running under CPython
+
+To install **Crossbar**.io using [pip](http://www.pip-installer.org/):
+
+```shell
+pip install crossbar
+```
+On RedHat based systems, please install the following first:
+
+```shell
+yum install libffi-devel -y
+pip upgrade twisted
+pip install ez_setup
+pip install six
+pip install pyopenssl
+pip install pycrypto
+pip install wsaccel
+pip install ujson
+pip upgrade distribute
+```
+
+## Running under PyPy
+
 To install **Crossbar**.io together with [PyPy](http://pypy.org/) on Linux, follow this recipe.
 
 > * **Crossbar**.io runs on [CPython](https://www.python.org/) as well. It'll just run much faster on PyPy.
