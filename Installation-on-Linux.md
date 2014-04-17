@@ -16,6 +16,12 @@ pip install ujson
 pip upgrade distribute
 ```
 
+On Debian based systems, please install the following:
+
+```shell
+sudo apt-get install build-essential libssl-dev libffi-dev python-dev
+```
+
 ### Running under PyPy
 
 To install **Crossbar**.io together with [PyPy](http://pypy.org/) on Linux, follow this recipe.
