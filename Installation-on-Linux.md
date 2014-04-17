@@ -1,10 +1,7 @@
-## Running under CPython
+## Prerequisite
 
-To install **Crossbar**.io using [pip](http://www.pip-installer.org/):
+### Running under CPython
 
-```shell
-pip install crossbar
-```
 On RedHat based systems, please install the following first:
 
 ```shell
@@ -19,15 +16,13 @@ pip install ujson
 pip upgrade distribute
 ```
 
-## Running under PyPy
+### Running under PyPy
 
 To install **Crossbar**.io together with [PyPy](http://pypy.org/) on Linux, follow this recipe.
 
 > * **Crossbar**.io runs on [CPython](https://www.python.org/) as well. It'll just run much faster on PyPy.
 > * Your Linux distribution might have a PyPy package also. However, those are often well behind the official vanilla PyPy release.
 > * This recipe was tested on [Ubuntu Desktop](http://www.ubuntu.com/download/desktop) (13.10, 64 bit) and on [Amazon EC2 with Ubuntu Server](http://cloud-images.ubuntu.com/locator/ec2/) (13.10, 64 bit).
-
-## Prerequisites
 
 Update your system (optional, but recommended anyway):
 
@@ -40,8 +35,6 @@ Install build dependencies (if you don't have those):
 ```
 sudo apt-get install build-essential libssl-dev
 ```
-
-## PyPy
 
 Then install [PyPy](http://pypy.org/) and [pip](http://pip.readthedocs.org/en/latest/installing.html):
 
