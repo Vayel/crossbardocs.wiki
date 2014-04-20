@@ -76,10 +76,6 @@ You should see **Crossbar**.io starting:
 
 2014-04-20 17:44:36+0200 [Controller   1612] Crossbar.io 0.9.3 node starting
 2014-04-20 17:44:37+0200 [Controller   1612] Warning, could not set process title (setproctitle not installed)
-2014-04-20 17:44:37+0200 [Controller   1612] WAMPlet detected: wamplet1.component1
-2014-04-20 17:44:37+0200 [Controller   1612] WAMPlet detected: votegame.backend
-2014-04-20 17:44:37+0200 [Controller   1612] WAMPlet detected: clandeck.main
-2014-04-20 17:44:37+0200 [Controller   1612] WAMPlet detected: clandeck.irc
 2014-04-20 17:44:37+0200 [Controller   1612] Loading from local config 'c:\Temp\test1\.crossbar\config.json' ..
 2014-04-20 17:44:37+0200 [Controller   1612] Worker PID 2668 process connected
 2014-04-20 17:44:37+0200 [Worker 1     2668] Log opened.
