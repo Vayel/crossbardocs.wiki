@@ -7,9 +7,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 ## Getting Started
 
-**Crossbar**.io runs on Linux, *BSD, OSX and Windows.
-
-Get started by following the installation recipes
+**Crossbar**.io runs on **Linux**, ***BSD**, **OSX** and **Windows**. Get started by following the installation recipes
 
 * [[Installation on Linux|Installation on Linux]]
 * [[Installation on FreeBSD|Installation on FreeBSD]]
