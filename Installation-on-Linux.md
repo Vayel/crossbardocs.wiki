@@ -2,7 +2,13 @@
 
 ### Running under CPython
 
-On RedHat based systems, please install the following:
+On **Debian** based systems, please install the following:
+
+```shell
+sudo apt-get install build-essential libssl-dev libffi-dev python-dev
+```
+
+On **RedHat** based systems, please install the following:
 
 ```shell
 yum install libffi-devel -y
@@ -14,12 +20,6 @@ pip install pycrypto
 pip install wsaccel
 pip install ujson
 pip upgrade distribute
-```
-
-On Debian based systems, please install the following:
-
-```shell
-sudo apt-get install build-essential libssl-dev libffi-dev python-dev
 ```
 
 ### Running under PyPy
