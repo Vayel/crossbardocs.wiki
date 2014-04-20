@@ -50,8 +50,8 @@ This should print **Crossbar**.io software versions:
 ```
 Crossbar.io software versions:
 
-Crossbar.io     : 0.9.0-5
-Autobahn        : 0.8.4-2
+Crossbar.io     : 0.9.3
+Autobahn        : 0.8.8
 Twisted         : 13.2.0-IOCPReactor
 Python          : 2.7.6
 UTF8 Validator  : wsaccel-0.6.2
@@ -71,28 +71,32 @@ crossbar start
 You should see Crossbar.io starting (when running on PyPy, give it 10-20s to start):
 
 ```
-2014-03-19 11:32:48+0100 [Controller 2724] Log opened.
-2014-03-19 11:32:48+0100 [Controller 2724] ============================== Crossbar.io ==============================
+2014-04-20 17:44:36+0200 [Controller   1612] Log opened.
+2014-04-20 17:44:36+0200 [Controller   1612] ============================== Crossbar.io ==============================
 
-2014-03-19 11:32:48+0100 [Controller 2724] Crossbar.io 0.9.1 node starting
-2014-03-19 11:32:49+0100 [Controller 2724] Warning, could not set process title (setproctitle not installed)
-2014-03-19 11:32:49+0100 [Controller 2724] WampWebSocketServerFactory starting on 9000
-2014-03-19 11:32:49+0100 [Controller 2724] Starting factory <autobahn.twisted.websocket.WampWebSocketServerFactory instance at 0x03388AF8>
-2014-03-19 11:32:49+0100 [Controller 2724] Worker PID 3392 process connected
-2014-03-19 11:32:49+0100 [Worker 3392] Log opened.
-2014-03-19 11:32:49+0100 [Worker 3392] Warning, could not set process title (setproctitle not installed)
-2014-03-19 11:32:49+0100 [Worker 3392] Starting from node directory c:\Temp\cb1\.crossbar.
-2014-03-19 11:32:49+0100 [Worker 3392] Running on IOCPReactor reactor.
-2014-03-19 11:32:50+0100 [Worker 3392] Entering event loop ..
-2014-03-19 11:32:50+0100 [Worker 3392] Connected to node router.
-2014-03-19 11:32:50+0100 [Worker 3392] Procedures registered.
-2014-03-19 11:32:50+0100 [Controller 2724] Worker 3392: Router started (101)
-2014-03-19 11:32:50+0100 [Controller 2724] Worker 3392: Realm started on router 101 (None)
-2014-03-19 11:32:50+0100 [Controller 2724] Worker 3392: Class 'crossbar.demo.TimeService' (1) started in realm 'realm1' on router 101
-2014-03-19 11:32:50+0100 [Controller 2724] Worker 3392: Class 'crossbar.demo.TickService' (2) started in realm 'realm1' on router 101
-2014-03-19 11:32:50+0100 [Controller 2724] Worker 3392: Transport web/tcp (1) started on router 101
-2014-03-19 11:32:50+0100 [Worker 3392] Site starting on 8080
-2014-03-19 11:32:50+0100 [Worker 3392] Starting factory <twisted.web.server.Site instance at 0x034385D0>
+2014-04-20 17:44:36+0200 [Controller   1612] Crossbar.io 0.9.3 node starting
+2014-04-20 17:44:37+0200 [Controller   1612] Warning, could not set process title (setproctitle not installed)
+2014-04-20 17:44:37+0200 [Controller   1612] WAMPlet detected: wamplet1.component1
+2014-04-20 17:44:37+0200 [Controller   1612] WAMPlet detected: votegame.backend
+2014-04-20 17:44:37+0200 [Controller   1612] WAMPlet detected: clandeck.main
+2014-04-20 17:44:37+0200 [Controller   1612] WAMPlet detected: clandeck.irc
+2014-04-20 17:44:37+0200 [Controller   1612] Loading from local config 'c:\Temp\test1\.crossbar\config.json' ..
+2014-04-20 17:44:37+0200 [Controller   1612] Worker PID 2668 process connected
+2014-04-20 17:44:37+0200 [Worker 1     2668] Log opened.
+2014-04-20 17:44:37+0200 [Worker 1     2668] Warning, could not set process title (setproctitle not installed)
+2014-04-20 17:44:37+0200 [Worker 1     2668] Starting from node directory c:\Temp\test1\.crossbar.
+2014-04-20 17:44:38+0200 [Worker 1     2668] Running on IOCPReactor reactor.
+2014-04-20 17:44:38+0200 [Worker 1     2668] Entering event loop ..
+2014-04-20 17:44:38+0200 [Controller   1612] Worker 2668: Started.
+2014-04-20 17:44:38+0200 [Controller   1612] Worker 2668: CPU affinity is [0, 1, 2, 3, 4, 5, 6, 7]
+2014-04-20 17:44:38+0200 [Controller   1612] Worker 2668: Router started (1)
+2014-04-20 17:44:38+0200 [Controller   1612] Worker 2668: Realm started on router 1 (None)
+2014-04-20 17:44:38+0200 [Controller   1612] Worker 2668: Transport web/tcp (1) started on router 1
+2014-04-20 17:44:38+0200 [Controller   1612] Local configuration loaded.
+2014-04-20 17:44:38+0200 [Controller   1612] WampWebSocketServerFactory starting on 9000
+2014-04-20 17:44:38+0200 [Controller   1612] Starting factory <autobahn.twisted.websocket.WampWebSocketServerFactory instance at 0x03598918>
+2014-04-20 17:44:38+0200 [Worker 1     2668] Site starting on 8080
+2014-04-20 17:44:38+0200 [Worker 1     2668] Starting factory <twisted.web.server.Site instance at 0x0346C828>
 ...
 ```
 
