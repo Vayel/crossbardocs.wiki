@@ -1,6 +1,6 @@
 We provide a bundle with binary installers for Windows for convenience [here](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip). For building yourself, see [here](https://github.com/oberstet/scratchbox/wiki/Creating-Windows-Installers-for-Python-Extension-Packages).
 
-The binaries are setting up the latest Python 2.7 32-bit (which we recommend for both Windows 32-bit and Windows 64-bit).
+The binaries are setting up the latest **Python 2.7 32-bit** (which we recommend for both Windows 32-bit and Windows 64-bit).
 
 Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip), and then install the following **required packages**:
 
@@ -68,7 +68,7 @@ crossbar init
 crossbar start
 ```
 
-You should see Crossbar.io starting (when running on PyPy, give it 10-20s to start):
+You should see **Crossbar**.io starting:
 
 ```
 2014-04-20 17:44:36+0200 [Controller   1612] Log opened.
