@@ -34,7 +34,10 @@ Update your system (optional, but recommended anyway):
 
 ```
 sudo apt-get update
+sudo apt-get dist-upgrade
 ```
+
+> Note: `dist-upgrade` will NOT upgrade the distribution to a new major version (e.g. from 12.04 to 12.10). That would be done using `sudo do-release-upgrade`.
 
 Install build dependencies (if you don't have those):
 
