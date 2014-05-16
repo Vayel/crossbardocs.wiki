@@ -48,6 +48,7 @@ and then move on to
 * [[WebSocket Compression|WebSocket Compression]]
 * [[Automatic startup and restart|Automatic startup and restart]]
 * [[Network Tuning|Network Tuning]]
+* [[Network Monitoring|Network Monitoring]]
 
 ## Compliance and Performance
 * [[WebSocket Compliance Testing|WebSocket Compliance Testing]]
