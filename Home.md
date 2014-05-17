@@ -41,7 +41,7 @@ The following are language specific guides for application developers working wi
   - [[Transport Endpoints|Transport Endpoints]]
   - [[Authentication|Authentication]]
   - [[Authorization|Authorization]]
-* [[Python Component Configuration|Python Component Configuration]]
+* [[Container Configuration|Container Configuration]]
 * [[Program Component Configuration|Program Component Configuration]]
 * [[Process Enviroments|Process Environments]]
 
