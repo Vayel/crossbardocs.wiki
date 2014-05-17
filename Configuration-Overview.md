@@ -1,4 +1,4 @@
-There are three types of process running within a **Crossbar**.io node:
+There are three types of processes running within a **Crossbar**.io node:
 
  1. **Node Controller** (exactly one)
  2. **Node Worker** (zero or more)
@@ -14,6 +14,8 @@ The **Node Controller** is the main process managing and controlling a single **
 
 The local configuration of a **Crossbar**.io node is defined in a **JSON file `.crossbar/config.json`** within the node directory.
 
+> The default path `CBDIR/config.json` of the configuration file can be overridden using the `--cbdir` and `--config` options of the **Crossbar**.io command line interface (CLI). See `crossbar start --help`.
+
 A configuration defines a list of **Node Processes**
 
 ```javascript
@@ -24,7 +26,11 @@ A configuration defines a list of **Node Processes**
 }
 ```
 
-Only *Worker-* and *Guest Processes* are listed in the configuration. Each  *Worker Process* defines a list of *Modules* it runs:
+Only *Worker* and *Guest* processes are listed in the configuration (not the node *Controller*).
+
+## Workers
+
+Each  *Worker* defines a list of *Modules* it runs:
 
 ```javascript
 {
@@ -52,7 +58,7 @@ Only *Worker-* and *Guest Processes* are listed in the configuration. Each  *Wor
 }
 ```
 
-Each **Node Process** must have a `type` defined, may contain `options` and usually will have `type` specific attributes. E.g. here is part of a **Worker Process** configuration
+Each *Worker* must have a `type == "worker"` set, may contain `options` and must have `modules` defined, e.g.
 
 ```javascript
 {
@@ -60,8 +66,7 @@ Each **Node Process** must have a `type` defined, may contain `options` and usua
       {
          "type": "worker",
          "options": {
-            "pythonpath": [".."],
-            "cpu_affinity": [3]
+            ...
          },
          "modules": [
             {
@@ -76,7 +81,7 @@ Each **Node Process** must have a `type` defined, may contain `options` and usua
 }
 ```
 
-The following *Module Types* are defined:
+The following *Module* types are currently defined:
 
 1. **`"router"`**, see [[Router Configuration|Router Configuration]]
 2. **`"container"`**, see [[Python Component Configuration]]
