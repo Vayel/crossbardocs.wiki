@@ -48,3 +48,31 @@ Here is an example for a WAMP-over-WebSocket *Transport*:
 2. `rawsocket`
 3. `web`
 4. `websocket.testee`
+
+### RawSocket Transports
+
+RawSocket *Transports* implement WAMP-over-RawSocket and support TCP/TLS as well as Unix domain socket, each combined with the following serializations:
+
+ * JSON
+ * MsgPack
+
+Here is an example *Transport* that will run WAMP-over-RawSocket on a Unix domain socket using MsgPack serialization:
+
+```javascript
+{
+   "type": "rawsocket",
+   "serializer": "msgpack",
+   "endpoint": {
+      "type": "unix",
+      "path": "/tmp/mysocket1"
+   }
+}
+```
+
+RawSocket *Transports* are configured using the following parameters:
+
+Option | Description
+-----|------
+**`type`** | must be `"rawsocket"` (*required*)
+**`serializer`** | the serializer to use - currently one of [`json`, `msgpack`] (*required*)
+**`endpoint`** | the (listening) *Endpoint* (*required*). See [[here|Endpoints]]
