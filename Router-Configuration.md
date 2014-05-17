@@ -51,6 +51,10 @@ Here is an example for a WAMP-over-WebSocket *Transport*:
 
 ### RawSocket Transports
 
+"RawSocket" is an (alternative) transport for WAMP that uses length-prefixed, binary messages for message framing.
+
+> Compared to WebSocket, "RawSocket" is extremely simple to implement. It can run over TCP, TLS or Unix domain socket. When run over TLS on a (misused) standard Web port (443), it is also able to traverse most locked down networking environments (unless Man-in-the-Middle intercepting proxies are in use). However, it does not support compression or automatic negotiation of WAMP serialization (as WebSocket allows).
+
 RawSocket *Transports* implement WAMP-over-RawSocket and support TCP/TLS as well as Unix domain socket, each combined with the following serializations:
 
  * JSON
@@ -68,6 +72,8 @@ Here is an example *Transport* that will run WAMP-over-RawSocket on a Unix domai
    }
 }
 ```
+
+> Note that you MUST specify the serializer to use (since RawSocket does not provide negotiation capabilities). If you want to support both JSON and MsgPack, you can just create two *Transports* listening on different ports or socket paths.
 
 RawSocket *Transports* are configured using the following parameters:
 
