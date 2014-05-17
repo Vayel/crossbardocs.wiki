@@ -1,8 +1,6 @@
-An *Endpoint* describes the network connection over which data is transmitted.
+An *Endpoint* describes the network connection over which data is transmitted. **Crossbar**.io currently implements two types of *Endpoints*:
 
-**Crossbar**.io currently implements two types of *Endpoints*:
-
-* TCP
+* TCP (and TLS)
 * Unix Domain Socket
 
 which each come in two flavors:
@@ -37,7 +35,7 @@ Option | Description
 **`port`** | the TCP port to listen on (*required*)
 **`interface`** | optional interface to listen on, e.g. `127.0.0.1` to only listen on IPv4 loopback
 **`backlog`** | optional accept queue depth of listening endpoints (default: **50**)
-**`tls`** | optional endpoint TLS configuration ()
+**`tls`** | optional endpoint TLS configuration
 
 ### TCP Connecting Endpoints
 
