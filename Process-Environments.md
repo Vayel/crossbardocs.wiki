@@ -51,3 +51,4 @@ If `options.env.inherit` is a `list`, the values in the list specify the environ
 
 Finally, `options.env.vars` allows you to provide a dictionary (of string-value keys and values) that provide (an additional) list of enviroment variables to set.
 
+> Please note that on Windows, certain restrictions apply due to [this](http://twistedmatrix.com/trac/ticket/1640). In particular, you cannot empty the enviroment of a guest/worker by setting `inherit == false`.
