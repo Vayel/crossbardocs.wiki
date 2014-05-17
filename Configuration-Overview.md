@@ -1,14 +1,14 @@
 There are three types of processes running within a **Crossbar**.io node:
 
- 1. **Node Controller** (exactly one)
- 2. **Node Worker** (zero or more)
- 3. **Node Guest** (zero or more)
+ 1. *Controller* (exactly one)
+ 2. *Worker* (zero or more)
+ 3. *Guest* (zero or more)
 
-The **Node Controller** is the main process managing and controlling a single **Crossbar**.io node. At any point, there is exactly one node controller process running on a given node directory.
+The *Controller* is the main process managing, controlling and monitoring a single **Crossbar**.io node. At any point, there is exactly one node *Controller* process running for a given node directory (if the node is started).
 
-**Node Workers** are **Crossbar**.io worker processes spawned to isolate functionality and scale up performance on multi-core systems. Node Workers can run WAMP routers and host WAMP application components written in Python (using [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython)/Twisted).
+*Workers* are processes spawned by **Crossbar**.io to isolate functionality and scale up performance on multi-core systems. *Workers* can run WAMP routers and WAMP component containers hosting application components written in Python (using [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython)/Twisted).
 
-**Node Guests** are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components. E.g. a Node Guest might be a program written in C++ using [**Autobahn**|Cpp](https://github.com/tavendo/AutobahnCpp), and connecting to the Node's application router via Unix domain sockets.
+*Guests* are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components written in languages other than Python. E.g. a *Guest* might be a program written in C++ using [**Autobahn**|Cpp](https://github.com/tavendo/AutobahnCpp), connecting back to a WAMP router running inside a *Worker*.
 
 ## Configuration File Format
 
