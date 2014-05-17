@@ -42,7 +42,7 @@ The following are language specific guides for application developers working wi
   - [[Authentication|Authentication]]
   - [[Authorization|Authorization]]
 * [[Container Configuration|Container Configuration]]
-* [[Program Component Configuration|Program Component Configuration]]
+* [[Guest Configuration|Guest Configuration]]
 * [[Process Enviroments|Process Environments]]
 
 ## Going to Production
