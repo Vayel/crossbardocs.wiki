@@ -59,3 +59,7 @@ which will drop you into an interactive, colored Python shell:
 3066.588492
 >>> 
 ```
+
+The `worker` is an instance of `crossbar.worker.process.WorkerProcess` (see [here](https://github.com/crossbario/crossbar/blob/master/crossbar/crossbar/worker/process.py)).
+
+This object is connected to the local Crossbar.io node controller process and is the entry point into everything happening inside the Worker.
