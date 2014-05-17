@@ -1,6 +1,16 @@
-An **Endpoint** describes the physical network connection over which a **Transport** should run.
+An *Endpoint* describes the network connection over which data is transmitted.
 
-Hence, **Transports** run over **Endpoints**, either listening endpoints (like for router transports) or connecting endpoints (for application components or adapters connecting to routers).
+**Crossbar**.io currently implements two types of *Endpoints*:
+
+* TCP
+* Unix Domain Socket
+
+which each come in two flavors:
+
+* listening
+* connecting
+
+*Endpoints* are used in different places for **Crossbar**.io configuration. E.g. a *Router* *Transport* will (usually) specify at least one listening *Endpoint* for clients to connect. A component *Container* must specify the *Router* to connect to, and hence will provide configuration for a connecting *Endpoint*.
 
 ## TCP Endpoints
 
@@ -8,7 +18,9 @@ TCP *Endpoints* come in two flavors: listening and connecting *Endpoints*.
 
 A listening TCP *Endpoint* accepts incoming connections over TCP (or TLS) from clients. A connecting TCP *Endpoint* establishes a connection over TCP (or TLS) to a server.
 
-For example, here is an *Endpoint* that is listening on TCP port 8080 (on all network interfaces):
+### TCP Listening Endpoints
+
+Here is an *Endpoint* that is listening on TCP port 8080 (on all network interfaces):
 
 ```javascript
 "endpoint": {
@@ -26,6 +38,8 @@ Option | Description
 **`interface`** | optional interface to listen on, e.g. `127.0.0.1` to only listen on IPv4 loopback
 **`backlog`** | optional accept queue depth of listening endpoints (default: **50**)
 **`tls`** | optional endpoint TLS configuration ()
+
+### TCP Connecting Endpoints
 
 Here is an *Endpoint* that is connecting over TCP to `localhost` on port 8080:
 
@@ -53,7 +67,9 @@ Unix domain socket *Endpoints* come in two flavors: listening and connecting *En
 
 A listening Unix domain socket *Endpoint* accepts incoming connections over a Unix domain socket from clients. A connecting Unix domain socket *Endpoint* establishes a connection a Unix domain socket to a server.
 
-For example, here is an *Endpoint* that is listening on Unix domain socket `/tmp/socket1`:
+### Unix Domain Socket Listening Endpoints
+
+Here is an *Endpoint* that is listening on Unix domain socket `/tmp/socket1`:
 
 ```javascript
 "endpoint": {
@@ -69,6 +85,8 @@ Option | Description
 **`type`** | must be `"unix"` (*required*)
 **`path`** | absolute or relative path (relative to node directory) of Unix domain socket (*required*)
 **`backlog`** | optional accept queue depth of listening endpoints (default: **50**)
+
+### Unix Domain Socket Connecting Endpoints
 
 Here is an *Endpoint* that is connecting over Unix domain socket `/tmp/socket1`:
 
