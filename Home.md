@@ -19,6 +19,9 @@ and then move on to
 * [[First Steps|First Steps]]
 
 ## Programming
+
+The following are language specific guides for application developers working with Crossbar.io.
+
 * [[HTML5 Application Components|HTML5 Application Components]]
 * [[Node.js Application Components|Node.js Application Components]]
 * [[Python Application Components|Python Application Components]]
@@ -54,3 +57,8 @@ and then move on to
 * [[WebSocket Compliance Testing|WebSocket Compliance Testing]]
 * [[Browser Support|Browser Support]]
 
+## Hacking Crossbar.io
+
+Notes for developers working on the Crossbar.io code base (*not* application developers).
+
+* [[Manhole][Manhole]]
