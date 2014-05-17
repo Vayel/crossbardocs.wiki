@@ -10,7 +10,7 @@ The *Controller* is the main process managing, controlling and monitoring a sing
 
 *Guests* are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components written in languages other than Python. E.g. a *Guest* might be a program written in C++ using [**Autobahn**|Cpp](https://github.com/tavendo/AutobahnCpp) or JavaScript using [**Autobahn**|JS](https://github.com/tavendo/AutobahnJS), connecting back to a WAMP router running inside a *Worker*.
 
-## Configuration File Format
+## Local Configuration
 
 The local configuration of a **Crossbar**.io node is defined in a **JSON file `.crossbar/config.json`** within the node directory.
 
@@ -27,6 +27,20 @@ A configuration defines a list of **Node Processes**
 ```
 
 Only *Worker* and *Guest* processes are listed in the configuration (not the node *Controller*).
+
+You can check a configuration by doing:
+
+```shell
+oberstet@corei7ub1310:~/mynode1$ crossbar check
+Checking local configuration file /home/oberstet/mynode1/.crossbar/config.json
+Checking process item 1 ..
+Checking process item 2 ..
+Checking process item 3 ..
+Checking module item 1 ..
+Checking realm item 1 ('realm1') ..
+Checking transport item 1 ..
+Ok, configuration file looks good.
+```
 
 ## Workers
 
@@ -81,11 +95,14 @@ Each *Worker* must have a `type == "worker"` set, may contain `options` and must
 }
 ```
 
-The following *Module* types are currently defined:
+The following *Module* types are currently implemented:
 
-1. **`"router"`**, see [[Router Configuration|Router Configuration]]
-2. **`"container"`**, see [[Python Component Configuration]]
-3. **`"connector.postgres"`** *(planned)*
-4. **`"connector.oracle"`** *(planned)*
-5. **`"connector.rest"`** *(planned)*
-6. **`"connector.srdp"`** *(planned)*
+1. **`router`**, see [[Router Configuration|Router Configuration]]
+2. **`container`**, see [[Container Configuration]]
+
+The following *Module* types are on our roadmap (planning):
+
+3. **`connector.postgres`**
+4. **`connector.oracle`**
+5. **`connector.rest`**
+6. **`connector.srdp`**
