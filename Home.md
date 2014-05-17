@@ -38,11 +38,11 @@ The following are language specific guides for application developers working wi
      - [[CGI Script Service|CGI Script Service]]
      - [[WSGI Host Service|WSGI Host Service]]
      - [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
-  - [[Transport Endpoints|Transport Endpoints]]
   - [[Authentication|Authentication]]
   - [[Authorization|Authorization]]
 * [[Container Configuration|Container Configuration]]
 * [[Guest Configuration|Guest Configuration]]
+* [[Endpoints|Endpoints]]
 * [[Process Enviroments|Process Environments]]
 
 ## Going to Production
