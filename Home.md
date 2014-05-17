@@ -61,4 +61,4 @@ The following are language specific guides for application developers working wi
 
 Notes for developers working on the Crossbar.io code base (*not* application developers).
 
-* [[Manhole][Manhole]]
+* [[Manhole|Manhole]]
