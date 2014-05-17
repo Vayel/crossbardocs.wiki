@@ -41,3 +41,21 @@ The `endpoint` parameter defines where Manhole will listen for incoming SSH conn
 The `users` parameter defines authorized users and their passwords.
 
 > Caution: Obviously, storing passwords in configuration files is unsafe! A user logged into your live server can do **anything**. This feature is for development - not production. You have been warned.
+
+Given above config, you can then log into the Worker via SSH:
+
+```shell
+ssh -p 6022 oberstet@127.0.0.1
+``` 
+
+which will drop you into an interactive, colored Python shell:
+
+```python
+>>> dir()
+['__builtins__', 'worker']
+>>> worker
+<__main__.WorkerProcess instance at 0x27e6b48>
+>>> worker.uptime()
+3066.588492
+>>> 
+```
