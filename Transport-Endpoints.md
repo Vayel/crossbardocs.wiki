@@ -4,23 +4,20 @@ Hence, **Transports** run over **Endpoints**, either listening endpoints (like f
 
 ## TCP Endpoints
 
-**TCP Endpoints** can be used for both listening and connecting endpoints.
+TCP *Endpoints* come in two flavors: listening and connecting *Endpoints*.
 
-For example, here is a **WebSocket Transport** that is listening on TCP/8080:
+A listening TCP *Endpoint* accepts incoming connections over TCP (or TLS) from clients. A connecting TCP *Endpoint* establishes a connection over TCP (or TLS) to a server.
+
+For example, here is an *Endpoint* that is listening on TCP port 8080 (on all network interfaces):
 
 ```javascript
-"transports": [
-   {
-      "type": "websocket",
-      "endpoint": {
-         "type": "tcp",
-         "port": 8080
-      }
-   }
-]
+"endpoint": {
+   "type": "tcp",
+   "port": 8080
+}
 ```
 
-**Listening Endpoint Parameters:**
+TCP listening *Endpoints* can be configured using the following parameters:
 
 Option | Description
 -----|------
@@ -28,9 +25,19 @@ Option | Description
 **`port`** | the TCP port to listen on (*required*)
 **`interface`** | optional interface to listen on, e.g. `127.0.0.1` to only listen on IPv4 loopback
 **`backlog`** | optional accept queue depth of listening endpoints (default: **50**)
-**`tls`** | optional endpoint TLS configuration
+**`tls`** | optional endpoint TLS configuration ()
 
-**Connecting Endpoint Parameters:**
+Here is an *Endpoint* that is connecting over TCP to `localhost` on port 8080:
+
+```javascript
+"endpoint": {
+   "type": "tcp",
+   "host": "localhost",
+   "port": 8080
+}
+```
+
+TCP connecting *Endpoints* can be configured using the following parameters:
 
 Option | Description
 -----|------
@@ -42,23 +49,20 @@ Option | Description
 
 ## Unix Domain Sockets
 
-**Unix Domain Socket Endpoints** can be used for both listening and connecting endpoints.
+Unix domain socket *Endpoints* come in two flavors: listening and connecting *Endpoints*.
 
-For example, here is a **WebSocket Transport** that is listening on Unix domain socket `/tmp/socket1`:
+A listening Unix domain socket *Endpoint* accepts incoming connections over a Unix domain socket from clients. A connecting Unix domain socket *Endpoint* establishes a connection a Unix domain socket to a server.
+
+For example, here is an *Endpoint* that is listening on Unix domain socket `/tmp/socket1`:
 
 ```javascript
-"transports": [
-   {
-      "type": "websocket",
-      "endpoint": {
-         "type": "unix",
-         "path": "/tmp/socket1"
-      }
-   }
-]
+"endpoint": {
+   "type": "unix",
+   "path": "/tmp/socket1"
+}
 ```
 
-**Listening Endpoint Parameters:**
+Unix domain socket listening *Endpoints* can be configured using the following parameters:
 
 Option | Description
 -----|------
@@ -66,7 +70,16 @@ Option | Description
 **`path`** | absolute or relative path (relative to node directory) of Unix domain socket (*required*)
 **`backlog`** | optional accept queue depth of listening endpoints (default: **50**)
 
-**Connecting Endpoint Parameters:**
+Here is an *Endpoint* that is connecting over Unix domain socket `/tmp/socket1`:
+
+```javascript
+"endpoint": {
+   "type": "unix",
+   "path": "/tmp/socket1"
+}
+```
+
+Unix domain socket *Endpoints* can be configured using the following parameters:
 
 Option | Description
 -----|------
