@@ -12,11 +12,11 @@ The *Controller* is the main process managing, controlling and monitoring a sing
 
 ## Local Configuration
 
-The local configuration of a **Crossbar**.io node is defined in a **JSON file `.crossbar/config.json`** within the node directory.
+The local configuration of a **Crossbar**.io node is defined in a **[JSON](http://www.json.org/) file `.crossbar/config.json`** within the node directory.
 
-> The default path `CBDIR/config.json` of the configuration file can be overridden using the `--cbdir` and `--config` options of the **Crossbar**.io command line interface (CLI). See `crossbar start --help`.
+> The default path of the configuration file can be overridden using the `--cbdir` and `--config` options of the **Crossbar**.io command line interface (CLI). See `crossbar start --help`.
 
-A configuration defines a list of **Node Processes**
+A configuration defines a list of *Processes*
 
 ```javascript
 {
@@ -26,7 +26,7 @@ A configuration defines a list of **Node Processes**
 }
 ```
 
-Only *Worker* and *Guest* processes are listed in the configuration (not the node *Controller*).
+> Only *Worker* and *Guest* processes are listed in the configuration (not the node *Controller*).
 
 You can check a configuration by doing:
 
@@ -41,6 +41,9 @@ Checking realm item 1 ('realm1') ..
 Checking transport item 1 ..
 Ok, configuration file looks good.
 ```
+
+> `crossbar check` will do quite some checks to see if there are any syntactical issues, e.g. invalid attributes. It will NOT catch all possible configuration issues. E.g. if you configure 2 router transports listening on the *same* TCP port, that won't work. In this case, you will only get error feedback upon starting the node.
+
 
 ## Workers
 
