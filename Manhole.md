@@ -36,7 +36,15 @@ Here is how you configure a Worker for accepting Manhole SSH connections:
 * `endpoint`
 * `users`
 
-The `endpoint` parameter defines where Manhole will listen for incoming SSH connection. You can use any options for `endpoint`, for example setup a Unix domain socket endpoint, or restrict listening to an interface (e.g. loopback).
+The `endpoint` parameter defines where Manhole will listen for incoming SSH connection. You can use any options for `endpoint`, for example setup a Unix domain socket endpoint, or restrict listening to an interface, e.g. loopback:
+
+```javascript
+"endpoint": {
+   "type": "tcp",
+   "port": 6022,
+   "interface": "127.0.0.1"
+}
+```
 
 The `users` parameter defines authorized users and their passwords.
 
