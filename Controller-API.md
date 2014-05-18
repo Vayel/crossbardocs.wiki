@@ -1,8 +1,18 @@
-# Routers
+# Workers
+
+**Procedures**
+
+```
+start_router(router_options) -> worker_pid
+```
+
+## Routers
 
 Common Prefix: `crossbar.node.<NODENAME>.worker.<WORKER_PID>.router`
 
-Procedures
+### Transports
+
+**Procedures**
 
 ```
 start_transport(transport_config) -> transport_index
@@ -10,9 +20,16 @@ stop_transport(transport_index) -> -
 get_transports() - [{index: transport_index, config: transport_config}]
 ```
 
-Topics
+**Topics**
 
 ```
 on_transport_start -> {index: transport_index, config: transport_config}
-on_transport_stop -> transport_index
+on_transport_stop -> {index: transport_index}
 ```
+
+# Guests
+
+```
+crossbar.node.<NODENAME>.start_guest(guest_config) -> worker_pid
+```
+
