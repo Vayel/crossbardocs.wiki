@@ -14,7 +14,7 @@ Continue with the step _Installing **Crossbar.io**_
 
 These instructions have largely been tested with PyPy 2.2.1 on Mac OS X v10.9.2.
 
-Download [[the Mac OS X version of PyPy 2.2.1|https://bitbucket.org/pypy/pypy/downloads/pypy-2.1-osx64.tar.bz2]] (or find a newer version in https://bitbucket.org/pypy/pypy/downloads).
+Download [[the Mac OS X version of PyPy 2.2.1|https://bitbucket.org/pypy/pypy/downloads/pypy-2.2.1-osx64.tar.bz2]] (or find a newer version in https://bitbucket.org/pypy/pypy/downloads).
 
 Let's extract it into your $HOME.
 
