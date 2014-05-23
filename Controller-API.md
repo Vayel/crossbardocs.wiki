@@ -3,8 +3,19 @@ All node controllers are joining a single management realm for an administrative
 Within that management realm, the node controllers register procedures, e.g.
 
 ```
-crossbar.node.<nodeid>.start_router(...)
+crossbar.node.<nodeid>.start_worker({id: 'r123', 'type': 'router', ..})
+crossbar.node.<nodeid>.stop_worker(id = 'r123')
 ```
+
+Native workers then register procedures
+
+```
+crossbar.node.<nodeid>.worker.<workerid>.start_transport({id: 't5', ...})
+crossbar.node.<nodeid>.worker.<workerid>.stop_transport(id = 't5')
+```
+
+
+
 
 
 
