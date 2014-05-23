@@ -1,3 +1,26 @@
+All node controllers are joining a single management realm for an administrative domain, e.g. realm `megacorp.production`.
+
+Within that management realm, the node controllers register procedures, e.g.
+
+```
+crossbar.node.<nodeid>.start_router(...)
+```
+
+
+
+```
+crossbar.node.1.start_router(1, {...})
+
+crossbar.node.1.router.1.start_realm(1, { ... })
+
+crossbar.node.1.router.1.start_transport(1, { .. transport configuration .. })
+
+crossbar.node.1.router.1.get_transports() -> [{id: 1, .. transport information .. }]
+
+crossbar.node.1.router.1.stop_transport(1)
+```
+
+
 # Workers
 
 **Procedures**
