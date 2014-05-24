@@ -13,6 +13,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 * [[Installation on FreeBSD|Installation on FreeBSD]]
 * [[Installation on Mac OS X|Installation on Mac OS X]]
 * [[Installation on Windows|Installation on Windows]]
+* [[Installation from Source|Installation from Source]]
 
 and then move on to
 
