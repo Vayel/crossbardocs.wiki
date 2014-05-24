@@ -9,7 +9,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 **Crossbar**.io runs on **Linux**, **\*BSD**, **OSX** and **Windows** under [CPython 2.7](https://www.python.org/) and [PyPy 2.3](http://pypy.org/).
 
-> Note: **Crossbar**.io itself is *prepared* to run on Python 3.3+, but Twisted support for Python 3 is not yet complete enough (May 2014).
+> Note: **Crossbar**.io itself is *prepared* to run on Python 3.3+, but [Twisted support for Python 3](http://twistedmatrix.com/trac/wiki/Plan/Python3) is not yet complete enough (May 2014).
 
 Get started by following the installation recipes
 
