@@ -14,6 +14,15 @@
 ## Workers (Native)
 
 * [x] **Event** `crossbar.node.<node_id>.on_worker_ready`
+
+### Basic
+
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.utcnow`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.started`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.uptime`
+
+### Manhole
+
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_manhole`
    * [x] **Error** `crossbar.error.feature_unavailable`
    * [x] **Error** `crossbar.error.already_started`
@@ -28,21 +37,17 @@
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_stopped`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
    * [x] **Error** `crossbar.error.feature_unavailable`
+
+### Python
+
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.trigger_gc`
-* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_cpu_affinity`
-   * [x] **Error** `crossbar.error.feature_unavailable`
-   * [x] **Error** `crossbar.error.runtime_error`
-* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.set_cpu_affinity`
-   * [x] **Error** `crossbar.error.feature_unavailable`
-   * [x] **Error** `crossbar.error.runtime_error`
-   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_cpu_affinity_set`
-* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.utcnow`
-* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.started`
-* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.uptime`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_pythonpath`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.add_pythonpath`
    * [x] **Error** `crossbar.error.invalid_argument`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_pythonpath_add`
+
+### Process Info and Stats
+
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_process_info`
    * [x] **Error** `crossbar.error.feature_unavailable`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_process_stats`
@@ -51,6 +56,16 @@
    * [x] **Error** `crossbar.error.feature_unavailable`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_process_stat_monitoring_set`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_process_stats`
+
+### Process Control
+
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_cpu_affinity`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+   * [x] **Error** `crossbar.error.runtime_error`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.set_cpu_affinity`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+   * [x] **Error** `crossbar.error.runtime_error`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_cpu_affinity_set`
 
 ### Routers
 
