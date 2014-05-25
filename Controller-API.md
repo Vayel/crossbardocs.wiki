@@ -20,7 +20,10 @@
    * [x] **Error** `crossbar.error.cannot_listen`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_starting`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_started`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_manhole`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_manhole`
+   * [x] **Error** `crossbar.error.not_started`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_stopping`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_stopped`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.trigger_gc`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_cpu_affinity`
