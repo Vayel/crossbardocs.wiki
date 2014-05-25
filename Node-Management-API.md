@@ -1,4 +1,4 @@
-# Nodes
+# Controller
 
 * [x] **Procedure** `crossbar.node.<node_id>.shutdown`
 * [ ] **Procedure** `crossbar.node.<node_id>.get_info`
@@ -11,28 +11,38 @@
 * [ ] **Procedure** `crossbar.node.<node_id>.start_guest`
 * [ ] **Procedure** `crossbar.node.<node_id>.stop_guest`
 
-## Workers (Native)
+# Workers (Native)
 
 * [x] **Event** `crossbar.node.<node_id>.on_worker_ready`
 
-### Basic
+## Basic
 
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.utcnow`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.started`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.uptime`
 
-### Python
+## Python
+
+### GC
 
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.trigger_gc`
+
+### Python Path
+
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_pythonpath`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.add_pythonpath`
    * [x] **Error** `crossbar.error.invalid_argument`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_pythonpath_add`
 
-### Process Info and Stats
+## Process Monitoring
+
+### Process Information
 
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_process_info`
    * [x] **Error** `crossbar.error.feature_unavailable`
+
+### Process Statistics
+
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_process_stats`
    * [x] **Error** `crossbar.error.feature_unavailable`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.set_process_stats_monitoring`
@@ -40,7 +50,9 @@
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_process_stats_monitoring_set`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_process_stats`
 
-### Process Control
+## Process Control
+
+### CPU Affinity
 
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_cpu_affinity`
    * [x] **Error** `crossbar.error.feature_unavailable`
@@ -50,7 +62,7 @@
    * [x] **Error** `crossbar.error.runtime_error`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_cpu_affinity_set`
 
-### Manhole
+## Manhole
 
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_manhole`
    * [x] **Error** `crossbar.error.feature_unavailable`
@@ -67,30 +79,30 @@
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
    * [x] **Error** `crossbar.error.feature_unavailable`
 
-## Routers
+# Routers
 
-### Realms
+## Realms
 
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_router_realms`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_router_realm`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_router_realm`
 
-### Components
+## Components
 
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_router_components`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_router_component`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_router_component`
 
-### Transports
+## Transports
 
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_router_transports`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_router_transport`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_router_transport`
 
-### Links
+## Links
 
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_router_links`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_router_link`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_router_link`
 
-## Containers
+# Containers
