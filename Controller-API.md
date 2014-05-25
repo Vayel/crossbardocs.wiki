@@ -26,11 +26,16 @@
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_stopped`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.trigger_gc`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_cpu_affinity`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.set_cpu_affinity`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.utcnow`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.started`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.uptime`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_cpu_affinity`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+   * [x] **Error** `crossbar.error.runtime_error`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.set_cpu_affinity`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+   * [x] **Error** `crossbar.error.runtime_error`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_cpu_affinity_set`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.utcnow`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.started`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.uptime`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_pythonpath`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.add_pythonpath`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_process_info`
