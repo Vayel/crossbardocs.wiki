@@ -14,6 +14,9 @@
 ## Workers (Native)
 
 * [ ] Procedure `crossbar.node.<node_id>.worker.<worker_id>.start_manhole`
+   * [ ] Error `crossbar.error.feature_unavailable`
+   * [ ] Error `crossbar.error.already_running`
+   * [ ] Error `crossbar.error.invalid_configuration`
    * [ ] Event `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_start`
 * [ ] Procedure `crossbar.node.<node_id>.worker.<worker_id>.stop_manhole`
 * [ ] Procedure `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
