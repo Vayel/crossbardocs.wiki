@@ -4,6 +4,9 @@
 * [ ] **Procedure** `crossbar.node.<node_id>.get_info`
 * [ ] **Procedure** `crossbar.node.<node_id>.get_workers`
 * [ ] **Procedure** `crossbar.node.<node_id>.get_worker_log`
+
+## Start/Stop Workers
+
 * [ ] **Procedure** `crossbar.node.<node_id>.start_router`
 * [ ] **Procedure** `crossbar.node.<node_id>.stop_router`
 * [ ] **Procedure** `crossbar.node.<node_id>.start_container`
