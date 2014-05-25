@@ -13,7 +13,8 @@
 
 ## Workers (Native)
 
-* [ ] `crossbar.node.<node_id>.worker.<worker_id>.start_manhole`
+* [ ] Procedure `crossbar.node.<node_id>.worker.<worker_id>.start_manhole`
+   * [ ] Event `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_start`
 * [ ] `crossbar.node.<node_id>.worker.<worker_id>.stop_manhole`
 * [ ] `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
 * [ ] `crossbar.node.<node_id>.worker.<worker_id>.trigger_gc`
