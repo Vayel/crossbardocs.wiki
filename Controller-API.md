@@ -13,6 +13,7 @@
 
 ## Workers (Native)
 
+* [x] **Event** `crossbar.node.<node_id>.on_worker_ready`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_manhole`
    * [x] **Error** `crossbar.error.feature_unavailable`
    * [x] **Error** `crossbar.error.already_started`
@@ -21,11 +22,13 @@
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_starting`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_started`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_manhole`
+   * [x] **Error** `crossbar.error.feature_unavailable`
    * [x] **Error** `crossbar.error.not_started`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_stopping`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_stopped`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.trigger_gc`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.trigger_gc`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_cpu_affinity`
    * [x] **Error** `crossbar.error.feature_unavailable`
    * [x] **Error** `crossbar.error.runtime_error`
@@ -36,11 +39,18 @@
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.utcnow`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.started`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.uptime`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_pythonpath`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.add_pythonpath`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_process_info`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_process_stats`
-* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.set_process_stats_monitoring`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_pythonpath`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.add_pythonpath`
+   * [x] **Error** `crossbar.error.invalid_argument`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_pythonpath_add`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_process_info`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_process_stats`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.set_process_stats_monitoring`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_process_stat_monitoring_set`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_process_stats`
 
 ### Routers
 
