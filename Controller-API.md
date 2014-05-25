@@ -1,6 +1,6 @@
 # Nodes
 
-* [ ] Procedure `crossbar.node.<node_id>.shutdown`
+* [x] Procedure `crossbar.node.<node_id>.shutdown`
 * [ ] Procedure `crossbar.node.<node_id>.get_info`
 * [ ] Procedure `crossbar.node.<node_id>.get_workers`
 * [ ] Procedure `crossbar.node.<node_id>.get_worker_log`
