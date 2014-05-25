@@ -13,11 +13,13 @@
 
 ## Workers (Native)
 
-* [ ] Procedure `crossbar.node.<node_id>.worker.<worker_id>.start_manhole`
-   * [ ] Error `crossbar.error.feature_unavailable`
-   * [ ] Error `crossbar.error.already_running`
-   * [ ] Error `crossbar.error.invalid_configuration`
-   * [ ] Event `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_start`
+* [x] Procedure `crossbar.node.<node_id>.worker.<worker_id>.start_manhole`
+   * [x] Error `crossbar.error.feature_unavailable`
+   * [x] Error `crossbar.error.already_started`
+   * [x] Error `crossbar.error.invalid_configuration`
+   * [x] Error `crossbar.error.cannot_listen`
+   * [x] Event `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_starting`
+   * [x] Event `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_started`
 * [ ] Procedure `crossbar.node.<node_id>.worker.<worker_id>.stop_manhole`
 * [ ] Procedure `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
 * [ ] Procedure `crossbar.node.<node_id>.worker.<worker_id>.trigger_gc`
