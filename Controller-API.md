@@ -37,7 +37,7 @@
    * [x] **Error** `crossbar.error.feature_unavailable`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.set_process_stats_monitoring`
    * [x] **Error** `crossbar.error.feature_unavailable`
-   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_process_stat_monitoring_set`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_process_stats_monitoring_set`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_process_stats`
 
 ### Process Control
