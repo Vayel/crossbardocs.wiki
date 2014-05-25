@@ -67,19 +67,30 @@
    * [x] **Error** `crossbar.error.runtime_error`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_cpu_affinity_set`
 
-### Routers
+## Routers
+
+### Realms
 
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_router_realms`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_router_realm`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_router_realm`
+
+### Components
+
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_router_components`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_router_component`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_router_component`
+
+### Transports
+
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_router_transports`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_router_transport`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_router_transport`
+
+### Links
+
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_router_links`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_router_link`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_router_link`
 
-### Containers
+## Containers
