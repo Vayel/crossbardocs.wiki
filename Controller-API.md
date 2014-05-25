@@ -21,23 +21,6 @@
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.started`
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.uptime`
 
-### Manhole
-
-* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_manhole`
-   * [x] **Error** `crossbar.error.feature_unavailable`
-   * [x] **Error** `crossbar.error.already_started`
-   * [x] **Error** `crossbar.error.invalid_configuration`
-   * [x] **Error** `crossbar.error.cannot_listen`
-   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_starting`
-   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_started`
-* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_manhole`
-   * [x] **Error** `crossbar.error.feature_unavailable`
-   * [x] **Error** `crossbar.error.not_started`
-   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_stopping`
-   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_stopped`
-* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
-   * [x] **Error** `crossbar.error.feature_unavailable`
-
 ### Python
 
 * [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.trigger_gc`
@@ -66,6 +49,23 @@
    * [x] **Error** `crossbar.error.feature_unavailable`
    * [x] **Error** `crossbar.error.runtime_error`
    * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_cpu_affinity_set`
+
+### Manhole
+
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_manhole`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+   * [x] **Error** `crossbar.error.already_started`
+   * [x] **Error** `crossbar.error.invalid_configuration`
+   * [x] **Error** `crossbar.error.cannot_listen`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_starting`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_started`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_manhole`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+   * [x] **Error** `crossbar.error.not_started`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_stopping`
+   * [x] **Event** `crossbar.node.<node_id>.worker.<worker_id>.on_manhole_stopped`
+* [x] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_manhole`
+   * [x] **Error** `crossbar.error.feature_unavailable`
 
 ## Routers
 
