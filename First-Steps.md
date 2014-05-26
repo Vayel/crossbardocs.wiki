@@ -43,7 +43,7 @@ Open **http://localhost:8080** in your browser. You should see a 404 page render
 
 ***
 
-**WE NEED SOME NICE SCREEN SHOT HERE**
+![](http://partou.se/share/crossbar/404.png)
 
 ***
 
