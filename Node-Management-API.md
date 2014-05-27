@@ -2,10 +2,13 @@
 
 * [x] **Procedure** `crossbar.node.<node_id>.shutdown`
 * [ ] **Procedure** `crossbar.node.<node_id>.get_info`
+
+## Worker Information
+
 * [ ] **Procedure** `crossbar.node.<node_id>.get_workers`
 * [ ] **Procedure** `crossbar.node.<node_id>.get_worker_log`
 
-## Start/Stop Workers
+## Worker Control
 
 * [ ] **Procedure** `crossbar.node.<node_id>.start_router`
 * [ ] **Procedure** `crossbar.node.<node_id>.stop_router`
@@ -14,7 +17,52 @@
 * [ ] **Procedure** `crossbar.node.<node_id>.start_guest`
 * [ ] **Procedure** `crossbar.node.<node_id>.stop_guest`
 
-# Workers (Native)
+## Basic
+
+* [x] **Procedure** `crossbar.node.<node_id>.utcnow`
+* [x] **Procedure** `crossbar.node.<node_id>.started`
+* [x] **Procedure** `crossbar.node.<node_id>.uptime`
+
+## Python
+
+### GC
+
+* [x] **Procedure** `crossbar.node.<node_id>.trigger_gc`
+
+## Process Monitoring
+
+### Process Information
+
+* [x] **Procedure** `crossbar.node.<node_id>.get_process_info`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+
+### Process Statistics
+
+* [x] **Procedure** `crossbar.node.<node_id>.get_process_stats`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+* [x] **Procedure** `crossbar.node.<node_id>.set_process_stats_monitoring`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+   * [x] **Event** `crossbar.node.<node_id>.on_process_stats_monitoring_set`
+   * [x] **Event** `crossbar.node.<node_id>.on_process_stats`
+
+## Manhole
+
+* [x] **Procedure** `crossbar.node.<node_id>.start_manhole`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+   * [x] **Error** `crossbar.error.already_started`
+   * [x] **Error** `crossbar.error.invalid_configuration`
+   * [x] **Error** `crossbar.error.cannot_listen`
+   * [x] **Event** `crossbar.node.<node_id>.on_manhole_starting`
+   * [x] **Event** `crossbar.node.<node_id>.on_manhole_started`
+* [x] **Procedure** `crossbar.node.<node_id>.stop_manhole`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+   * [x] **Error** `crossbar.error.not_started`
+   * [x] **Event** `crossbar.node.<node_id>.on_manhole_stopping`
+   * [x] **Event** `crossbar.node.<node_id>.on_manhole_stopped`
+* [x] **Procedure** `crossbar.node.<node_id>.get_manhole`
+   * [x] **Error** `crossbar.error.feature_unavailable`
+
+# Native Workers (Common to Routers and Containers)
 
 * [x] **Event** `crossbar.node.<node_id>.on_worker_ready`
 
