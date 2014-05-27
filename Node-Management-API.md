@@ -157,4 +157,11 @@
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_router_link`
 * [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_router_link`
 
+
 # Containers
+
+## Components
+
+* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.get_container_components`
+* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.start_container_component`
+* [ ] **Procedure** `crossbar.node.<node_id>.worker.<worker_id>.stop_container_component`
