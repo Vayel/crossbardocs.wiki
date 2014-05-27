@@ -1,7 +1,8 @@
 # Controller
 
-* [x] **Procedure** `crossbar.node.<node_id>.shutdown`
+* [ ] **Event** `crossbar.on_node_ready`
 * [ ] **Procedure** `crossbar.node.<node_id>.get_info`
+* [x] **Procedure** `crossbar.node.<node_id>.shutdown`
 
 ## Worker Information
 
@@ -62,7 +63,7 @@
 * [x] **Procedure** `crossbar.node.<node_id>.get_manhole`
    * [x] **Error** `crossbar.error.feature_unavailable`
 
-# Native Workers (Common to Routers and Containers)
+# Native Workers
 
 * [x] **Event** `crossbar.node.<node_id>.on_worker_ready`
 
