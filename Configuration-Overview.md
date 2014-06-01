@@ -22,12 +22,13 @@ The local configuration of a **Crossbar**.io node is defined in a **[JSON](http:
 
 > The default path of the configuration file can be overridden using the `--cbdir` and `--config` options of the **Crossbar**.io command line interface (CLI). See `crossbar start --help`.
 
-A configuration defines a list of *Processes*
+A configuration has two sections for `controller` configuration and definition of `workers`
 
 ```javascript
 {
-   "processes": [
-   ...
+   "controller": {
+   },
+   "workers": [
    ]
 }
 ```
