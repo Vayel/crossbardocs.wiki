@@ -34,6 +34,9 @@ The following are language specific guides for application developers working wi
 
 ## Configuration
 * [[Configuration Overview|Configuration Overview]]
+  - [[Endpoints|Endpoints]]
+  - [[Native Worker Options|Native Worker Options]]
+  - [[Process Enviroments|Process Environments]]
 * [[Router Configuration|Router Configuration]]
   - [[WebSocket Transports|WebSocket Transports]]
   - [[RawSocket Transports|RawSocket Transports]]
@@ -48,8 +51,6 @@ The following are language specific guides for application developers working wi
   - [[Authorization|Authorization]]
 * [[Container Configuration|Container Configuration]]
 * [[Guest Configuration|Guest Configuration]]
-* [[Endpoints|Endpoints]]
-* [[Process Enviroments|Process Environments]]
 
 ## Going to Production
 * [[Running on privileged ports|Running on privileged ports]]
