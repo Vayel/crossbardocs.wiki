@@ -51,68 +51,11 @@ Ok, configuration file looks good.
 
 > `crossbar check` will do quite some checks to see if there are any syntactical issues, e.g. invalid attributes. It will NOT catch all possible configuration issues. E.g. if you configure 2 router transports listening on the *same* TCP port, that won't work. In this case, you will only get error feedback upon starting the node.
 
+## Where to go
 
-## Workers
+1. [[Controller Configuration|Controller Configuration]]
+1. [[Router Configuration|Router Configuration]]
+1. [[Container Configuration|Container Configuration]]
+1. [[Guest Configuration|Guest Configuration]]
 
-Each  *Worker* defines a list of *Modules* it runs:
-
-```javascript
-{
-   "processes": [
-      {
-         "type": "worker",
-         "modules": [
-            {
-               // a first module in the first worker
-            },
-            {
-               // a second module in the first worker
-            }
-         ]
-      },
-      {
-         "type": "worker",
-         "modules": [
-            {
-               // a first module in the second worker
-            }
-         ]
-      }   
-   ]
-}
-```
-
-Each *Worker* must have a `type == "worker"` set, may contain `options` and must have `modules` defined, e.g.
-
-```javascript
-{
-   "processes": [
-      {
-         "type": "worker",
-         "options": {
-            ...
-         },
-         "modules": [
-            {
-               "type": "router",
-               "realms": {...},
-               "transports": [...],
-               "links": [...]
-            }
-         ]
-      }
-   ]
-}
-```
-
-The following *Module* types are currently implemented:
-
-1. **`router`**, see [[Router Configuration|Router Configuration]]
 2. **`container`**, see [[Container Configuration]]
-
-The following *Module* types are on our roadmap (planning):
-
-3. **`connector.postgres`**
-4. **`connector.oracle`**
-5. **`connector.rest`**
-6. **`connector.srdp`**
