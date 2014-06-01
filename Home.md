@@ -7,7 +7,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 ## Quick Start
 
-Install **Crossbar**.io
+Get [Python](http://python.org) and install **Crossbar**.io
 
 ```shell
 pip install crossbar
