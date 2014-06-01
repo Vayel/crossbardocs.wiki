@@ -1,4 +1,4 @@
-*Routers* are the core routing facilities of **Crossbar**.io responsible for routing WAMP remote procedure calls between *Callers* and *Callees*, as well as routing WAMP publish-subscribe events between *Publishers* and *Subscribers*.
+*Routers* are the core facilities of **Crossbar**.io, responsible for routing WAMP remote procedure calls between *Callers* and *Callees*, as well as routing WAMP publish-subscribe events between *Publishers* and *Subscribers*.
 
 A *Router* is configured as a *Worker* process of `type == "router"`:
 
