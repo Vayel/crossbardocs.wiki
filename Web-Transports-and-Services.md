@@ -11,12 +11,11 @@ Here is the basic outline of a **Web Transport** configuration
 
 ```javascript
 {
-   "processes": [
+   "controller": {
+   },
+   "workers": [
       {
          "type": "router",
-         "realms": {
-            ...
-         },
          "transports": [
             {
                "type": "web",
@@ -29,10 +28,9 @@ Here is the basic outline of a **Web Transport** configuration
                      "type": "static",
                      "directory": ".."
                   },
-                  ...
-               },
-               "options": {
-                  ...
+                  "ws": {
+                     "type": "websocket"
+                  }
                }
             }
          ]
@@ -82,9 +80,9 @@ A *Web Transport* defines services on URL paths - the **Web Transport** allows t
 
 This will make the subpath **/ws** into a WebSocket transport. All other paths (other than **/ws**) will serve static assets from the directory specified. The directory path can be absolute or relative to the `.crossbar` directory.
 
-> The path `"/"` MUST always be specified, and configured with `type` either `"static"` or `"redirect"`. The keys in `paths` MUST be proper (atomic) components from the HTTP URI scheme. Nestings subpaths is [currently](https://github.com/crossbario/crossbar/issues/10) not possible.
+> The path `"/"` MUST always be specified, and configured with `type` either `"static"`, `"redirect"`or `"wsgi"`. The keys in `paths` MUST be proper (atomic) components from the HTTP URI scheme. Nestings subpaths is [currently](https://github.com/crossbario/crossbar/issues/10) not possible.
 
-The WebSocket transport as used in above (as a subpath service) has all the parameters and options like the standalone WebSocket transport. The only exception is **endpoint**, which must be provided with standalone WebSocket transport, but which is ignored when running as a subpath service (since the endpoint is already configured on the base Web transport).
+The WebSocket transport as used in above (as a subpath service) has all the parameters and options like the standalone WebSocket transport. The only exception is **endpoint**, which must be provided with standalone WebSocket transport, but which must not be specified when running as a subpath service (since the endpoint is already configured on the base Web transport).
 
 If present, the URL in the WebSocket part of the configuration MUST include the path component. In above, since the WebSocket transport runs on the path **/ws**, the correct URL is **ws://localhost:8080/ws**. A standalone WebSocket transport's URL would have used **ws://localhost:8080**.
 
