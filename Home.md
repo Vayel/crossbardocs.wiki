@@ -13,11 +13,17 @@ Get [Python](http://python.org) and install **Crossbar**.io
 pip install crossbar
 ```
 
-Create and run a Python/JavaScript based **Hello world!** application:
+Create a Python/JavaScript based **Hello world!** application:
 
 ```shell
 crossbar init --template hello:python --appdir hello
-crossbar start --cbdir hello/.crossbar
+```
+
+Start the **Crossbar**.io node
+
+```shell
+cd hello
+crossbar start
 ```
 
 Open [`http://localhost:8080/`](http://localhost:8080/) in your browser.
