@@ -36,6 +36,7 @@ The following are language specific guides for application developers working wi
 * [[Configuration Overview|Configuration Overview]]
 * [[Router Configuration|Router Configuration]]
   - [[WebSocket Transports|WebSocket Transports]]
+  - [[RawSocket Transports|RawSocket Transports]]
   - [[Web Transports and Services|Web Transports and Services]]
      - [[Static Web Service|Static Web Service]]
      - [[Web Redirection Service|Web Redirection Service]]
