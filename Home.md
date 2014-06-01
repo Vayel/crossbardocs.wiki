@@ -11,8 +11,8 @@ Install **Crossbar**.io, then create and run a Python/JavaScript based "Hello wo
 
 ```shell
 pip install crossbar
-crossbar init --template hello:python --appdir $HOME/cbtest_hello
-crossbar start --cbdir $HOME/cbtest_hello/.crossbar
+crossbar init --template hello:python --appdir hello
+crossbar start --cbdir hello/.crossbar
 ```
 
 ## Getting Started
