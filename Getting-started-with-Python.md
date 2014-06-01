@@ -63,3 +63,43 @@ You should see the node starting:
 Open [`http://localhost:8080/`](http://localhost:8080/) in your browser. When you open the browser's JavaScript console, you should see
 
 ![](https://raw.githubusercontent.com/crossbario/crossbar/master/docs/shots/hello_python.png)
+
+
+# Hacking the code
+
+All the Python backend code is in `hello/hello.py`:
+
+```python
+from autobahn.twisted.wamp import ApplicationSession
+
+class AppSession(ApplicationSession):
+
+   def onJoin(self, details):
+
+      def hello():
+         return "Hello from Python!"
+
+      self.register(hello, 'com.hello.hello')
+```
+
+This registers a single Python procedure `hello` under the URI `com.hello.hello`. Other WAMP clients will then be able to call the procedure remotely.
+
+The relevant JavaScript code running in the browser is:
+
+```javascript
+connection.onopen = function (session) {
+
+   console.log("Connected");
+
+   session.call('com.hello.hello').then(
+      function (res) {
+         console.log(res);
+      },
+      function (err) {
+         console.log(err);
+      }
+   );
+};
+```
+
+Upon a new WAMP session being opened, this code then calls the remote procedure `com.hello.hello` and prints the result.
