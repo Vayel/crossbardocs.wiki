@@ -65,6 +65,8 @@ The following are language specific guides for application developers working wi
 
 ## Hacking Crossbar.io
 
-Notes for developers working on the Crossbar.io code base (*not* application developers).
+Notes for developers working on the **Crossbar**.io code base (*not* application developers).
 
 * [[Manhole|Manhole]]
+* [[Management API|Management API]]
+
