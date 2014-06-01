@@ -15,6 +15,8 @@ crossbar init --template hello:python --appdir hello
 crossbar start --cbdir hello/.crossbar
 ```
 
+Open [`http://localhost:8080/`](http://localhost:8080/) in your browser.
+
 ## Getting Started
 
 **Crossbar**.io runs on **Linux**, **\*BSD**, **OSX** and **Windows** under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
