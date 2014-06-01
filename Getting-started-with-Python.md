@@ -6,6 +6,10 @@ To create a new **Crossbar**.io node and generate a Python-based "Hello world!" 
 crossbar init --template hello:python --appdir $HOME/cbtest_hello
 ```
 
+This will initialize a new node and application under `$HOME/cbtest_hello` using the application template `hello:python`.
+
+> To get a list of available templates, use `crossbar templates`.
+
 You should see the application template being initialized:
 
 > ```shell
