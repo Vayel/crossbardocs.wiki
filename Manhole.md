@@ -1,16 +1,18 @@
 A useful feature for developers working on the Crossbar.io code base (not application developers) is **Manhole**:
 
-Manhole allows you to log into live running Crossbar.io **Worker** processes via SSH. You can then inspect and modify the internals *while running*.
+Manhole allows you to log into **live** running Crossbar.io *Controller* or *Native Worker* processes via SSH. You can then inspect and modify the internals while running.
 
-> Note that Manhole applies to **Worker** processe (routers and component containers). It is not available for **Guest** processes or the node **Controller** process.
+> Note that Manhole applies to *Controller* and *Native Worker* (*Routers* and *Containers*). It is not available for **Guest Worker** processes.
 
-Here is how you configure a Worker for accepting Manhole SSH connections:
+Here is how you configure a *Worker* for accepting Manhole SSH connections:
 
 ```javascript
 {
-   "processes": [
+   "controller": {
+   },
+   "workers": [
       {
-         "type": "worker",
+         "type": "router",
          "manhole": {
             "endpoint": {
                "type": "tcp",
@@ -23,8 +25,14 @@ Here is how you configure a Worker for accepting Manhole SSH connections:
                }
             ]
          },
-         "modules": [
-            ...
+         "transports": [
+            {
+               "type": "websocket",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 8080
+               }
+            }
          ]
       }
    ]
