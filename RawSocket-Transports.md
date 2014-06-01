@@ -24,8 +24,10 @@ Here is an example *Transport* that will run WAMP-over-RawSocket on a Unix domai
 
 RawSocket *Transports* are configured using the following parameters:
 
-Option | Description
+Parameter | Description
 -----|------
+**`id`** | The (optional) transport ID - this must be unique within the router this transport runs in (default: **"transportN"** where N is numbered starting with 1)
 **`type`** | must be `"rawsocket"` (*required*)
+**`endpoint`** | The listening endpoints - please see [[Endpoints|Endpoints]] (**required**)
 **`serializer`** | the serializer to use - currently one of [`json`, `msgpack`] (*required*)
-**`endpoint`** | the (listening) *Endpoint* (*required*). See [[here|Endpoints]]
+
