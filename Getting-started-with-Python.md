@@ -68,6 +68,9 @@ Open [`http://localhost:8080/`](http://localhost:8080/) in your browser. When yo
 
 > ![](https://raw.githubusercontent.com/crossbario/crossbar/master/docs/shots/hello_python.png)
 
+Hooray! That means: it works;)
+
+You have just called a Python procedure from JavaScript running in the browser. The call was transferred via WAMP, and routed by **Crossbar**.io between the application front- and backend components.
 
 # Hacking the code
 
