@@ -32,7 +32,7 @@ Open [`http://localhost:8080/`](http://localhost:8080/) in your browser.
 
 **Crossbar**.io runs on **Linux**, **\*BSD**, **OSX** and **Windows** under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
 
-> Note: **Crossbar**.io *itself* is already prepared to run on Python 3.3+, but [Twisted support for Python 3](http://twistedmatrix.com/trac/wiki/Plan/Python3) is not yet complete enough (May 2014).
+> Note: **Crossbar**.io is prepared to run on Python 3.3+, and is expected to do so when [Twisted support for Python 3](http://twistedmatrix.com/trac/wiki/Plan/Python3) includes all features used.
 
 Get started by following the installation recipes
 
