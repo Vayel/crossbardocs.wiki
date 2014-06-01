@@ -1,9 +1,11 @@
-
 ```javascript
 {
    "controller": {
       "id": "mynode1",
       "realm": "management1",
+      "options": {
+         "title": "mycontroller"
+      },
       "transport": {
          // local management router transport
       },
@@ -14,7 +16,18 @@
 }
 ```
 
-For Manhole configuration, please see [[here|Manhole]].
+The available parameters are:
 
-For Transport configuration, please see [[here|Management API]].
+option | description
+---|---
+**`id`** | The ID of the node (default: **node1**)
+**`realm`** | The management realm of the node (default: **crossbar**)
+**`options`** | Controller process options - see below (default: **{}**).
+**`transport`** | Management router transport - please see [[here|Management API]].
+**`manhole`** | Manhole for controller - please see [[here|Manhole]].
 
+The available `options` are:
+
+option | description
+---|---
+**`title`** | The controller process title (default: **crossbar-controller**)
