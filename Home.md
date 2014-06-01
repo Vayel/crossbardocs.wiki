@@ -7,10 +7,15 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 ## Quick Start
 
-Install **Crossbar**.io, then create and run a Python/JavaScript based "Hello world!" application:
+Install **Crossbar**.io
 
 ```shell
 pip install crossbar
+```
+
+Create and run a Python/JavaScript based **Hello world!** application:
+
+```shell
 crossbar init --template hello:python --appdir hello
 crossbar start --cbdir hello/.crossbar
 ```
