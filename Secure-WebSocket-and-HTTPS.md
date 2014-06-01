@@ -19,7 +19,7 @@ We also strongly recommend to test your server using the [SSL Server Test](https
 
 To configure a WebSocket transport for TLS, include a `tls` dictionary with (mandatory) attributes `key` and `certificate` in your transport configuration. Here is an example:
 
-```
+```javascript
 {
    "type": "websocket",
    "endpoint": {
@@ -38,7 +38,7 @@ The `key` must point to the server's private key file (PEM format, no passphrase
 
 To configure a Web transport for TLS, here is an example:
 
-```
+```javascript
 {
    "type": "web",
    "endpoint": {
@@ -66,7 +66,7 @@ To configure a Web transport for TLS, here is an example:
 
 The TLS configuration has a couple of options:
 
-```
+```javascript
 {
    "type": "websocket",
    "endpoint": {
