@@ -60,9 +60,9 @@ You should see the node starting:
 
 # Open the frontend
 
-Open [`http://localhost:8080/`](http://localhost:8080/) in your browser. When you open the browser's JavaScript console, you should see
+Open [`http://localhost:8080/`](http://localhost:8080/) in your browser. When you watch the browser's JavaScript console, you should see
 
-![](https://raw.githubusercontent.com/crossbario/crossbar/master/docs/shots/hello_python.png)
+> ![](https://raw.githubusercontent.com/crossbario/crossbar/master/docs/shots/hello_python.png)
 
 
 # Hacking the code
