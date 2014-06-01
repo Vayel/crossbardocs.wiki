@@ -1,8 +1,11 @@
 There are three types of processes running within a **Crossbar**.io node:
 
- 1. *Controller* (exactly one)
- 2. *Worker* (zero or more)
- 3. *Guest* (zero or more)
+ 1. *Controller*
+ 2. *Workers*
+   2.1 *Native Workers*
+      2.1.1 *Routers*
+      2.1.2 *Containers*
+   2.2 *Guest Workers*
 
 The *Controller* is the main process managing, controlling and monitoring a single **Crossbar**.io node. At any point, there is exactly one node *Controller* process running for a given node directory (if the node is started).
 
