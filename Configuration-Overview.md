@@ -8,6 +8,8 @@ The *Controller* is the main process managing, controlling and monitoring a sing
 *Workers* are processes spawned by **Crossbar**.io to isolate functionality and scale up performance on multi-core systems. *Workers* come in two flavors:
 
  * *Native Workers*
+     * *Routers*
+     * *Containers*
  * *Guest Workers*
 
 *Native Workers* are WAMP *Routers* and WAMP *Containers*. *Routers* provide call and event routing services for applications and provide the core of **Crossbar**.io functionality. *Containers* can host application components written in Python (using [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython)/Twisted).
