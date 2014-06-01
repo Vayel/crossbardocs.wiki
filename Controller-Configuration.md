@@ -1,3 +1,5 @@
+The *Controller* can be configured using the `controller` item in the node's configuration:
+
 ```javascript
 {
    "controller": {
@@ -20,7 +22,7 @@ The available parameters are:
 
 option | description
 ---|---
-**`id`** | The ID of the node (default: **node1**)
+**`id`** | The ID of the node (default: **<hostname>** of machine)
 **`realm`** | The management realm of the node (default: **crossbar**)
 **`options`** | Controller process options - see below (default: **{}**).
 **`transport`** | Management router transport - please see [[here|Management API]].
