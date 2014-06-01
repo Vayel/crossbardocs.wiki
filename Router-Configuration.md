@@ -1,21 +1,26 @@
 *Routers* are the core routing facilities of **Crossbar**.io responsible for routing WAMP remote procedure calls between *Callers* and *Callees*, as well as routing WAMP publish-subscribe events between *Publishers* and *Subscribers*.
 
-A *Router* is configured as a *Module* running inside a *Worker* process:
+A *Router* is configured as a *Worker* process of `type == "router"`:
 
 ```javascript
 {
-   "processes": [
+   "controller": {
+   },
+   "workers": [
       {
-         "type": "worker",
+         "type": "router",
          "options": {
-            ...
+            // any router options
          },
-         "modules": [
-            {
-               "type": "router",
-               "realms": {...},
-               "transports": [...]
-            }
+         "realms": [
+            // realms management by this router
+         ],
+         "transports": [
+            // WAMP transports run by this router
+         ],
+         "components": [
+            // WAMP app components running side-by-side
+            // with this router
          ]
       }
    ]
