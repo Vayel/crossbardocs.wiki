@@ -1,14 +1,15 @@
-A useful feature for developers working on the Crossbar.io code base (not application developers) is **Manhole**:
+A feature useful primarily for developers working on the Crossbar.io code base is **Manhole**:
 
 Manhole allows you to log into **live** running Crossbar.io *Controller* or *Native Worker* processes via SSH. You can then inspect and modify the internals while running.
 
-> Note that Manhole applies to *Controller* and *Native Worker* (*Routers* and *Containers*). It is not available for **Guest Worker** processes.
+> Note that Manhole applies to *Controller* and *Native Worker* (*Routers* and *Containers*) processes. It is not available for **Guest Worker** processes.
 
 Here is how you configure a *Worker* for accepting Manhole SSH connections:
 
 ```javascript
 {
    "controller": {
+      // controller configuration
    },
    "workers": [
       {
@@ -25,15 +26,7 @@ Here is how you configure a *Worker* for accepting Manhole SSH connections:
                }
             ]
          },
-         "transports": [
-            {
-               "type": "websocket",
-               "endpoint": {
-                  "type": "tcp",
-                  "port": 8080
-               }
-            }
-         ]
+         // rest of router configuration
       }
    ]
 }
@@ -44,7 +37,7 @@ Here is how you configure a *Worker* for accepting Manhole SSH connections:
 * `endpoint`
 * `users`
 
-The `endpoint` parameter defines where Manhole will listen for incoming SSH connection. You can use any options for `endpoint`, for example setup a Unix domain socket endpoint, or restrict listening to an interface, e.g. loopback:
+The `endpoint` parameter defines where Manhole will listen for incoming SSH connections. You can use any options for `endpoint`, for example setup a Unix domain socket endpoint, or restrict listening to an interface, e.g. loopback:
 
 ```javascript
 "endpoint": {
@@ -68,14 +61,40 @@ which will drop you into an interactive, colored Python shell:
 
 ```python
 >>> dir()
-['__builtins__', 'worker']
->>> worker
-<__main__.WorkerProcess instance at 0x27e6b48>
->>> worker.uptime()
+['__builtins__', 'session']
+>>> session
+<crossbar.worker.router.RouterWorkerSession instance at 0x41fa488>
+>>> 
+>>> session.uptime()
 3066.588492
 >>> 
 ```
 
-The `worker` is an instance of `crossbar.worker.process.WorkerProcess` (see [here](https://github.com/crossbario/crossbar/blob/master/crossbar/crossbar/worker/process.py)).
+The `session` in this case is an instance of `crossbar.worker.router.RouterWorkerSession`.
 
-This object is connected to the local Crossbar.io node controller process and is the entry point into everything happening inside the Worker.
+This session is attached to the local Crossbar.io management router and is the entry point into everything happening inside the *Worker*.
+
+You can also start Manhole in the *Controller*:
+
+```javascript
+{
+   "controller": {
+      "manhole": {
+         "endpoint": {
+            "type": "tcp",
+            "port": 6022
+         },
+         "users": [
+            {
+               "user": "oberstet",
+               "password": "secret"
+            }
+         ]
+      }
+   },
+   "workers": [
+   ]
+}
+```
+
+The `session` in this case is an instance of `crossbar.controller.process.NodeControllerSession`.
