@@ -44,7 +44,9 @@ Get started by following the installation recipes
 
 and then move on to
 
-* [[First Steps|First Steps]]
+* [[Getting started with Python|Getting started with Python]]
+* [[Getting started with NodeJS|Getting started with NodeJS]]
+* [[Getting started with C++|Getting started with C++]]
 
 ## Programming
 
