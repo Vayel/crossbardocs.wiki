@@ -35,7 +35,14 @@ option | description
 **`python`** | The Python executable to run the Worker with, e.g. `/opt/python27/bin/python` - this **must** be an absolute path (default: **same as controller**)
 **`pythonpath`** | A list of paths to prepend to the Python seach path, e.g. `["..", "/home/joe/mystuff"]` (default: **[]**)
 **`cpu_affinity`** | The worker CPU affinity to set - a list of CPU IDs (integers), e.g. `[0, 1]` (default: **unset**)
-**`env`** | The worker process title (default: **"crossbar-worker [router]"**)
+**`env`** | Worker process environment configuration - an optional dictionary, see below
+
+The `options.env` dictionary has the following configuration parameters:
+
+option | description
+---|---
+**`inherit`** | If `True`, inherit the complete controller enviroment. If `False`, don't inherit anything. If a list, only inherit the list of enviroment variables given (default: **True**)
+**`vars`** | A dictionary of environment variables to set in the worker, e.g. `{"FOOBAR": "big"}` (default: **{}**)
 
 
 ## Realms
