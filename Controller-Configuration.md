@@ -1,5 +1,5 @@
 
-```
+```javascript
 {
    "controller": {
       "id": "mynode1",
@@ -13,3 +13,5 @@
    }
 }
 ```
+
+For Manhole configuration, please see [[here|Manhole]].
