@@ -54,8 +54,6 @@ Ok, configuration file looks good.
 ## Where to go
 
 1. [[Controller Configuration|Controller Configuration]]
-1. [[Router Configuration|Router Configuration]]
-1. [[Container Configuration|Container Configuration]]
-1. [[Guest Configuration|Guest Configuration]]
-
-2. **`container`**, see [[Container Configuration]]
+2. [[Router Configuration|Router Configuration]]
+3. [[Container Configuration|Container Configuration]]
+4. [[Guest Configuration|Guest Configuration]]
