@@ -15,8 +15,14 @@ Here is how you define a **Web Transport** that redirects HTTP (and WebSocket) o
    }
 }
 ```
+> The former example assumes the host's name is **example.com**
 
-> This assumes the host's name is **example.com**
+
+The single parameter to the *Redirection* service is `url`, which can take different forms:
+
+ * `../foobar` (relative)
+ * `/download` (absolute)
+ * `https://example.com` (fully qualified)
 
 You can also redirect *subpaths* on a **Web Transport**:
 
