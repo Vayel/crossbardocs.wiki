@@ -38,8 +38,9 @@ The following are language specific guides for application developers working wi
   - [[Native Worker Options|Native Worker Options]]
   - [[Process Enviroments|Process Environments]]
 * [[Router Configuration|Router Configuration]]
-  - [[WebSocket Transports|WebSocket Transports]]
-  - [[RawSocket Transports|RawSocket Transports]]
+  - Router Transports
+     - [[WebSocket Transports|WebSocket Transports]]
+     - [[RawSocket Transports|RawSocket Transports]]
   - [[Web Transports and Services|Web Transports and Services]]
      - [[Static Web Service|Static Web Service]]
      - [[Web Redirection Service|Web Redirection Service]]
