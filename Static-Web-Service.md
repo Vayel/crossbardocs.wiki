@@ -46,7 +46,10 @@ A **Static Web Service** has a couple of options you can configure using an `opt
    "type": "static",
    "directory": "..",
    "options": {
-      "enable_directory_listing": true
+      "enable_directory_listing": true,
+      "mime_types": {
+         ".svg": "image/svg+xml"
+      }
    }
 }
 ```
