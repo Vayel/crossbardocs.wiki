@@ -1,7 +1,4 @@
-RawSocket *Transports* implement WAMP-over-RawSocket and support TCP/TLS as well as Unix domain socket, each combined with the following serializations:
-
- * JSON
- * MsgPack
+RawSocket *Transports* implement WAMP-over-RawSocket and support TCP/TLS as well as Unix domain socket, each combined with JSON and MsgPack for serialization.
 
 ## Why?
 
