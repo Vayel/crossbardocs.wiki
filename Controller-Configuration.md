@@ -3,7 +3,7 @@
 {
    "controller": {
       "id": "mynode1",
-      "realm: "management1",
+      "realm": "management1",
       "transport": {
          // local management router transport
       },
@@ -15,3 +15,6 @@
 ```
 
 For Manhole configuration, please see [[here|Manhole]].
+
+For Transport configuration, please see [[here|Management API]].
+
