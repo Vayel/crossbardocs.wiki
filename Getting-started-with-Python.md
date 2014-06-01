@@ -35,28 +35,28 @@ Start your new **Crossbar**.io node using:
 crossbar start --cbdir $HOME/cbtest_hello/.crossbar
 ```
 
-You should see the node starting:
+> You should see the node starting:
 
-```shell
-2014-06-01 22:37:18+0200 [Controller   4347] Log opened.
-2014-06-01 22:37:18+0200 [Controller   4347] ============================== Crossbar.io ==============================
-	
-2014-06-01 22:37:18+0200 [Controller   4347] Crossbar.io 0.9.4 starting
-2014-06-01 22:37:19+0200 [Controller   4347] Running on CPython using EPollReactor reactor
-2014-06-01 22:37:19+0200 [Controller   4347] Starting from node directory /home/oberstet/cbtest_hello/.crossbar
-2014-06-01 22:37:19+0200 [Controller   4347] Starting from local configuration '/home/oberstet/cbtest_hello/.crossbar/config.json'
-2014-06-01 22:37:19+0200 [Controller   4347] No WAMPlets detected in enviroment.
-2014-06-01 22:37:19+0200 [Controller   4347] Starting Router with ID 'worker1' ..
-2014-06-01 22:37:19+0200 [Router       4350] Log opened.
-2014-06-01 22:37:20+0200 [Router       4350] Running under CPython using EPollReactor reactor
-2014-06-01 22:37:20+0200 [Router       4350] Entering event loop ..
-2014-06-01 22:37:20+0200 [Controller   4347] Router with ID 'worker1' and PID 4350 started
-2014-06-01 22:37:20+0200 [Controller   4347] Router 'worker1': PYTHONPATH extended
-2014-06-01 22:37:20+0200 [Controller   4347] Router 'worker1': component 'component1' started
-2014-06-01 22:37:20+0200 [Router       4350] Site starting on 8080
-2014-06-01 22:37:20+0200 [Controller   4347] Router 'worker1': transport 'transport1' started
-...
-```
+> ```shell
+> 2014-06-01 22:37:18+0200 [Controller   4347] Log opened.
+> 2014-06-01 22:37:18+0200 [Controller   4347] ============================== Crossbar.io ==============================
+> 	
+> 2014-06-01 22:37:18+0200 [Controller   4347] Crossbar.io 0.9.4 starting
+> 2014-06-01 22:37:19+0200 [Controller   4347] Running on CPython using EPollReactor reactor
+> 2014-06-01 22:37:19+0200 [Controller   4347] Starting from node directory /home/oberstet/cbtest_hello/.crossbar
+> 2014-06-01 22:37:19+0200 [Controller   4347] Starting from local configuration '/home/oberstet/cbtest_hello/.crossbar/config.json'
+> 2014-06-01 22:37:19+0200 [Controller   4347] No WAMPlets detected in enviroment.
+> 2014-06-01 22:37:19+0200 [Controller   4347] Starting Router with ID 'worker1' ..
+> 2014-06-01 22:37:19+0200 [Router       4350] Log opened.
+> 2014-06-01 22:37:20+0200 [Router       4350] Running under CPython using EPollReactor reactor
+> 2014-06-01 22:37:20+0200 [Router       4350] Entering event loop ..
+> 2014-06-01 22:37:20+0200 [Controller   4347] Router with ID 'worker1' and PID 4350 started
+> 2014-06-01 22:37:20+0200 [Controller   4347] Router 'worker1': PYTHONPATH extended
+> 2014-06-01 22:37:20+0200 [Controller   4347] Router 'worker1': component 'component1' started
+> 2014-06-01 22:37:20+0200 [Router       4350] Site starting on 8080
+> 2014-06-01 22:37:20+0200 [Controller   4347] Router 'worker1': transport 'transport1' started
+> ...
+> ```
 
 # Open the frontend
 
