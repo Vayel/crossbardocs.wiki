@@ -33,22 +33,35 @@ Add a **Web Transport** with a **WSGI Host Service** on a subpath within your no
 
 ```javascript
 {
-   "type": "web",
-   "endpoint": {
-      "type": "tcp",
-      "port": 8080
+   "controller": {
    },
-   "paths": {
-      "/": {
-         "type": "wsgi",
-         "module": "myapp",
-         "object": "app"
-      },
-      "ws": {
-         "type": "websocket",
-         "url": "ws://localhost:8080/ws"
+   "workers": [
+      {
+         "type": "router",
+         "options": {
+            "pythonpath": ["."]
+         },
+         "transports": [
+            {
+               "type": "web",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 8080
+               },
+               "paths": {
+                  "/": {
+                     "type": "wsgi",
+                     "module": "myapp",
+                     "object": "app"
+                  },
+                  "ws": {
+                     "type": "websocket"
+                  }
+               }
+            }
+         ]
       }
-   }
+   ]
 }
 ```
 
