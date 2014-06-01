@@ -1,4 +1,20 @@
-An *Endpoint* describes the network connection over which data is transmitted. **Crossbar**.io currently implements two types of *Endpoints*:
+An *Endpoint* describes the network connection over which data is transmitted. *Endpoints* are used as part of *Transport* definitions, e.g.
+
+``* javascript
+{
+   "type": "websocket",
+   "endpoint": {
+      "type": "tcp",
+      "port": 8080
+   }
+}
+```
+
+defines a *WebSocket Transport*, that will listen on TCP port 8080 for incoming WAMP connections.
+
+*Endpoints* are used in different places for **Crossbar**.io configuration. E.g. a *Router* *Transport* will (usually) specify at least one listening *Endpoint* for clients to connect. A component *Container* must specify the *Router* to connect to, and hence will provide configuration for a connecting *Endpoint*.
+
+**Crossbar**.io currently implements two types of *Endpoints*:
 
 * TCP (and TLS)
 * Unix Domain Socket
@@ -8,7 +24,6 @@ which each come in two flavors:
 * listening
 * connecting
 
-*Endpoints* are used in different places for **Crossbar**.io configuration. E.g. a *Router* *Transport* will (usually) specify at least one listening *Endpoint* for clients to connect. A component *Container* must specify the *Router* to connect to, and hence will provide configuration for a connecting *Endpoint*.
 
 ## TCP Endpoints
 
