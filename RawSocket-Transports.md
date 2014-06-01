@@ -29,5 +29,5 @@ Parameter | Description
 **`id`** | The (optional) transport ID - this must be unique within the router this transport runs in (default: **"transportN"** where N is numbered starting with 1)
 **`type`** | must be `"rawsocket"` (**required**)
 **`endpoint`** | The listening endpoints - please see [[Endpoints|Endpoints]] (**required**)
-**`serializer`** | the serializer to use - currently one of [`"json"`, `"msgpack"`] (**required**)
+**`serializer`** | the serializer to use - currently one of: `"json"` or `"msgpack"` (**required**)
 
