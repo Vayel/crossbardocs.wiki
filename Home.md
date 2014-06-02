@@ -12,6 +12,7 @@ Get [Python](http://python.org) and install **Crossbar**.io
 ```shell
 pip install crossbar
 ```
+> To install *all optional parts* as well, do `pip install crossbar[tls,msgpack,manhole,system]`
 
 Create a Python/JavaScript based **Hello world!** application:
 
