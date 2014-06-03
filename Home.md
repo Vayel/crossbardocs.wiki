@@ -23,7 +23,7 @@ Create a **Hello world!** application with a **HTML5/JavaScript frontend** and *
 ```shell
 crossbar init --template hello:python --appdir hello
 ```
-**or**
+**OR**
 
 Create a **Hello world!** application with a **HTML5/JavaScript frontend** and **NodeJS backend**:
 
@@ -31,7 +31,7 @@ Create a **Hello world!** application with a **HTML5/JavaScript frontend** and *
 crossbar init --template hello:nodejs --appdir hello
 ```
 
-> You will need to install AutobahnJS by doing `npm install -g autobahn` and have `NODE_PATH` set
+> You will need to install AutobahnJS for Node by doing `npm install -g autobahn` and have `NODE_PATH` set so Node finds it.
 
 ### Start the app
 
