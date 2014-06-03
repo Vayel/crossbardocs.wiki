@@ -1,3 +1,4 @@
+
 **Crossbar**.io comes as a command line tool `crossbar`.
 
 To get help, type
@@ -58,6 +59,21 @@ To start your node, run 'crossbar start --cbdir c:\Users\oberstet\node1\.crossba
 
 The `c:\Users\oberstet\node1\.crossbar` is the **Crossbar**.io *node directory*.
 
+Node templates are a quick and easy way of creating a new node, some also create a complete application. 
+
+You can list available templates by doing:
+
+```shell
+$ crossbar templates
+
+Available Crossbar.io node templates:
+
+  default              A WAMP router speaking WebSocket plus Web server.
+  hello:python         A minimal Python WAMP application hosted in a router and a HTML5 client.
+  hello:nodejs         A minimal NodeJS WAMP application hosted in a router and a HTML5 client.
+```
+
+
 ## Starting a node
 
 To start your **Crossbar**.io node:
@@ -101,8 +117,4 @@ $ crossbar start
 
 Open **http://localhost:8080** in your browser. You should see a 404 page rendered by **Crossbar**.io. Which means: it works!
 
-***
-
 ![](http://partou.se/share/crossbar/404.png)
-
-***
