@@ -70,15 +70,21 @@ source $HOME/.profile
 
 ## Crossbar.io
 
-Now install **Crossbar**.io:
+To install **Crossbar**.io with minimal (required) dependencies:
 
-```
+```shell
 pip install crossbar
+```
+
+To install **Crossbar**.io with all additional (optional) dependencies:
+
+```shell
+pip install crossbar[tls,msgpack,manhole,system]
 ```
 
 To check the installation:
 
-```
+```shell
 ubuntu@ip-10-229-126-122:~$ crossbar version
 
 Crossbar.io software versions:
