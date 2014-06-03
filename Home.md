@@ -7,7 +7,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 ## Quick Start
 
-1. Install **Crossbar**.io
+### Install **Crossbar**.io
 
 Get [Python](http://python.org) and install **Crossbar**.io with required dependencies
 
@@ -16,7 +16,7 @@ pip install crossbar
 ```
 > To install *all optional parts* of **Crossbar**.io as well, do `pip install crossbar[tls,msgpack,manhole,system]`
 
-2. Create an app
+### Create an app
 
 Create a **Hello world!** application with a HTML5/JavaScript frontend and Python backend:
 
@@ -31,7 +31,7 @@ Create a **Hello world!** application with a HTML5/JavaScript frontend and NodeJ
 crossbar init --template hello:nodejs --appdir hello
 ```
 
-3. Start the app
+### Start the app
 
 Start the **Crossbar**.io node
 
