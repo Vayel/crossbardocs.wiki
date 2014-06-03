@@ -1,5 +1,6 @@
+## The command line
 
-**Crossbar**.io comes as a command line tool `crossbar`.
+**Crossbar**.io comes as a command line tool `crossbar` which works identical across all supported platforms.
 
 To get help, type
 
@@ -40,7 +41,7 @@ optional arguments:
                        from template.
 ```
 
-## Initializing a node
+## Initializing a Node
 
 **Crossbar**.io runs from a node directory. The node directory, usually `.crossbar`, contains a node configuration file `.crossbar/config.json` and things like log files. It is for internal use, and you shouldn't add or modify files there (other than the `config.json`).
 
@@ -74,7 +75,7 @@ Available Crossbar.io node templates:
 ```
 
 
-## Starting a node
+## Starting a Node
 
 To start your **Crossbar**.io node:
 
