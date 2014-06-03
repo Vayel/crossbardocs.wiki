@@ -1,41 +1,101 @@
-This will install the `crossbar` command. To get help on **Crossbar**.io, type:
+**Crossbar**.io comes as a command line tool `crossbar`.
 
-	crossbar --help
+To get help, type
+
+```shell
+$ crossbar --help
+usage: crossbar [-h] [-d] [--reactor {select,poll,epoll,kqueue,iocp}]
+                {version,init,templates,start,check} ...
+
+Crossbar.io - Polyglot application router - http://crossbar.io
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -d, --debug           Debug on.
+  --reactor {select,poll,epoll,kqueue,iocp}
+                        Explicit Twisted reactor selection
+
+commands:
+  {version,init,templates,start,check}
+                        Crossbar.io command to run
+    version             Print software versions.
+    init                Initialize a new Crossbar.io node.
+    templates           List templates available for initializing a new
+                        Crossbar.io node.
+    start               Start a Crossbar.io node.
+    check               Check a Crossbar.io node`s local configuration file.
+```
+
+The `crossbar` tool has multiple subcommands, and you can get help on those also:
+
+```shell
+$ crossbar init --help
+usage: crossbar init [-h] [--template TEMPLATE] [--appdir APPDIR]
+
+optional arguments:
+  -h, --help           show this help message and exit
+  --template TEMPLATE  Template for initialization
+  --appdir APPDIR      Application base directory where to create app and node
+                       from template.
+```
 
 ## Initializing a node
 
-**Crossbar**.io runs from a node directory, which you can initialize
+**Crossbar**.io runs from a node directory. The node directory, usually `.crossbar`, contains a node configuration file `.crossbar/config.json` and things like log files. It is for internal use, and you shouldn't add or modify files there (other than the `config.json`).
+
+You can initialize a new node by doing:
 
 ```
-cd ~
-mkdir test1
-cd test1
-crossbar init
+$ crossbar init --template default --appdir node1
+Crossbar.io application directory 'node1' created
+Initializing application template 'default'
+Creating directory c:\Users\oberstet\node1\.crossbar
+Creating file      c:\Users\oberstet\node1\.crossbar\config.json
+Application template initialized
+
+To start your node, run 'crossbar start --cbdir c:\Users\oberstet\node1\.crossbar'
 ```
 
-This will create a `.crossbar` directory within the node directory `test1` which holds **Crossbar**.io node information, including a node configuration file `.crossbar/config.json`.
-
+The `c:\Users\oberstet\node1\.crossbar` is the **Crossbar**.io *node directory*.
 
 ## Starting a node
 
 To start your **Crossbar**.io node:
 
 ```
-cd ~/test1
+cd node1
 crossbar start
 ```
 
-**Crossbar**.io will log the starting of the node:
+In this case, **Crossbar**.io has automatically detected the node directory by it's canonical name `.crossbar` and used the configuration `.crossbar/config.json`.
+
+You can set a different node directory via the command line option `--cbdir` or via an environment variable `CROSSBAR_DIR`.
+
+When **Crossbar**.io starts, it'll give you some log output:
 
 ```
+oberstet@THINKPAD-T410S ~/node1
 $ crossbar start
-2014-03-04 15:23:05+0100 [-] Log opened.
-2014-03-04 15:23:05+0100 [-] Crossbar.io 0.9.0-5 node starting
-2014-03-04 15:23:06+0100 [-] Worker forked with PID 4868
-2014-03-04 15:23:07+0100 [-] Worker 4868: Router started
-2014-03-04 15:23:07+0100 [-] Worker 4868: Class 'crossbar.demo.TimeService' (1) started in realm 'realm1'
-2014-03-04 15:23:07+0100 [-] Worker 4868: Class 'crossbar.demo.TickService' (2) started in realm 'realm1'
-2014-03-04 15:23:07+0100 [-] Worker 4868: Transport web/tcp:8080 (1) started
+2014-06-03 22:09:53+0200 [Controller   4332] Log opened.
+2014-06-03 22:09:53+0200 [Controller   4332] ============================== Crossbar.io ==============================
+
+2014-06-03 22:09:53+0200 [Controller   4332] Crossbar.io 0.9.4 starting
+2014-06-03 22:09:55+0200 [Controller   4332] Running on CPython using IOCPReactor reactor
+2014-06-03 22:09:55+0200 [Controller   4332] Starting from node directory c:\Users\oberstet\node1\.crossbar
+2014-06-03 22:09:55+0200 [Controller   4332] Starting from local configuration 'c:\Users\oberstet\node1\.crossbar\config.json'
+2014-06-03 22:09:55+0200 [Controller   4332] Warning, could not set process title (setproctitle not installed)
+2014-06-03 22:09:55+0200 [Controller   4332] Detected 2 WAMPlets in environment:
+2014-06-03 22:09:55+0200 [Controller   4332] WAMPlet votegame.backend
+2014-06-03 22:09:55+0200 [Controller   4332] WAMPlet wamplet1.component1
+2014-06-03 22:09:55+0200 [Controller   4332] Starting Router with ID 'worker1' ..
+2014-06-03 22:09:55+0200 [Router       2044] Log opened.
+2014-06-03 22:09:55+0200 [Router       2044] Warning: could not set worker process title (setproctitle not installed)
+2014-06-03 22:09:57+0200 [Router       2044] Running under CPython using IOCPReactor reactor
+2014-06-03 22:09:57+0200 [Router       2044] Entering event loop ..
+2014-06-03 22:09:57+0200 [Controller   4332] Router with ID 'worker1' and PID 2044 started
+2014-06-03 22:09:57+0200 [Router       2044] Monkey-patched MIME table (0 of 389 entries)
+2014-06-03 22:09:57+0200 [Router       2044] Site starting on 8080
+2014-06-03 22:09:57+0200 [Controller   4332] Router 'worker1': transport 'transport1' started
 ...
 ```
 
@@ -46,33 +106,3 @@ Open **http://localhost:8080** in your browser. You should see a 404 page render
 ![](http://partou.se/share/crossbar/404.png)
 
 ***
-
-
-## Testing
-
-Do you like the [[demos|https://demo.crossbar.io]]? You can have them running on your freshly installed **Crossbar.io** installation, too!
-
-Visit the [[demos' Github page|https://github.com/crossbario/crossbardemo]] and follow the instructions. (In case you are using a virtualenv, do not forget to activate its python interpreter)
-
-***
-### The text below appears to be outdated, but that's up to Tobias to decide...
- 
-The demo configuration `.crossbar/config.json` created for **Crossbar**.io will automatically start two [demo application components](https://github.com/crossbario/crossbar/blob/master/crossbar2/crossbar/demo.py) in **realm1**:
-
- * **crossbar.demo.TimeService**
- * **crossbar.demo.TickService**
-
-The **TimeService** component provides a procedure `com.timeservice.now` which takes no parameters and returns the current time.
-
-The **TickService** component publishes an event every second on the topic `com.myapp.topic1`.
-
-You can test the application components from the JavaScript frontends:
-
-  * [Timeservice Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/rpc/timeservice/frontend.html)
-  * [Ticker Frontend](https://github.com/tavendo/AutobahnPython/blob/master/examples/twisted/wamp/basic/pubsub/basic/frontend.html)
-
-## Where to go
-
-Check out more examples from [here](https://github.com/tavendo/AutobahnPython/tree/master/examples/twisted/wamp/basic). All those examples work unmodified with **Crossbar**.io and illustrate various features of WAMP RPC and PubSub.
-
-Read more documentation on the [Wiki](https://github.com/crossbario/crossbar/wiki).
