@@ -19,5 +19,5 @@ Create a new application from template:
 
 ```shell
 cd $HOME
-crossbar init --template hello:nodejs --appdir cbnode1
+crossbar init --template hello:nodejs --appdir hello
 ```
