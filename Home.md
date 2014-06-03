@@ -1,14 +1,5 @@
 Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
-**Crossbar**.io is an *application router* that allows to build distributed systems out of application components which are loosely coupled.
-
-Application components talk to each other over WAMP - a communication protocol that provides two powerful messaging patterns: calling remote procedures ("Remote Procedure Calls") and publishing events ("Publish & Subscribe").
-
-Essentially, what **Crossbar**.io provides is the *routing* of calls and events between application components. In a robust, secure and scalable way.
-
-Application components can be written in multiple languages, e.g. Python, JavaScript, Java or C++. Not only that, but each application component can run under it's *native* run-time system. E.g. a JavaScript backend component can run under NodeJS, while a Python component can run under CPython or PyPy.
-
-
 ## General
 
 * How Crossbar.io [[compares with|Comparison]] and [[relates to|Project Relations]] other projects
