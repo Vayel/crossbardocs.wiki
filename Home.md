@@ -14,7 +14,8 @@ Get [Python](http://python.org) and install **Crossbar**.io with required depend
 ```shell
 pip install crossbar
 ```
-> To install *all optional parts* of **Crossbar**.io as well, do `pip install crossbar[tls,msgpack,manhole,system]`
+> To install *all optional parts* of **Crossbar**.io as well, do
+> `pip install crossbar[tls,msgpack,manhole,system]`
 
 ### Create an app
 
