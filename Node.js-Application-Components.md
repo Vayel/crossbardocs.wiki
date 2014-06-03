@@ -1,3 +1,29 @@
+This page needs reworking. New config file format for guest workers looks like this:
+
+```javascript
+      {
+         "type": "guest",
+         "executable": "/usr/bin/node",
+         "arguments": ["hello.js"],
+         "options": {
+            "workdir": "../hello",
+            "stdin": {
+               "type": "json",
+               "value": {
+                  "url": "ws://localhost:8080/ws",
+                  "realm": "realm1",
+                  "custom1": 23
+               },
+               "close": true
+            },
+            "watch": {
+               "directories": ["../hello"],
+               "action": "restart"
+            }
+         }
+      }
+```
+
 [**Crossbar**.io](http://crossbar.io/) allows to integrate application components running inside [Nodejs](http://nodejs.org/) into a WAMP based system.
 
 Application components use [**Autobahn**|JS](https://github.com/tavendo/AutobahnJS) to connect to **Crossbar**.io - the same library and API that developers use to connect frontends running in browsers via WAMP.
