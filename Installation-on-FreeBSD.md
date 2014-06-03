@@ -28,7 +28,7 @@ pypy get-pip.py
 
 ## Crossbar.io
 
-Now install **Crossbar**.io with minimal (required) dependencies:
+To install **Crossbar**.io with minimal (required) dependencies:
 
 ```shell
 pip install crossbar
