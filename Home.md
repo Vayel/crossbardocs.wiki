@@ -33,7 +33,7 @@ crossbar init --template hello:nodejs --appdir hello
 
 > You will need to install AutobahnJS for Node by doing `npm install -g autobahn` and have `NODE_PATH` set so Node finds it.
 
-### Start the app
+### Run the app
 
 Start the **Crossbar**.io node
 
