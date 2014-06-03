@@ -1,9 +1,9 @@
 Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
-<!--
+## General
+
 * How Crossbar.io [[compares with|Comparison]] and [[relates to|Project Relations]] other projects
 * [[Contributors welcome|Contributing]]!!
--->
 
 ## Quick Start
 
@@ -59,7 +59,11 @@ Get started by following the installation recipes
 * [[Installation on Windows|Installation on Windows]]
 * [[Installation from Source|Installation from Source]]
 
-and then move on to
+move on to
+
+* [[First Steps|First Steps]]
+
+and then dive into
 
 * [[Getting started with Python|Getting started with Python]]
 * [[Getting started with NodeJS|Getting started with NodeJS]]
