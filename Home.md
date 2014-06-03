@@ -31,6 +31,8 @@ Create a **Hello world!** application with a **HTML5/JavaScript frontend** and *
 crossbar init --template hello:nodejs --appdir hello
 ```
 
+> You will need to install AutobahnJS by doing `npm install -g autobahn` and have `NODE_PATH` set
+
 ### Start the app
 
 Start the **Crossbar**.io node
