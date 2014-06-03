@@ -49,9 +49,9 @@ Then install [PyPy](http://pypy.org/) and [pip](http://pip.readthedocs.org/en/la
 
 ```
 cd $HOME
-wget https://bitbucket.org/pypy/pypy/downloads/pypy-2.2.1-linux64.tar.bz2
-tar xvjf pypy-2.2.1-linux64.tar.bz2
-export PATH=$HOME/pypy-2.2.1-linux64/bin:${PATH}
+wget https://bitbucket.org/pypy/pypy/downloads/pypy-2.3-linux64.tar.bz2
+tar xvjf pypy-2.3-linux64.tar.bz2
+export PATH=$HOME/pypy-2.3-linux64/bin:${PATH}
 wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
 pypy get-pip.py
 ```
@@ -59,7 +59,7 @@ pypy get-pip.py
 Add the following to `$HOME/.profile`:
 
 ```
-export PATH=$HOME/pypy-2.2.1-linux64/bin:${PATH}
+export PATH=$HOME/pypy-2.3-linux64/bin:${PATH}
 ```
 
 and
