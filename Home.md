@@ -18,14 +18,14 @@ pip install crossbar
 
 ### Create an app
 
-Create a **Hello world!** application with a HTML5/JavaScript frontend and Python backend:
+Create a **Hello world!** application with a **HTML5/JavaScript frontend** and **Python backend**:
 
 ```shell
 crossbar init --template hello:python --appdir hello
 ```
 **or**
 
-Create a **Hello world!** application with a HTML5/JavaScript frontend and NodeJS backend:
+Create a **Hello world!** application with a **HTML5/JavaScript frontend** and **NodeJS backend**:
 
 ```shell
 crossbar init --template hello:nodejs --appdir hello
