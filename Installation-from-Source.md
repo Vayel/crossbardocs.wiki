@@ -6,8 +6,8 @@ Build Python from vanilla sources and install it to your home directory:
 
 ```shell
 cd $HOME
-wget https://www.python.org/ftp/python/2.7.7/Python-2.7.7.tgz
-tar xvf Python-2.7.7.tgz
+wget https://www.python.org/ftp/python/2.7.7/Python-2.7.7.tar.xz
+tar xvf Python-2.7.7.tar.xz
 cd Python-2.7.7
 ./configure --prefix=$HOME/python277
 make
