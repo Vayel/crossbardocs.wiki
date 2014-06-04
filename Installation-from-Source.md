@@ -1,4 +1,37 @@
-Here is how to install Crossbar.io from sources.
+Here is how to build Python and Crossbar.io from sources.
+
+## Build Python (Unix)
+
+Build Python from vanilla sources and install it to your home directory:
+
+```shell
+cd $HOME
+wget https://www.python.org/ftp/python/2.7.7/Python-2.7.7.tgz
+tar xvf Python-2.7.7.tgz
+cd Python-2.7.7
+./configure --prefix=$HOME/python277
+make
+make install
+```
+
+Install Pip:
+
+```shell
+wget https://bootstrap.pypa.io/get-pip.py
+~/python277/bin/python get-pip.py
+```
+
+Install Crossbar:
+
+```shell
+~/python277/bin/pip install crossbar[tls,msgpack,manhole,system]
+```
+
+Run Crossbar:
+
+```shell
+~/python277/bin/crossbar version
+```
 
 ## Install PyPy (optional)
 
