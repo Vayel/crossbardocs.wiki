@@ -1,6 +1,6 @@
 Here is how to build Python and Crossbar.io from sources.
 
-## Build Python (Unix)
+## Python (Linux)
 
 Build Python from vanilla sources and install it to your home directory:
 
@@ -33,17 +33,37 @@ Run Crossbar:
 ~/python277/bin/crossbar version
 ```
 
-## Install PyPy (optional)
+## PyPy (Linux)
+
+Install PyPy to your home directory:
 
 ```shell
 cd $HOME
 wget https://bitbucket.org/pypy/pypy/downloads/pypy-2.3-linux64.tar.bz2
 tar xvjf pypy-2.3-linux64.tar.bz2
+```
+
+Install Pip:
+
+```shell
 wget https://bootstrap.pypa.io/get-pip.py
 ~/pypy-2.3-linux64/bin/pypy get-pip.py
 ```
 
-## Install Crossbar
+Install Crossbar:
+
+```shell
+~/pypy-2.3-linux64/bin/pip install crossbar[tls,msgpack,manhole,system]
+```
+
+Run Crossbar:
+
+```shell
+~/pypy-2.3-linux64/bin/crossbar version
+```
+
+
+## Install Crossbar from Sources
 
 ```shell
 cd $HOME
@@ -51,7 +71,7 @@ git clone git@github.com:crossbario/crossbar.git
 cd crossbar
 git tag -l
 git checkout v0.9.4
-~/pypy-2.3-linux64/bin/pip install -e .[tls,msgpack,manhole,system]
+pip install -e .[tls,msgpack,manhole,system]
 ```
 
 > Note: You should use the latest *tagged* version from the repo, *not* trunk.
