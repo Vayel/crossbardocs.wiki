@@ -2,6 +2,12 @@ Here is how to build Python and Crossbar.io from sources.
 
 ## Python (Linux)
 
+Install some build tools (Ubuntu/Debian):
+
+```shell
+sudo apt-get install build-essential libssl-dev libffi-dev libreadline-dev
+```
+
 Build Python from vanilla sources and install it to your home directory:
 
 ```shell
