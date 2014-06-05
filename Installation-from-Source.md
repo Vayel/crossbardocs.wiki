@@ -13,7 +13,7 @@ Install some build tools (Ubuntu/Debian):
 
 ```shell
 sudo apt-get install build-essential libssl-dev libffi-dev \
-   libreadline-dev libbz2-dev libsqlite3-dev
+   libreadline-dev libbz2-dev libsqlite3-dev libncurses5-dev
 ```
 
 Build Python from vanilla sources and install it to your home directory:
