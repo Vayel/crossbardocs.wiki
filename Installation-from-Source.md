@@ -2,6 +2,8 @@ Here is how to build Python and Crossbar.io from sources.
 
 ## Python (Linux)
 
+> Note: This recipe was tested on a completely fresh Ubuntu 14.04 LTS 64-bit server.
+
 Update your system (recommended):
 
 ```shell
@@ -9,7 +11,7 @@ sudo apt-get update
 sudo apt-get dist-upgrade
 ```
 
-Install some build tools (Ubuntu/Debian):
+Install some build tools:
 
 ```shell
 sudo apt-get install build-essential libssl-dev libffi-dev \
