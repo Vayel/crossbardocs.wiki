@@ -84,7 +84,7 @@ Run Crossbar:
 ```shell
 cd $HOME
 git clone git@github.com:crossbario/crossbar.git
-cd crossbar
+cd crossbar/crossbar
 git tag -l
 git checkout v0.9.4
 pip install -e .[tls,msgpack,manhole,system]
