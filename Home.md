@@ -8,9 +8,9 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 **Crossbar**.io can **host application components** created
 
-* using AutobahnPython with Python 2.7/3.3+, Twisted/asyncio, CPython/PyPy
-* using AutobahnJS with NodeJS
-* using AutobahnC++ with C++ 11
+* using [AutobahnPython](https://github.com/tavendo/AutobahnPython) with Python 2.7/3.3+, Twisted/asyncio, CPython/PyPy
+* using [AutobahnJS](https://github.com/tavendo/AutobahnJS) with NodeJS
+* using [AutobahnC++](https://github.com/tavendo/AutobahnCpp) with C++ 11
 
 and generally any program that can talk WAMP over TCP loopback or Unix domain sockets.
 
