@@ -8,11 +8,13 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 **Crossbar**.io can **host application components** created
 
-* using [AutobahnPython](https://github.com/tavendo/AutobahnPython) with Python 2.7/3.3+, Twisted/asyncio, CPython/PyPy
+* using [AutobahnPython](https://github.com/tavendo/AutobahnPython) with (**) Python 2.7/3.3+, Twisted/asyncio, CPython/PyPy
 * using [AutobahnJS](https://github.com/tavendo/AutobahnJS) with NodeJS
 * using [AutobahnC++](https://github.com/tavendo/AutobahnCpp) with C++ 11
 
 and generally any program that can talk WAMP over TCP loopback or Unix domain sockets.
+
+> **: **Crossbar**.io can run components using a 2nd, parallel Python installation under any variant desired. The Python under which **Crossbar**.io *itself* runs needs to be Python 2.7 / Twisted nevertheless.
 
 More:
 
