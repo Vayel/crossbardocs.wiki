@@ -2,6 +2,20 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 ## General
 
+**Crossbar**.io runs on **Linux**, **\*BSD**, **OSX** and **Windows** under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
+
+> Note: **Crossbar**.io *itself* runs on [Twisted](http://twistedmatrix.com), not asyncio (but see below). **Crossbar**.io is prepared to run on Python 3.3+, and is expected to do so when [Twisted support for Python 3](http://twistedmatrix.com/trac/wiki/Plan/Python3) includes all features used.
+
+**Crossbar**.io can host application components written in
+
+* using AutobahnPython with Python 2.7+ or 3.3+, either Twisted or asyncio, CPython or PyPy
+* using AutobahnJS with NodeJS
+* using AutobahnC++ with C++ 11
+
+and generally any program that can talk WAMP over TCP loopback or Unix domain sockets.
+
+More:
+
 * How Crossbar.io [[compares with|Comparison]] and [[relates to|Project Relations]] other projects
 * [[Contributors welcome|Contributing]]!!
 
@@ -46,10 +60,6 @@ and open [`http://localhost:8080/`](http://localhost:8080/) in your browser.
 
 
 ## Getting Started
-
-**Crossbar**.io runs on **Linux**, **\*BSD**, **OSX** and **Windows** under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
-
-> Note: **Crossbar**.io is prepared to run on Python 3.3+, and is expected to do so when [Twisted support for Python 3](http://twistedmatrix.com/trac/wiki/Plan/Python3) includes all features used.
 
 Get started by following the installation recipes
 
