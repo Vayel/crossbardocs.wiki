@@ -57,13 +57,22 @@ To make using the *HTTP Pusher* service even easier, we've created a (trivial) l
 pip install crossbarconnect
 ```
 
-You can publish events from Python by running
+You can publish events from Python like this
+
+```python
+import crossbarconnect
+
+client = crossbarconnect.Client("http://127.0.0.1:8080/push")
+client.publish("com.myapp.topic1", "Hello, world!", 23)
+```
+
+The app template `pusher` from which we create a Crossbar demo node above also created 2 Python scripts for testing unsigned requests
 
 ```shell
 python publish.py
 ```
 
-or for signed requests
+and signed requests
 
 ```shell
 python publish_signed.py
