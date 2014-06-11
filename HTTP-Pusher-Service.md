@@ -42,7 +42,9 @@ and open [http://localhost:8080](http://localhost:8080) in your browser. Open th
 To submit events via HTTP/POST, you can use [curl](http://curl.haxx.se/)
 
 ```shell
-curl -H "Content-Type: application/json" -d '{"topic": "com.myapp.topic1", "args": ["Hello, world"]}' http://127.0.0.1:8080/push
+curl -H "Content-Type: application/json" \
+   -d '{"topic": "com.myapp.topic1", "args": ["Hello, world"]}' \
+   http://127.0.0.1:8080/push
 ```
 
 or any other HTTP/POST capable tool or library. Blocking or non-blocking. Does not matter.
