@@ -1,5 +1,46 @@
-```javascript
+Create a sample configuration and code snippets:
 
+```shell
+mkdir $HOME/test1
+cd $HOME/test1
+crossbar init --template pusher
+```
+
+This will create the following files:
+
+```shell
+./.crossbar
+./.crossbar/config.json
+./publish.py
+./publish_signed.py
+./README.md
+./web
+./web/autobahn.min.js
+./web/index.html
+```
+
+Now start Crossbar:
+
+```shell
+crossbar start
+```
+
+and open [http://localhost:8080](http://localhost:8080) in your browser. Open the JavaScript console to see events received.
+
+Now you can publish events from Python by doing:
+
+```shell
+python publish.py
+```
+
+or for signed requests:
+
+```shell
+python publish_signed.py
+```
+
+
+```javascript
 {
    "controller": {
    },
