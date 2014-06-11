@@ -71,67 +71,24 @@ python publish_signed.py
 
 ## Configuration
 
+The *HTTP Pusher* is configured on a path of a Web transport - here is part of a Crossbar configuration:
+
 ```javascript
-{
-   "controller": {
-   },
+{   
    "workers": [
       {
          "type": "router",
-         "realms": [
-            {
-               "name": "realm1",
-               "roles": [
-                  {
-                     "name": "anonymous",
-                     "permissions": [
-                        {
-                           "uri": "*",
-                           "publish": true,
-                           "subscribe": true,
-                           "call": true,
-                           "register": true
-                        }
-                     ]
-                  }
-               ]
-            }
-         ],
+         ...
          "transports": [
             {
                "type": "web",
-               "endpoint": {
-                  "type": "tcp",
-                  "port": 8080
-               },
+               ...
                "paths": {
-                  "/": {
-                     "type": "static",
-                     "directory": "../web"
-                  },
-                  "ws": {
-                     "type": "websocket"
-                  },
+                  ...
                   "push": {
                      "type": "pusher",
                      "realm": "realm1",
-                     "role": "anonymous",
-                     "options": {
-                        "debug": true
-                     }
-                  },
-                  "pushsigned": {
-                     "type": "pusher",
-                     "realm": "realm1",
-                     "role": "anonymous",
-                     "options": {
-                        "key": "foobar",
-                        "secret": "secret",
-                        "post_body_limit": 8192,
-                        "timestamp_delta_limit": 10,
-                        "require_ip": ["192.168.1.1/255.255.255.0", "127.0.0.1"],
-                        "require_tls": false
-                     }
+                     "role": "anonymous"
                   }
                }
             }
@@ -140,3 +97,24 @@ python publish_signed.py
    ]
 }
 ```
+
+The `options.env` dictionary has the following configuration parameters:
+
+option | description
+---|---
+**`type`** | MUST be `"pusher"` (*required*)
+**`realm`** | The realm to which the forwarding session is attached that will inject the submitted events, e.g. `"realm1"` (*required*)
+**`role`** | The fixed (authentication) role the forwarding session is authenticated as when attaching to the router-realm, e.g. `"role1"` (*required*)
+**`options`** | A dictionary of options (optional, see below).
+
+The `options` dictionary has the following configuration parameters:
+
+option | description
+---|---
+**`key`** | A string that when present provides the *key* from which request signatures are computed. If present, the `secret` must also be provided. E.g. `"myapp1"`.
+**`secret`** | A string with the *secret* from which request signatures are computed. If present, the `key` must also be provided. E.g. `"kkjH68GiuUZ"`).
+**`post_body_limit`** | An integer when present limits the length of a HTTP/POST body that will be accepted. If the request body exceed this limit, the request is rejected. If 0, accept unlimited length. (default: **0**)
+**`timestamp_delta_limit`** | An integer when present limits the difference between a signature's timestamp and current time. If 0, allow any divergence. (default: **0**).
+**`require_ip`** | A list of strings with single IP addresses or IP networks. When given, only clients with an IP from the designated list are accepted. Otherwise a request is denied. E.g. `["192.168.1.1/255.255.255.0", "127.0.0.1"]` (default: **-**).
+**`require_tls`** | A flag that indicates if only requests running over TLS are accepted. (default: **false**).
+**`debug`** | A boolean that activates debug output for this service. (default: **false**).
