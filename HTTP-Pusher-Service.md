@@ -127,3 +127,44 @@ option | description
 **`require_ip`** | A list of strings with single IP addresses or IP networks. When given, only clients with an IP from the designated list are accepted. Otherwise a request is denied. E.g. `["192.168.1.1/255.255.255.0", "127.0.0.1"]` (default: **-**).
 **`require_tls`** | A flag that indicates if only requests running over TLS are accepted. (default: **false**).
 **`debug`** | A boolean that activates debug output for this service. (default: **false**).
+
+
+## Requests
+
+### Unsigned Requests
+
+To submit events to Crossbar, issue a HTTP/POST request to the URL of the Crossbar HTTP Pusher service with
+
+1. Content type `application/json`
+2. Body containing a JSON object
+3. Two query parameters: `timestamp` and `seq`
+
+The JSON object MUST be a dictionary with the following attributes:
+
+* `topic`: A string with the URI of the topic to publish to.
+* `args`: An (optional) list of positional event payload arguments.
+* `kwargs`: An (optional) dictionary of keyword event payload arguments.
+* `options`: An (optional) dictionary of WAMP publication options (see below).
+
+The query parameters are as follows:
+
+* `timestamp`: The current UTC time in ISO8601 format, e.g. `2011-10-14T16:59:51.123Z`
+* `seq`: A sequence number starting with 1, incremented each time the client issues a new request.
+
+### Signed Requests
+
+Signed requests work like unsigned requests, but have the following additional query parameters:
+
+* `key`: The key to be used for computing the signature.
+* `nonce`: A random integer from [0, 2^53]
+* `signature`: See below.
+
+The signature computed as the Base64 encoding of the following value:
+
+```
+HMAC[SHA256]_{secret} (key | timestamp | seq | nonce | body)
+```
+
+Here, `secret` is the secret shared between the pushing application and Crossbar. This value will never travel the wire.
+
+The HMAC[SHA256] is computed w.r.t. this `secret`, and over the concatenation `key | timestamp | seq | nonce | body`.
