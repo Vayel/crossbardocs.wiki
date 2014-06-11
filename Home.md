@@ -106,6 +106,7 @@ The following are language specific guides for application developers working wi
         - [[CGI Script Service|CGI Script Service]]
         - [[WSGI Host Service|WSGI Host Service]]
         - [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
+        - [[HTTP Pusher Service|HTTP Pusher Service]]
   - [[Router Components|Router Components]]
   - [[Authentication|Authentication]]
   - [[Authorization|Authorization]]
