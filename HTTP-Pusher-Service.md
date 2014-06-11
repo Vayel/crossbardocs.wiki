@@ -1,3 +1,7 @@
+```shell
+pip install crossbarconnect
+```
+
 Create a sample configuration and code snippets:
 
 ```shell
