@@ -10,7 +10,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 * using [AutobahnJS](https://github.com/tavendo/AutobahnJS) with [NodeJS](http://nodejs.org/)
 * using [AutobahnC++](https://github.com/tavendo/AutobahnCpp) with C++ 11 and [Boost/ASIO](http://www.boost.org/)
 
-and generally any program that can talk WAMP over TCP loopback or Unix domain sockets.
+and generally **any program that can talk WAMP** over TCP loopback or Unix domain sockets.
 
 > **: **Crossbar**.io can run components using a 2nd, parallel Python installation under any variant desired. The Python under which **Crossbar**.io *itself* runs needs to be Python 2.7 / Twisted nevertheless.
 
