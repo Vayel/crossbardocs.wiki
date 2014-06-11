@@ -1,8 +1,5 @@
 Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
-
-## General
-
-**Crossbar**.io runs on **Linux**, **\*BSD**, **OSX** and **Windows** under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
+**Crossbar**.io is a WAMP application router that runs on **Linux**, **\*BSD**, **OSX** and **Windows** under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
 
 > **Crossbar**.io itself runs on [Twisted](http://twistedmatrix.com), not asyncio (but see below). **Crossbar**.io is prepared to run on Python 3.3+, and is expected to do so when [Twisted support for Python 3](http://twistedmatrix.com/trac/wiki/Plan/Python3) includes all features used.
 
