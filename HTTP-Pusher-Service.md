@@ -107,7 +107,7 @@ The *HTTP Pusher* is configured on a path of a Web transport - here is part of a
 }
 ```
 
-The `options.env` dictionary has the following configuration parameters:
+The service dictionary has the following parameters:
 
 option | description
 ---|---
@@ -146,14 +146,16 @@ The JSON object MUST be a dictionary with the following attributes:
 * `kwargs`: An (optional) dictionary of keyword event payload arguments.
 * `options`: An (optional) dictionary of WAMP publication options (see below).
 
-The query parameters are as follows:
+The HTTP query parameters are as follows:
 
-* `timestamp`: The current UTC time in ISO8601 format, e.g. `2011-10-14T16:59:51.123Z`
-* `seq`: A sequence number starting with 1, incremented each time the client issues a new request.
+* `timestamp`: The current UTC time in ISO8601 format, e.g. `2011-10-14T16:59:51.123Z` (optional for unsigned requests)
+* `seq`: A sequence number starting with 1, incremented each time the client issues a new request. (optional for unsigned requests).
+
+> Note: With unsigned requests, the `timestamp` and `seq` HTTP query parameters are optional. However, it is recommended to include these nevertheless, since this can help avoid issues with caching intermediaries (ensure that nothing between your app and Crossbar would try to cache any request or response).
 
 ### Signed Requests
 
-Signed requests work like unsigned requests, but have the following additional query parameters:
+Signed requests work like unsigned requests, but have the following additional query parameters. All query parameters (below and above) are mandatory for signed requests.
 
 * `key`: The key to be used for computing the signature.
 * `nonce`: A random integer from [0, 2^53]
