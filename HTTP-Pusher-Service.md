@@ -1,5 +1,7 @@
 ## Introduction
 
+> This feature is available starting with Crossbar **0.9.5**
+
 Imagine you have an existing application which isn't based on WAMP components. Say a REST or classical Web application using HTTP.
 
 Now what if you just want to *add* some real-time features *without* changing your existing app to use WAMP or from synchronous, blocking code?
@@ -169,4 +171,10 @@ HMAC[SHA256]_{secret} (key | timestamp | seq | nonce | body)
 
 Here, `secret` is the secret shared between the pushing application and Crossbar. This value will never travel the wire.
 
-The HMAC[SHA256] is computed w.r.t. this `secret`, and over the concatenation `key | timestamp | seq | nonce | body`.
+The **HMAC[SHA256]** is computed w.r.t. the `secret`, and over the concatenation
+
+```
+key | timestamp | seq | nonce | body
+```
+
+The `body` is the JSON serialized event. You can look at working code [here](https://github.com/crossbario/crossbarconnect/blob/master/python/lib/crossbarconnect/client.py#L197).
