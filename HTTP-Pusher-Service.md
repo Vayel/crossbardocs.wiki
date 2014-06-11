@@ -2,7 +2,7 @@
 
 Imagine you have an existing application which isn't based on WAMP components. Say a REST or classical Web application using HTTP.
 
-Now what if you just want to *add* some real-time features *without* changing your existing app to use WAMP?
+Now what if you just want to *add* some real-time features *without* changing your existing app to use WAMP or from synchronous, blocking code?
 
 This is where the *HTTP Pusher Service* of Crossbar can help.
 
