@@ -6,7 +6,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 **Crossbar**.io can **host application components** created
 
-* using [AutobahnPython](https://github.com/tavendo/AutobahnPython) with (**) Python 2.7/3.3+, [Twisted](http://twistedmatrix.com) / [asyncio](https://docs.python.org/3/library/asyncio.html), CPython/PyPy
+* using [AutobahnPython](https://github.com/tavendo/AutobahnPython) with (**) Python 2.7/3.3+ on [Twisted](http://twistedmatrix.com) / [asyncio](https://docs.python.org/3/library/asyncio.html) (see [here](http://autobahn.ws/python/#python-support))
 * using [AutobahnJS](https://github.com/tavendo/AutobahnJS) with JavaScript and [NodeJS](http://nodejs.org/)
 * using [AutobahnC++](https://github.com/tavendo/AutobahnCpp) with C++ 11 and [Boost/ASIO](http://www.boost.org/)
 
