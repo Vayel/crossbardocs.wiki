@@ -34,4 +34,4 @@ We are looking into a fully electronic workflow to get legally binding CAAs, but
 
 Sorry for the inconvenience!
 
-For a detailed explanation of what the CAA means for you, and why we need it, see the [CAA FAQ](CAA-(Contributor-Assignment-Agreement)-FAQ.md)
+For a detailed explanation of what the CAA means for you, and why we need it, see the [CAA FAQ|CAA (Contributor Assignment Agreement) FAQ].
