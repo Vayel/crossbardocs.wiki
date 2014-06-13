@@ -133,3 +133,6 @@ Notes for developers working on the **Crossbar**.io code base (*not* application
 * [[Manhole|Manhole]]
 * [[Management API|Management API]]
 
+## Contributing to the project
+
+* [[Contributing to the project|Contributing to the project]]
