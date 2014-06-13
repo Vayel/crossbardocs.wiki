@@ -59,7 +59,7 @@ pypy get-pip.py
 Add the following to `$HOME/.profile`:
 
 ```
-export PATH=$HOME/pypy-2.3-linux64/bin:${PATH}
+export PATH=$HOME/pypy-2.3.1-linux64/bin:${PATH}
 ```
 
 and
