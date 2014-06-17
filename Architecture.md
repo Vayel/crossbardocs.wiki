@@ -6,6 +6,8 @@ A Crossbar.io  node can run multiple types of workers, one of them being *router
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_02.png)
 
+Crossbar.io can work as a host for WAMP application components - regardless in which language they are written or under which run-time they run. You can host mixed language or run-time application component sets.
+
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_03.png)
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_04.png)
