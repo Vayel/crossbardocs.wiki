@@ -6,15 +6,20 @@ A Crossbar.io node runs from a *node directory*, which contains a node key and c
 
 ## Routers
 
-A Crossbar.io  node can run multiple types of workers, one of them being *routers*. Using *Routers* allows to configure Crossbar.io for powerful WAMP routing services. A Router can have multiple *Transports* configured such as WebSocket over TCP or RawSocket over Unix Domain sockets.
+A Crossbar.io  node can run multiple types of workers, one of them being *routers*. Using *Routers* allows to configure Crossbar.io for powerful WAMP routing services.
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_02.png)
 
-## Component Hosts
+A Router can have multiple *Transports* configured such as WebSocket over TCP or RawSocket over Unix Domain sockets. A Router can also host (native Python) application components ("side-by-side") inside the same worker process. Application components can also be run outside router processes - see below ("component hosts").
+
+
+## Containers & Guests
 
 Crossbar.io can work as a host for WAMP application components - regardless in which language they are written or under which run-time they run. You can host mixed language or run-time application component sets.
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_03.png)
+
+Crossbar.io can host native Python application components in special worker processes called *Containers*. It also can run and monitor application components running under non-Python run-times in special worker processes called *Guests*. In both cases the application components hosted will connect back to a locally running *Router* via fast IPC mechanisms (Unix domain sockets or loopback TCP).
 
 ## Scale-up on Multi-core
 
