@@ -18,8 +18,16 @@ Crossbar.io can work as a host for WAMP application components - regardless in w
 
 ## Scale-up on Multi-core
 
+*Planned Feature*
+
+Crossbar.io allows multiple router processes to form a single virtual router. This allows routing to be scaled-up for performance scalability to multiple cores on a SMP machine.
+
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_04.png)
 
 ## Scale-out on Multi-node
+
+*Planned Feature*
+
+Crossbar.io allows router processes to *link* to other routers, including routers running on different hosts. This allows routing to be scaled-out for performance, scalability and fault-tolerance to multiple nodes in a cluster or federated system.
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_05.png)
