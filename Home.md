@@ -60,6 +60,10 @@ crossbar start
 
 and open [`http://localhost:8080/`](http://localhost:8080/) in your browser.
 
+## Background
+
+* [[Crossbar.io Architecture|Architecture]]
+* [Why WAMP?](http://wamp.ws/why/)
 
 ## Getting Started
 
