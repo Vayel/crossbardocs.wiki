@@ -33,7 +33,7 @@ Crossbar.io can host native Python application components in special worker proc
 
 *Planned Feature*
 
-Crossbar.io allows multiple router processes to form a single virtual router. This allows routing to be scaled-up for performance scalability to multiple cores on a SMP machine.
+Crossbar.io allows multiple router processes to form a single virtual router. This allows routing to be scaled-up for performance to multiple cores on a SMP machine.
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_04.png)
 
