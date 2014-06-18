@@ -13,14 +13,6 @@ Jump into the **[[Quick Start|Quick Start]]** or read more:
 * [[Crossbar.io Architecture|Architecture]]
 * [Why WAMP?](http://wamp.ws/why/)
 
-## Installation
-
-* [[Installation on Linux|Installation on Linux]]
-* [[Installation on FreeBSD|Installation on FreeBSD]]
-* [[Installation on Mac OS X|Installation on Mac OS X]]
-* [[Installation on Windows|Installation on Windows]]
-* [[Installation from Source|Installation from Source]]
-
 ## Getting Started
 
 * [[Quick Start|Quick Start]]
@@ -29,16 +21,17 @@ Jump into the **[[Quick Start|Quick Start]]** or read more:
 * [[Getting started with NodeJS|Getting started with NodeJS]]
 * [[Getting started with C++|Getting started with C++]]
 
-## Programming
+## Administration
 
-The following are language specific guides for application developers working with Crossbar.io.
+### Installation
 
-* [[HTML5 Application Components|HTML5 Application Components]]
-* [[Node.js Application Components|Node.js Application Components]]
-* [[Python Application Components|Python Application Components]]
-* [[Cplusplus Application Components|Cplusplus Application Components]]
+* [[Installation on Linux|Installation on Linux]]
+* [[Installation on FreeBSD|Installation on FreeBSD]]
+* [[Installation on Mac OS X|Installation on Mac OS X]]
+* [[Installation on Windows|Installation on Windows]]
+* [[Installation from Source|Installation from Source]]
 
-## Configuration
+### Configuration
 * [[Configuration Overview|Configuration Overview]]
   - [[Endpoints|Endpoints]]
   - [[Native Worker Options|Native Worker Options]]
@@ -61,7 +54,7 @@ The following are language specific guides for application developers working wi
 * [[Container Configuration|Container Configuration]]
 * [[Guest Configuration|Guest Configuration]]
 
-## Going to Production
+### Going to Production
 * [[Running on privileged ports|Running on privileged ports]]
 * [[Secure WebSocket and HTTPS|Secure WebSocket and HTTPS]]
 * [[WebSocket Options|WebSocket Options]]
@@ -70,17 +63,24 @@ The following are language specific guides for application developers working wi
 * [[Network Tuning|Network Tuning]]
 * [[Network Monitoring|Network Monitoring]]
 
-## Compliance and Performance
+### Compliance and Performance
 * [[WebSocket Compliance Testing|WebSocket Compliance Testing]]
 * [[Browser Support|Browser Support]]
 
-## Hacking Crossbar.io
+## Programming
+
+The following are language specific guides for application developers working with Crossbar.io.
+
+* [[HTML5 Application Components|HTML5 Application Components]]
+* [[Node.js Application Components|Node.js Application Components]]
+* [[Python Application Components|Python Application Components]]
+* [[Cplusplus Application Components|Cplusplus Application Components]]
+
+
+## Contributing
 
 Notes for developers working on the **Crossbar**.io code base (*not* application developers).
 
+* [[Contributing to the project|Contributing to the project]]
 * [[Manhole|Manhole]]
 * [[Management API|Management API]]
-
-## Contributing to the project
-
-* [[Contributing to the project|Contributing to the project]]
