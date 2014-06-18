@@ -2,9 +2,6 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 * [[Introduction|Introduction]]
 * [[Quick Start|Quick Start]]
-* [[Getting started with Python|Getting started with Python]]
-* [[Getting started with NodeJS|Getting started with NodeJS]]
-* [[Getting started with C++|Getting started with C++]]
 
 <!--
 * [[Crossbar.io Architecture|Architecture]]
@@ -12,7 +9,6 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 move on to
 
-* [[First Steps|First Steps]]
 
 and then dive into
 -->
@@ -25,6 +21,13 @@ and then dive into
 * [[Installation on Mac OS X|Installation on Mac OS X]]
 * [[Installation on Windows|Installation on Windows]]
 * [[Installation from Source|Installation from Source]]
+
+## Getting Started
+
+* [[First Steps|First Steps]]
+* [[Getting started with Python|Getting started with Python]]
+* [[Getting started with NodeJS|Getting started with NodeJS]]
+* [[Getting started with C++|Getting started with C++]]
 
 ## Programming
 
