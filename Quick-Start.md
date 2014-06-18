@@ -13,16 +13,34 @@ pip install crossbar[tls,msgpack,manhole,system]
 
 If you run into issues with installation you might check out [[these|Home#installation]].
 
+When successful, the installation will have created a `crossbar` command line tool. You can verify the install by doing:
+
+```shell
+$ crossbar version
+
+Crossbar.io software versions:
+
+Crossbar.io     : 0.9.5
+Autobahn        : 0.8.10
+Twisted         : 13.2.0-IOCPReactor
+Python          : 2.7.6
+UTF8 Validator  : wsaccel-0.6.2
+XOR Masker      : wsaccel-0.6.2
+```
+
+which lists the software versions of some Crossbar.io components.
+
 ## Create an App
 
-Create a **Hello world!** application with a **HTML5/JavaScript frontend** and **Python backend**:
+The Crossbar.io command line tool `crossbar` can generate complete, ready-to-run application templates to get you started quickly.
+
+To create a *Hello world!* application with a HTML5/JavaScript frontend and *Python backend*:
 
 ```shell
 crossbar init --template hello:python --appdir hello
 ```
-**OR**
 
-Create a **Hello world!** application with a **HTML5/JavaScript frontend** and **NodeJS backend**:
+or to create the application with a *NodeJS backend*:
 
 ```shell
 crossbar init --template hello:nodejs --appdir hello
