@@ -1,10 +1,10 @@
-Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. **Crossbar**.io is a **[WAMP](http://wamp.ws) application router** written on top of [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython) and [Twisted](http://twistedmatrix.com) that runs on Linux,\*BSD, OSX and Windows under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
+Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. **Crossbar**.io is a **[WAMP](http://wamp.ws) application router** written on top of [Autobahn|Python](https://github.com/tavendo/AutobahnPython) and [Twisted](http://twistedmatrix.com) that runs on Linux,\*BSD, OSX and Windows under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
 
 **Crossbar**.io can **serve** as an application router for WAMP components written and hosted using any tool or environment. Additionally, **Crossbar**.io can directly **host** WAMP application components created using
 
-* [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython) with Python 2.7/3.3+ on [Twisted](http://twistedmatrix.com)/[asyncio](https://docs.python.org/3/library/asyncio.html) (see [here](http://autobahn.ws/python/#python-support))
-* [**Autobahn**|JS](https://github.com/tavendo/AutobahnJS) with JavaScript and [NodeJS](http://nodejs.org/)
-* [**Autobahn**|C++](https://github.com/tavendo/AutobahnCpp) with C++ 11 and [Boost/ASIO](http://www.boost.org/)
+* [Autobahn|Python](https://github.com/tavendo/AutobahnPython) with Python 2.7/3.3+ on [Twisted](http://twistedmatrix.com)/[asyncio](https://docs.python.org/3/library/asyncio.html) (see [here](http://autobahn.ws/python/#python-support))
+* [Autobahn|JS](https://github.com/tavendo/AutobahnJS) with JavaScript and [NodeJS](http://nodejs.org/)
+* [Autobahn|C++](https://github.com/tavendo/AutobahnCpp) with C++ 11 and [Boost/ASIO](http://www.boost.org/)
 
 and generally **any** program that [can talk WAMP ](http://wamp.ws/implementations/) over TCP loopback or Unix domain sockets.
 
@@ -25,11 +25,11 @@ Jump into the **[[Quick Start|Quick Start]]** or read more:
 
 ### Installation
 
+* [[Installation from Source|Installation from Source]]
 * [[Installation on Linux|Installation on Linux]]
 * [[Installation on FreeBSD|Installation on FreeBSD]]
 * [[Installation on Mac OS X|Installation on Mac OS X]]
 * [[Installation on Windows|Installation on Windows]]
-* [[Installation from Source|Installation from Source]]
 
 ### Configuration
 * [[Configuration Overview|Configuration Overview]]
