@@ -2,28 +2,29 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
 
 * [[Introduction|Introduction]]
 * [[Quick Start|Quick Start]]
+* [[Getting started with Python|Getting started with Python]]
+* [[Getting started with NodeJS|Getting started with NodeJS]]
+* [[Getting started with C++|Getting started with C++]]
+
+<!--
 * [[Crossbar.io Architecture|Architecture]]
 * [Why WAMP?](http://wamp.ws/why/)
-
-## Getting Started
-
-Get started by following the installation recipes
-
-* [[Installation on Linux|Installation on Linux]]
-* [[Installation on FreeBSD|Installation on FreeBSD]]
-* [[Installation on Mac OS X|Installation on Mac OS X]]
-* [[Installation on Windows|Installation on Windows]]
-* [[Installation from Source|Installation from Source]]
 
 move on to
 
 * [[First Steps|First Steps]]
 
 and then dive into
+-->
 
-* [[Getting started with Python|Getting started with Python]]
-* [[Getting started with NodeJS|Getting started with NodeJS]]
-* [[Getting started with C++|Getting started with C++]]
+
+## Installation
+
+* [[Installation on Linux|Installation on Linux]]
+* [[Installation on FreeBSD|Installation on FreeBSD]]
+* [[Installation on Mac OS X|Installation on Mac OS X]]
+* [[Installation on Windows|Installation on Windows]]
+* [[Installation from Source|Installation from Source]]
 
 ## Programming
 
