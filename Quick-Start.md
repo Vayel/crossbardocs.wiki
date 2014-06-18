@@ -78,4 +78,6 @@ What you should see logged is a message like "Hello from Python" or "Hello from 
 
 You can find the backend code in `./hello/hello.py` (for the Python variant) and the frontend code in `./hello/web/index.html`.
 
+## What now?
 
+Go to [First Steps|First Steps] to learn about the Crossbar.io command line tool or [Getting Started with Python]
