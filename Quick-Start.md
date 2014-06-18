@@ -80,4 +80,4 @@ You can find the backend code in `./hello/hello.py` (for the Python variant) and
 
 ## What now?
 
-Go to [First Steps|First Steps] to learn about the Crossbar.io command line tool or [Getting Started with Python]
+Go to [[First Steps|First Steps]] to learn about the Crossbar.io command line tool or [[Getting Started with Python]]
