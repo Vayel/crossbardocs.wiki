@@ -48,6 +48,21 @@ crossbar init --template hello:nodejs --appdir hello
 
 > You will need to install AutobahnJS for Node by doing `npm install -g autobahn` and have `NODE_PATH` set so Node finds it.
 
+The Python variant of the application template will generate a couple of files:
+
+```shell
+./.crossbar/config.json
+./hello/hello.py
+./hello/web/autobahn.min.js
+./hello/web/index.html
+./hello/__init__.py
+./MANIFEST.in
+./README.md
+./setup.py
+```
+
+Here, `./.crossbar/config.json` is a configuration file for a Crossbar.io node while the other file are for the application itself.
+
 ## Run the App
 
 Start the **Crossbar**.io node
@@ -57,4 +72,10 @@ cd hello
 crossbar start
 ```
 
-and open [`http://localhost:8080/`](http://localhost:8080/) in your browser.
+and open [`http://localhost:8080/`](http://localhost:8080/) in your browser. Make sure to open the JavaScript console as well to see logging output.
+
+What you should see logged is a message like "Hello from Python" or "Hello from NodeJS", indicating that the JavaScript code running in the browser just successfully called a remote procedure in another WAMP application component implemented in Python or NodeJS.
+
+You can find the backend code in `./hello/hello.py` (for the Python variant) and the frontend code in `./hello/web/index.html`.
+
+
