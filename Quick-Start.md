@@ -1,6 +1,6 @@
 ## Install Crossbar.io
 
-Get [Python 2](http://python.org) and install Crossbar.io with *required* dependencies
+Get [Python 2](http://python.org) (or [PyPy](http://pypy.org/)) and install Crossbar.io with *required* dependencies using [pip](https://pip.pypa.io/)
 
 ```shell
 pip install crossbar
