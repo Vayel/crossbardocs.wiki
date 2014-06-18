@@ -13,25 +13,6 @@ Jump into the **[[Quick Start|Quick Start]]** or read more:
 * [[Crossbar.io Architecture|Architecture]]
 * [Why WAMP?](http://wamp.ws/why/)
 
-<!--
-* How Crossbar.io [[compares with|Comparison]] and [[relates to|Project Relations]] other projects
-* [[Contributors welcome|Contributing]]!!
-* [[Introduction|Introduction]]
-* [[Quick Start|Quick Start]]
--->
-
-
-<!--
-* [[Crossbar.io Architecture|Architecture]]
-* [Why WAMP?](http://wamp.ws/why/)
-
-move on to
-
-
-and then dive into
--->
-
-
 ## Installation
 
 * [[Installation on Linux|Installation on Linux]]
@@ -42,6 +23,7 @@ and then dive into
 
 ## Getting Started
 
+* [[Quick Start|Quick Start]]
 * [[First Steps|First Steps]]
 * [[Getting started with Python|Getting started with Python]]
 * [[Getting started with NodeJS|Getting started with NodeJS]]
