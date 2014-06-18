@@ -1,11 +1,17 @@
 ## Install Crossbar.io
 
-Get [Python 2](http://python.org) and install **Crossbar**.io with required dependencies
+Get [Python 2](http://python.org) and install Crossbar.io with *required* dependencies
 
 ```shell
 pip install crossbar
 ```
-> To install *all optional parts* of Crossbar.io as well, do `pip install crossbar[tls,msgpack,manhole,system]`. If you run into issues with installation you might check out [here](/#installation).
+To install Crossbar.io with *all optional* parts as well, do
+
+```shell
+pip install crossbar[tls,msgpack,manhole,system]
+```
+
+If you run into issues with installation you might check out [here][Home#installation].
 
 ## Create an App
 
