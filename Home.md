@@ -1,10 +1,4 @@
-Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
-
-No time to read? Jump into the **[[Quick Start|Quick Start]]**.
-
-## Introduction
-
-**Crossbar**.io is a [WAMP](http://wamp.ws) application router written on top of [AutobahnPython](https://github.com/tavendo/AutobahnPython) and [Twisted](http://twistedmatrix.com) that runs on Linux,\*BSD, OSX and Windows under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
+Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. **Crossbar**.io is a [WAMP](http://wamp.ws) application router written on top of [AutobahnPython](https://github.com/tavendo/AutobahnPython) and [Twisted](http://twistedmatrix.com) that runs on Linux,\*BSD, OSX and Windows under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
 
 **Crossbar**.io can **host** WAMP application components created
 
@@ -14,7 +8,7 @@ No time to read? Jump into the **[[Quick Start|Quick Start]]**.
 
 and generally **any** program that [can talk WAMP ](http://wamp.ws/implementations/)over TCP loopback or Unix domain sockets.
 
-Read more:
+Jump into the **[[Quick Start|Quick Start]]** or read more:
 
 * [[Crossbar.io Architecture|Architecture]]
 * [Why WAMP?](http://wamp.ws/why/)
