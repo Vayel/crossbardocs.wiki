@@ -1,4 +1,6 @@
-Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. To start immediately, please checkout the [[Quick Start|Quick Start]].
+Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
+
+No time to read? Jump into the **[[Quick Start|Quick Start]]**.
 
 ## Introduction
 
@@ -10,7 +12,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. To start imm
 * using [AutobahnJS](https://github.com/tavendo/AutobahnJS) with JavaScript and [NodeJS](http://nodejs.org/)
 * using [AutobahnC++](https://github.com/tavendo/AutobahnCpp) with C++ 11 and [Boost/ASIO](http://www.boost.org/)
 
-and generally **any** program that can talk WAMP over TCP loopback or Unix domain sockets.
+and generally **any** program that [can talk WAMP ](http://wamp.ws/implementations/)over TCP loopback or Unix domain sockets.
 
 Read more:
 
