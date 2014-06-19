@@ -31,7 +31,7 @@ File | Description
 
 ## Processes
 
-Crossbar.io has a multi-process architecture where a node controller process spawns and monitors worker processes. Worker types include router, application component host and arbitrary guest processes. The multi-process architecture enables scaling up on multi-core systems and supports secure and robust operation.
+Crossbar.io has a **multi-process architecture** where a single node *controller process* spawns and monitors multiple *worker processes*. The multi-process architecture enables scaling up on multi-core systems and supports secure and robust operation.
 
 There are two types of processes running within a **Crossbar**.io node:
 
