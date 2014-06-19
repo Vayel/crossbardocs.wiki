@@ -22,6 +22,8 @@ The node will store things like it's local configuration, log files and server T
 
 Crossbar.io has a **multi-process architecture** where a single node *controller process* spawns and monitors multiple *worker processes*. The multi-process architecture enables scaling up on multi-core systems and supports secure and robust operation.
 
+![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_00c.png)
+
 There are two types of processes running within a **Crossbar**.io node:
 
  1. *Controller*
