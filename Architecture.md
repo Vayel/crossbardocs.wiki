@@ -6,9 +6,9 @@ Here is the node directory contents of a typical Crossbar.io node:
 
 File | Description
 ---|---
-**./** | **Application base directory**
-**./.crossbar/** | **Crossbar.io node directory***
-./.crossbar/config.json | Local node configuration
+**`./`** | **Application base directory**
+**`./.crossbar/`** | **Crossbar.io node directory**
+`./.crossbar/config.json` | Local node configuration
 ./.crossbar/myapp.sock | A Unix domain socket of a Transport
 ./.crossbar/log | Log directory
 ./.crossbar/log/node.log | Current log file
