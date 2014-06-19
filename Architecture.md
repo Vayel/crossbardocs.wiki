@@ -8,6 +8,8 @@ A Crossbar.io **node** is a single instance of the Crossbar.io software running 
 
 Externally, the cluster will behave like a single instance. While application components connect to specific nodes or are directly hosted by specific nodes, this is transparent from an application point of view: application components are agnostic to how and where they are deployed.
 
+## Nodes
+
 A Crossbar.io node runs from a **node directory**, usually named `./.crossbar`. The node will store it's local configuration, log files or server TLS keys/certificates inside the node directory. A single node directory serves for (internal) data storage of a single node (you cannot run multiple nodes from one and the same node directory).
 
 For example, here is the contents of a typical Crossbar.io node directory:
@@ -25,34 +27,9 @@ File | Description
 `./.crossbar/myserver_key.pem` | TLS key of server
 `./.crossbar/myserver_cert.pem` | TLS certificate of server
 
+## Processes
 
 Crossbar.io has a multi-process architecture where a node controller process spawns and monitors worker processes. Worker types include router, application component host and arbitrary guest processes. The multi-process architecture enables scaling up on multi-core systems and supports secure and robust operation.
-
-## Nodes
-
-Here is the node directory contents of a typical Crossbar.io node:
-
-File | Description
----|---
-**`./`** | **Application base directory**
-**`./.crossbar/`** | **Crossbar.io node directory**
-`./.crossbar/config.json` | Local node configuration
-`./.crossbar/myapp.sock` | A Unix domain socket of a Transport
-`./.crossbar/log` | Log directory
-`./.crossbar/log/node.log` | Current log file
-`./.crossbar/log/node.log.2014_4_26` | Archived log file
-`./.crossbar/cookies.db` | Authentication cookie database
-`./.crossbar/dhparam.pem` | Diffie-Hellman parameter file for TLS
-`./.crossbar/myserver_key.pem` | TLS key of server
-`./.crossbar/myserver_cert.pem` | TLS certificate of server
-**`./hello/`** | **Application module directory**
-`./hello/\__init\__.py` | Python module init
-`./hello/hello.py` | Backend application component
-`./hello/web` | Root directory for serving the app's static Web content
-`./hello/web/autobahn.min.js` | 
-`./hello/web/index.html` | Frontend application component
-
-## Processes
 
 There are two types of processes running within a **Crossbar**.io node:
 
