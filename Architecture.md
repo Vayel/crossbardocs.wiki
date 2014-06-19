@@ -6,24 +6,23 @@ Here is the node directory contents of a typical Crossbar.io node:
 
 File | Description
 ---|---
-`./` | Application base directory
-`./.crossbar/` | Crossbar.io node directory
-`./.crossbar/config.json` | Local node configuration
-`./.crossbar/myapp.sock` | A Unix domain socket of a Transport
-`./.crossbar/log` | Log directory
-`./.crossbar/log/node.log` | Current log file
-`./.crossbar/log/node.log.2014_4_26` | Archived log file
-`./.crossbar/cookies.db` | Authentication cookie database
-`./.crossbar/dhparam.pem` | Diffie-Hellman parameter file for TLS
-`./.crossbar/myserver_key.pem` | TLS key of server
-`./.crossbar/myserver_cert.pem` | TLS certificate of server
--|-
-`./hello/` | Application module
-`./hello/__init__.py` | Python module init
-`./hello/hello.py` | Backend application component
-`./hello/web` | Root directory for serving the app's static Web content
-`./hello/web/autobahn.min.js` | 
-`./hello/web/index.html` | Frontend application component
+./ | Application base directory
+./.crossbar/ | Crossbar.io node directory
+./.crossbar/config.json | Local node configuration
+./.crossbar/myapp.sock | A Unix domain socket of a Transport
+./.crossbar/log | Log directory
+./.crossbar/log/node.log | Current log file
+./.crossbar/log/node.log.2014_4_26 | Archived log file
+./.crossbar/cookies.db | Authentication cookie database
+./.crossbar/dhparam.pem | Diffie-Hellman parameter file for TLS
+./.crossbar/myserver_key.pem | TLS key of server
+./.crossbar/myserver_cert.pem | TLS certificate of server
+./hello/ | Application module
+./hello/__init__.py | Python module init
+./hello/hello.py | Backend application component
+./hello/web | Root directory for serving the app's static Web content
+./hello/web/autobahn.min.js | 
+./hello/web/index.html | Frontend application component
 
 ## Processes
 
