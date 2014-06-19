@@ -2,7 +2,11 @@
 
 Crossbar.io has a **multi-node** and **multi-process** architecture.
 
-A Crossbar.io **node** is a single instance of the Crossbar.io software running on a single machine. This Crossbar.io node can form a cluster or federated network by connecting to other Crossbar.io nodes on the same, or more often on other machines. Externally, the cluster will behave like a single instance. While application components connect to specific nodes or are directly hosted by specific nodes, this is transparent from an application point of view: application components are agnostic to how and where they are deployed.
+A Crossbar.io **node** is a single instance of the Crossbar.io software running on a single machine. This Crossbar.io node can form a cluster or federated network by connecting to other Crossbar.io nodes on the same, or more often on other machines.
+
+![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_00.png)
+
+Externally, the cluster will behave like a single instance. While application components connect to specific nodes or are directly hosted by specific nodes, this is transparent from an application point of view: application components are agnostic to how and where they are deployed.
 
 A Crossbar.io node runs from a **node directory**, usually named `./.crossbar`. The node will store it's local configuration, log files or server TLS keys/certificates inside the node directory. A single node directory serves for (internal) data storage of a single node (you cannot run multiple nodes from one and the same node directory).
 
