@@ -2,6 +2,8 @@ Crossbar.io has a multi-process architecture where a node controller process spa
 
 ## Nodes
 
+Here is the node directory contents of a typical Crossbar.io node:
+
 File | Description
 ---|---
 `./.crossbar/` | Crossbar.io node directory
@@ -12,8 +14,8 @@ File | Description
 `./.crossbar/log/node.log.2014_4_26` | Archived log file
 `./.crossbar/cookies.db` | Authentication cookie database
 `./.crossbar/dhparam.pem` | Diffie-Hellman parameter file for TLS
-`./.crossbar/demo_crossbar_io_key.pem` | TLS key of server
-`./.crossbar/demo_crossbar_io_cert.pem` | TLS certificate of server
+`./.crossbar/myserver_key.pem` | TLS key of server
+`./.crossbar/myserver_cert.pem` | TLS certificate of server
 
 
 ## Processes
