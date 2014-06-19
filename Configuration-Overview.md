@@ -1,20 +1,19 @@
-There are two main types of processes running within a **Crossbar**.io node:
+## Introduction
 
- 1. *Controller*
- 2. *Workers*
+For example, here is the contents of a typical Crossbar.io node directory:
 
-The *Controller* is the main process managing, controlling and monitoring a single **Crossbar**.io node. At any point, there is exactly one node *Controller* process running for a given node directory (if the node is started).
-
-*Workers* are processes spawned by **Crossbar**.io to isolate functionality and scale up performance on multi-core systems. *Workers* come in the following flavors:
-
- * *Native Workers*
-     * *Routers*
-     * *Containers*
- * *Guest Workers*
-
-*Native Workers* are WAMP *Routers* and WAMP *Containers*. *Routers* provide call and event routing services for applications and provide the core of **Crossbar**.io functionality. *Containers* can host application components written in Python (using [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython)/Twisted).
-
-*Guest Workers* are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components written in languages other than Python. E.g. a *Guest* might be a program written in C++ using [**Autobahn**|Cpp](https://github.com/tavendo/AutobahnCpp) or JavaScript using [**Autobahn**|JS](https://github.com/tavendo/AutobahnJS), connecting back to a WAMP router running inside a *Worker*.
+File | Description
+---|---
+**`./.crossbar/`** | **Crossbar.io node directory**
+`./.crossbar/config.json` | Local node configuration
+`./.crossbar/myapp.sock` | A Unix domain socket of a configured *Transport*
+`./.crossbar/log` | Log directory
+`./.crossbar/log/node.log` | Current log file
+`./.crossbar/log/node.log.2014_4_26` | Archived log file
+`./.crossbar/cookies.db` | Crossbar.io authentication cookie database
+`./.crossbar/dhparam.pem` | TLS Diffie-Hellman server parameter file
+`./.crossbar/myserver_key.pem` | TLS key of server
+`./.crossbar/myserver_cert.pem` | TLS certificate of server
 
 ## Local Configuration
 
