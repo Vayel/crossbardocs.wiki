@@ -1,5 +1,26 @@
 Crossbar.io has a multi-process architecture where a node controller process spawns and monitors worker processes. Worker types include router, application component host and arbitrary guest processes. The multi-process architecture enables scaling up on multi-core systems and supports secure and robust operation.
 
+## Processes
+
+There are two types of processes running within a **Crossbar**.io node:
+
+ 1. *Controller*
+ 2. *Workers*
+
+The *Controller* is the main process managing, controlling and monitoring a single **Crossbar**.io node. At any point, there is exactly one node *Controller* process running for a given node directory (if the node is started).
+
+*Workers* are processes spawned by **Crossbar**.io to isolate functionality and scale up performance on multi-core systems. *Workers* come in the following flavors:
+
+ * *Native Workers*
+     * *Routers*
+     * *Containers*
+ * *Guest Workers*
+
+*Native Workers* are WAMP *Routers* and WAMP *Containers*. *Routers* provide call and event routing services for applications and provide the core of **Crossbar**.io functionality. *Containers* can host application components written in Python (using [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython)/Twisted).
+
+*Guest Workers* are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components written in languages other than Python. E.g. a *Guest* might be a program written in C++ using [**Autobahn**|Cpp](https://github.com/tavendo/AutobahnCpp) or JavaScript using [**Autobahn**|JS](https://github.com/tavendo/AutobahnJS), connecting back to a WAMP router running inside a *Worker*.
+
+
 ## Nodes
 
 A Crossbar.io node runs from a *node directory*, which contains a node key and configuration file. 
