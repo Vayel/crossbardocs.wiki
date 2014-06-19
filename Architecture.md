@@ -14,20 +14,7 @@ A Crossbar.io node runs from a **node directory**, usually named `./.crossbar`. 
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_00b.png)
 
-The node will store it's local configuration, log files or server TLS keys/certificates inside the node directory. For example, here is the contents of a typical Crossbar.io node directory:
-
-File | Description
----|---
-**`./.crossbar/`** | **Crossbar.io node directory**
-`./.crossbar/config.json` | Local node configuration
-`./.crossbar/myapp.sock` | A Unix domain socket of a configured *Transport*
-`./.crossbar/log` | Log directory
-`./.crossbar/log/node.log` | Current log file
-`./.crossbar/log/node.log.2014_4_26` | Archived log file
-`./.crossbar/cookies.db` | Crossbar.io authentication cookie database
-`./.crossbar/dhparam.pem` | TLS Diffie-Hellman server parameter file
-`./.crossbar/myserver_key.pem` | TLS key of server
-`./.crossbar/myserver_cert.pem` | TLS certificate of server
+The node will store it's local configuration, log files or server TLS keys/certificates inside the node directory.
 
 ## Processes
 
