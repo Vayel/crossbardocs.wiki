@@ -12,7 +12,7 @@ Externally, the cluster will behave like a single instance. While application co
 
 A Crossbar.io node runs from a **node directory**, usually named `./.crossbar`. The node will store it's local configuration, log files or server TLS keys/certificates inside the node directory. A single node directory serves for (internal) data storage of a single node (you cannot run multiple nodes from one and the same node directory).
 
-![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_00c.png)
+![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_00b.png)
 
 For example, here is the contents of a typical Crossbar.io node directory:
 
