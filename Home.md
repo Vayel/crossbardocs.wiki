@@ -13,6 +13,7 @@ and generally **any** program that [can talk WAMP ](http://wamp.ws/implementatio
 Jump into the **[[Quick Start|Quick Start]]** or read more:
 
 * [[Introduction|Introduction]]
+* [[Application Scenarios|Application Scenarios]]
 * [[Crossbar.io Architecture|Architecture]]
 * [Why WAMP?](http://wamp.ws/why/)
 
