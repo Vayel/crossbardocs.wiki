@@ -97,13 +97,25 @@ Which means, it'll work from e.g.
 * [ASP.NET](http://www.asp.net/)
 * Java [Servlet](http://en.wikipedia.org/wiki/Servlets), [JSP](http://en.wikipedia.org/wiki/JavaServer_Pages), [JSF](http://en.wikipedia.org/wiki/JavaServer_Faces), [Apache Struts](http://en.wikipedia.org/wiki/Apache_Struts_2), ..
 
-For further information, please consult [*HTTP Pusher* service](https://github.com/crossbario/crossbar/wiki/Application-Scenarios).
+*More information:*
+
+* [Crossbar.io *HTTP Pusher* service](https://github.com/crossbario/crossbar/wiki/Application-Scenarios).
+
 _____________
 <br>
 
 ## Serving static Web and CGI
 
+As soon as your application includes some "Web stuff" like a frontend, this will require to host the Web assets (static files like HTML, CSS, images, etc) *somewhere*. Crossbar.io includes a Web server for serving static Web assets to relieve you from having to run yet another wheel:
+
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_6.png)
+
+The Web server built into Crossbar.io has some more features which are useful sometimes, like ability to server CGI scripts or setup HTTP redirections.
+
+*More information:*
+
+* [Crossbar.io Web services](Web-Transports-and-Services#path-services)
+
 _____________
 <br>
 
