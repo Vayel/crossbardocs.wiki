@@ -1,15 +1,16 @@
 Crossbar.io application scenarios:
 
-1. [Polyglot application components](#polyglot-application-components)
+1. [Polyglot backends](#polyglot-backends)
 1. [Polyglot frontends](#polyglot-frontends)
+1. [Serving static Web and CGI](#serving-static-web-and-cgi)
 1. [JavaScript-only Web applications](#javascript-only-web-applications)
 1. [Adding Chat to Web applications](#adding-chat-to-web-applications)
 1. [Adding real-time to Web applications](#adding-real-time-to-web-applications)
-1. [Serving static Web and CGI](#serving-static-web-and-cgi)
+1. [Internet of Things](#internet-of-things)
 
 <br><br>
 
-## Polyglot application components
+## Polyglot backends
 
 Crossbar.io allows to create application components in different languages, running under their native language run-time:
 
@@ -39,6 +40,7 @@ More information:
  * [AutobahnJS](https://github.com/tavendo/AutobahnJS)
  * [AutobahnAndroid](https://github.com/tavendo/AutobahnAndroid)
  * [MDWamp (WAMP for iOS](https://github.com/mogui/MDWamp)
+
 _____________
 <br>
 
