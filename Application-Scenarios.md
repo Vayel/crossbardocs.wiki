@@ -34,6 +34,10 @@ Which means, it'll work from e.g.
 
 For further information, please consult [*HTTP Pusher* service](https://github.com/crossbario/crossbar/wiki/Application-Scenarios).
 
+_____________
+
+<br><br>
+
 ## Serving static Web and CGI
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_6.png)
