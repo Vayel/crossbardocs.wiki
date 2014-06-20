@@ -64,7 +64,18 @@ _____________
 
 ## Adding Chat to Web applications
 
+Sometimes you might want to add a specific, self-contained real-time feature like "Chat" to an existing Web application. With minimal changes to things existing. Crossbar.io supports this:
+
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_4.png)
+
+As can be seen, there is zero change to the existing backend. Regarding the frontend, the new code and elements for "Chat" are completely independent of the existing assets. Adding something like "Chat" becomes a matter of a little HTML, CSS and JavaScript. We have a complete "Chat" demo with open-source code (see below) which you can just copy over. No big deal.
+
+*More information:*
+
+* [Crossbar.io Chat Demo](https://demo.crossbar.io/demo/chat/index.html#ch1)
+* [Crossbar.io Chat Demo Source Code](https://github.com/crossbario/crossbardemo/tree/master/web/demo/chat)
+* [Crossbar.io / Clandeck](https://demo.crossbar.io/clandeck/)
+
 _____________
 <br>
 
