@@ -12,12 +12,8 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 
 > **: **Crossbar**.io can run components using a 2nd, parallel Python installation under any variant desired. The Python under which **Crossbar**.io *itself* runs needs to be Python 2.7 / Twisted nevertheless.
 
-<!--
-More:
+*Read more:*
 
-* How Crossbar.io [[compares with|Comparison]] and [[relates to|Project Relations]] other projects
-* [[Contributors welcome|Contributing]]!!
--->
-
+* [[Application Scenarios|Application Scenarios]]
 * [[Crossbar.io Architecture|Architecture]]
 * [Why WAMP?](http://wamp.ws/why/)
