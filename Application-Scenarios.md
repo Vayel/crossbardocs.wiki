@@ -11,9 +11,11 @@ Crossbar.io application scenarios:
 
 ## Polyglot application components
 
-Crossbar.io allows to create application components in different languages, running under their native language run-time.
+Crossbar.io allows to create application components in different languages, running under their native language run-time:
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_5.png)
+
+Application components can freely talk to each other, completely unaware of the implementation language or run-time of the peer component. You mix and match application components as needed.
 
 More information:
 
@@ -26,7 +28,17 @@ _____________
 
 ## Polyglot frontends
 
+The ability of Crossbar.io to connect application components written in different programming languages extends to frontend components for user interfaces. Using Crossbar.io, you can serve different UIs from the same backend:
+
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_3.png)
+
+You need a Web frontend, but want to bundle the UI as a hybrid mobile app also? No problem. Want to create a native mobile app as well? Again, no issue. Crossbar.io was designed to give you freedom and choice.
+
+More information:
+
+ * [AutobahnJS](https://github.com/tavendo/AutobahnJS)
+ * [AutobahnAndroid](https://github.com/tavendo/AutobahnAndroid)
+ * [MDWamp (WAMP for iOS](https://github.com/mogui/MDWamp)
 _____________
 <br>
 
