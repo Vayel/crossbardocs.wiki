@@ -46,7 +46,7 @@ crossbar init
 
 2) Activate CGI
 
-Add the following snipped to configuration file at **~/test1/.crossbar./config.json** in the `processes.web.transports.paths` dictionary
+Add the following snippet to configuration file at **~/test1/.crossbar./config.json** in the `processes.web.transports.paths` dictionary
 
 ```javascript
 "script": {
