@@ -31,7 +31,7 @@ There are two types of processes running within a **Crossbar**.io node:
 
 The *Controller* is the main process managing, controlling and monitoring a single **Crossbar**.io node.
 
->At any point, there is exactly one node *Controller* process running for a given node directory (if the node is started), and the *Controller* is started when the node starts, and stops when the node stops. When a *Controller* exits, any *Workers* (see below9 that haven't been shut down earlier will also exit.
+>At any point, there is exactly one node *Controller* process running for a given node directory (if the node is started); the *Controller* is started when the node starts, and stops when the node stops. When a *Controller* exits, any *Worker* (see below) that had not been shut down earlier will also exit.
 
 *Workers* are processes dynamically spawned by **Crossbar**.io to isolate functionality and scale up performance on multi-core systems. *Workers* come in the following flavors:
 
