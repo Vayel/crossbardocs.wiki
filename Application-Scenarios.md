@@ -1,6 +1,5 @@
 Crossbar.io application scenarios:
 
-1. [Add chat to existing Web app](#add-chat-to-existing-web-app)
 1. [Polyglot application components](#polyglot-application-components)
 1. [Polyglot frontends](#polyglot-frontends)
 1. [JavaScript-only Web applications](#javascript-only-web-applications)
@@ -12,18 +11,26 @@ Crossbar.io application scenarios:
 ## Polyglot application components
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_5.png)
+_____________
+<br>
 
 ## Polyglot frontends
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_3.png)
+_____________
+<br>
 
 ## JavaScript-only Web applications
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_2.png)
+_____________
+<br>
 
 ## Adding Chat to Web applications
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_4.png)
+_____________
+<br>
 
 ## Adding real-time to Web applications
 
@@ -44,13 +51,13 @@ Which means, it'll work from e.g.
 * Java [Servlet](http://en.wikipedia.org/wiki/Servlets), [JSP](http://en.wikipedia.org/wiki/JavaServer_Pages), [JSF](http://en.wikipedia.org/wiki/JavaServer_Faces), [Apache Struts](http://en.wikipedia.org/wiki/Apache_Struts_2), ..
 
 For further information, please consult [*HTTP Pusher* service](https://github.com/crossbario/crossbar/wiki/Application-Scenarios).
-
 _____________
-
-<br><br>
+<br>
 
 ## Serving static Web and CGI
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_6.png)
+_____________
+<br>
 
 
