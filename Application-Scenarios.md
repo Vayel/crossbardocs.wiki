@@ -124,6 +124,14 @@ _____________
 
 ## Internet of Things
 
+Crossbar.io works great for connecting devices like an [Arduino Yun](http://tavendo.com/blog/post/arduino-yun-with-autobahn/) or a [RaspberryPi](http://tavendo.com/blog/post/pypy-on-the-pi/) to the Web and to server components - in real-time.
+
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_7.png)
 _____________
 <br>
+
+
+*Read more:*
+
+* [[Crossbar.io Architecture|Architecture]]
+* [Why WAMP?](http://wamp.ws/why/)
