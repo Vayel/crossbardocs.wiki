@@ -1,22 +1,31 @@
-* [Add chat to existing Web app](#add-chat-to-existing-web-app)
+Crossbar.io application scenarios:
+
+1. [Add chat to existing Web app](#add-chat-to-existing-web-app)
+1. [Polyglot application components](#polyglot-application-components)
+1. [Polyglot frontends](#polyglot-frontends)
+1. [JavaScript-only Web applications](#javascript-only-web-applications)
+1. [Adding Chat to Web applications](#adding-chat-to-web-applications)
+1. [Adding real-time to Web applications](#adding-real-time-to-web-applications)
+1. [Serving static Web and CGI](#serving-static-web-and-cgi)
+
 
 ## Polyglot application components
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_5.png)
 
-## Serving browser, hybrid and native mobile frontends
+## Polyglot frontends
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_3.png)
 
-## Create JavaScript-only Web app
+## JavaScript-only Web applications
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_2.png)
 
-## Add chat to existing Web app
+## Adding Chat to Web applications
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_4.png)
 
-## Add real-time to existing Web app
+## Adding real-time to Web applications
 
 Another scenario is when you have an existing, classical Web application to which you just want to *add* some real-time features without rewriting the app.
 
