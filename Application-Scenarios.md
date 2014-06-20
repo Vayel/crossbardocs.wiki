@@ -16,9 +16,9 @@ Crossbar.io allows to create application components in different languages, runn
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_5.png)
 
-Application components can freely talk to each other, completely unaware of the implementation language or run-time of the peer component. You mix and match application components as needed.
+Application components can freely talk to each other, completely unaware of the implementation language or run-time of the peer component. You can mix and match application components as needed.
 
-More information:
+*More information:*
 
  * [[Getting started with Python|Getting started with Python]]
  * [[Getting started with NodeJS|Getting started with NodeJS]]
@@ -35,18 +35,30 @@ The ability of Crossbar.io to connect application components written in differen
 
 You need a Web frontend, but want to bundle the UI as a hybrid mobile app also? No problem. Want to create a native mobile app as well? Again, no issue. Crossbar.io was designed to give you freedom and choice.
 
-More information:
+*More information:*
 
  * [AutobahnJS](https://github.com/tavendo/AutobahnJS)
  * [AutobahnAndroid](https://github.com/tavendo/AutobahnAndroid)
- * [MDWamp (WAMP for iOS](https://github.com/mogui/MDWamp)
+ * [MDWamp (WAMP for iOS)](https://github.com/mogui/MDWamp)
 
 _____________
 <br>
 
 ## JavaScript-only Web applications
 
+Since JavaScript nowerdays runs great on the server-side as well, and browsers are a ubiquitous UI technology, for some applications it is now feasible to implement the complete app in one language (JavaScript). Crossbar.io directly supports such scenarios:
+
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_2.png)
+
+With above, you are not only using the *same* language (JavaScript) to implement both front- and backend components, but you are using the *same* communication patterns and library ([AutobahnJS](https://github.com/tavendo/AutobahnJS) as well.
+
+In fact (depending on code) you can write functions that can be freely moved between the browser or NodeJS!
+
+*More information:*
+
+ * [[Getting started with NodeJS|Getting started with NodeJS]]
+ * [AutobahnJS](https://github.com/tavendo/AutobahnJS)
+
 _____________
 <br>
 
