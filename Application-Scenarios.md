@@ -1,3 +1,5 @@
+* [Add chat to existing Web app](#add-chat-to-existing-web-app)
+
 ## Polyglot application components
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_5.png)
