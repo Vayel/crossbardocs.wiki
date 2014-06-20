@@ -112,6 +112,7 @@ As soon as your application includes some "Web stuff" like a frontend, this will
 
 The Web server built into Crossbar.io has some more features which are useful sometimes, like ability to server CGI scripts or setup HTTP redirections.
 
+> The builtin Web Server is quite capable - it will suffice for static serving in many cases. However, it's less performant (e.g. it reaches 20-50% performance) than say Nginx (no surprise here).
 *More information:*
 
 * [Crossbar.io Web services](Web-Transports-and-Services#path-services)
