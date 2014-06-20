@@ -7,10 +7,16 @@ Crossbar.io application scenarios:
 1. [Adding real-time to Web applications](#adding-real-time-to-web-applications)
 1. [Serving static Web and CGI](#serving-static-web-and-cgi)
 
+<br><br>
 
 ## Polyglot application components
 
+Crossbar.io allows to create application components in different languages, running under their native language run-time.
+
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_5.png)
+
+More information:
+ * [[Home|Home#programming]]
 _____________
 <br>
 
