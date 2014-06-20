@@ -1,6 +1,4 @@
-Welcome to the [**Crossbar**.io](http://crossbar.io) documentation.
-
-Jump into the **[[Quick Start|Quick Start]]** or read more:
+Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into the **[[Quick Start|Quick Start]]** or read more:
 
 * [[Introduction|Introduction]]
 * [[Application Scenarios|Application Scenarios]]
