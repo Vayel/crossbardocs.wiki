@@ -16,7 +16,11 @@ Crossbar.io allows to create application components in different languages, runn
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_5.png)
 
 More information:
- * [[Home|Home#programming]]
+
+ * [[Getting started with Python|Getting started with Python]]
+ * [[Getting started with NodeJS|Getting started with NodeJS]]
+ * [[Getting started with C++|Getting started with C++]]
+
 _____________
 <br>
 
