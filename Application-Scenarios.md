@@ -22,7 +22,7 @@ Crossbar.io features a [*HTTP Pusher* service](https://github.com/crossbario/cro
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_1.png)
 
-The *HTTP Pusher* service of Crossbar.io **can be used from any Web application framework that is able to do (outgoing) HTTP/POST requests**. It does not matter Whether the framework is asynchronous, threaded/blocking or something else, as long as it can trigger HTTP/POSTs.
+The *HTTP Pusher* service of Crossbar.io **can be used from any Web application framework that is able to do (outgoing) HTTP/POST requests**. It does not matter whether the framework is asynchronous, threaded, blocking or something else, as long as it can trigger HTTP/POSTs.
 
 Which means, it'll work from e.g.
 
@@ -32,7 +32,7 @@ Which means, it'll work from e.g.
 * [ASP.NET](http://www.asp.net/)
 * Java [Servlet](http://en.wikipedia.org/wiki/Servlets), [JSP](http://en.wikipedia.org/wiki/JavaServer_Pages), [JSF](http://en.wikipedia.org/wiki/JavaServer_Faces), [Apache Struts](http://en.wikipedia.org/wiki/Apache_Struts_2), ..
 
-
+For further information, please consult [*HTTP Pusher* service](https://github.com/crossbario/crossbar/wiki/Application-Scenarios).
 
 ## Serving static Web and CGI
 
