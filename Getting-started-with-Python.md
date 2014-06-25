@@ -95,7 +95,14 @@ You have just watched the Python backend component talking to the JavaScript fro
 
 All the Python backend code is in `hello/hello.py` while all the JavaScript frontend code is in `hello/web/index.html`.
 
-The Python backend component:
+The code in both the backend and the frontend each performs all four main interactions:
+
+ 1. call a remote procedure
+ 2. register a procedure for remote calling
+ 3. publish an event to a topic
+ 4. subscribe to a topic to receive events
+
+Here is the Python backend component:
 
 ```python
 from twisted.internet.defer import inlineCallbacks
@@ -157,7 +164,7 @@ class AppSession(ApplicationSession):
             yield sleep(1)
 ```
 
-The JavaScript frontend component (only JS shown):
+And here the JavaScript frontend component:
 
 ```javascript
 // the URL of the WAMP Router (Crossbar.io)
