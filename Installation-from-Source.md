@@ -45,11 +45,25 @@ wget https://bootstrap.pypa.io/get-pip.py
 ~/python277/bin/python get-pip.py
 ```
 
-Install Crossbar:
+To install Crossbar:
 
 ```shell
 ~/python277/bin/pip install crossbar[tls,msgpack,manhole,system]
 ```
+
+To install Crossbar directly from the source tree, follow this:
+
+```shell
+cd $HOME
+git clone git@github.com:crossbario/crossbar.git
+cd crossbar/crossbar
+git tag -l
+git checkout v0.9.4
+pip install -e .[tls,msgpack,manhole,system]
+```
+
+Note: Generally, you should only use *tagged* versions from the source tree. The *head* of *master* and/or other branches than *master* might be broken or incomplete.
+> Note: You should use the latest *tagged* version from the repo, *not* trunk.
 
 Run Crossbar:
 
@@ -74,20 +88,11 @@ wget https://bootstrap.pypa.io/get-pip.py
 ~/pypy-2.3-linux64/bin/pypy get-pip.py
 ```
 
-Install Crossbar:
+To install Crossbar from PyPi:
 
 ```shell
 ~/pypy-2.3-linux64/bin/pip install crossbar[tls,msgpack,manhole,system]
 ```
-
-Run Crossbar:
-
-```shell
-~/pypy-2.3-linux64/bin/crossbar version
-```
-
-
-## Crossbar from Sources
 
 To install Crossbar directly from the source tree, follow this:
 
@@ -102,3 +107,9 @@ pip install -e .[tls,msgpack,manhole,system]
 
 Note: Generally, you should only use *tagged* versions from the source tree. The *head* of *master* and/or other branches than *master* might be broken or incomplete.
 > Note: You should use the latest *tagged* version from the repo, *not* trunk.
+
+Run Crossbar:
+
+```shell
+~/pypy-2.3-linux64/bin/crossbar version
+```
