@@ -1,4 +1,4 @@
-In this recipe we will use **Crossbar**.io to generate an application template for a [WAMP](http://wamp.ws/) application written in Erlang using [AutobahnJS](https://github.com/tavendo/AutobahnJS), an open-source JavaScript WAMP implementation (both browser and NodeJS). The generated application includes a JavaScript frontend to run in a browser.
+In this recipe we will use **Crossbar**.io to generate an application template for a [WAMP](http://wamp.ws/) application written in JavaScript using [AutobahnJS](https://github.com/tavendo/AutobahnJS), an open-source JavaScript WAMP implementation (both browser and NodeJS) and run under [NodeJS](http://nodejs.org/). The generated application includes a JavaScript frontend to run in a browser.
 
 The frontend and backend components will talk with each other using all four main interactions available in WAMP:
 
