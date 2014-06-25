@@ -112,7 +112,7 @@ The Crossbar example configuration has started a WAMP router and a guest worker 
 
 Open [`http://localhost:8080/`](http://localhost:8080/) in your browser. When you watch the browser's JavaScript console, you should see
 
-> ![](https://raw.githubusercontent.com/crossbario/crossbar/master/docs/shots/hello_python.png)
+> ![](https://raw.githubusercontent.com/crossbario/crossbar/master/docs/shots/hello_erwa.png)
 
 Hooray! That means: it works;)
 
