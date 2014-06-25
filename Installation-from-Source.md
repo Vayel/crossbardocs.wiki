@@ -1,22 +1,30 @@
-Here is how to build Python and Crossbar.io from sources.
+Here is how to build Python/PyPy and Crossbar.io from sources.
 
-## Python (Linux)
+This is a reliable, quick way of installation that does not require supervisor rights and can install to any location (such as your home directory).
 
-> Note: This recipe was tested on a completely fresh Ubuntu 14.04 LTS 64-bit server.
+> Note: This recipe was tested on a completely fresh install of [Ubuntu](http://www.ubuntu.com/) [14.04 LTS 64-bit Server](http://www.ubuntu.com/download/server) running as a [Oracle VirtualBox](https://www.virtualbox.org/) virtual machine.
 
-Update your system (recommended):
+
+## Prepare
+
+After a fresh install of Linux (we use Ubuntu 14.04 LTS 64-bit Server), first update your system (recommended):
 
 ```shell
 sudo apt-get update
 sudo apt-get dist-upgrade
 ```
 
-Install some build tools:
+Then install some build tools:
 
 ```shell
 sudo apt-get install build-essential libssl-dev libffi-dev \
    libreadline-dev libbz2-dev libsqlite3-dev libncurses5-dev
 ```
+
+> Note: These packages really should be installed system-wide, whereas the Python and Crossbar we build and install in an arbitrary (non-system) location.
+
+
+## Crossbar on Python from Sources
 
 Build Python from vanilla sources and install it to your home directory:
 
@@ -49,7 +57,7 @@ Run Crossbar:
 ~/python277/bin/crossbar version
 ```
 
-## PyPy (Linux)
+## Crossbar on PyPy from Sources
 
 Install PyPy to your home directory:
 
@@ -79,7 +87,9 @@ Run Crossbar:
 ```
 
 
-## Install Crossbar from Sources
+## Crossbar from Sources
+
+To install Crossbar directly from the source tree, follow this:
 
 ```shell
 cd $HOME
@@ -90,4 +100,5 @@ git checkout v0.9.4
 pip install -e .[tls,msgpack,manhole,system]
 ```
 
+Note: Generally, you should only use *tagged* versions from the source tree. The *head* of *master* and/or other branches than *master* might be broken or incomplete.
 > Note: You should use the latest *tagged* version from the repo, *not* trunk.
