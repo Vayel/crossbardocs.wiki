@@ -1,12 +1,12 @@
 # Prerequisites
 
-Install NodeJS and the Node package manager:
+Install [NodeJS](http://nodejs.org/) and the [Node package manager](https://www.npmjs.org/):
 
 ```shell
 sudo apt-get install nodejs npm
 ```
 
-Install AutobahnJS and dependencies (globally):
+Install [AutobahnJS](https://github.com/tavendo/AutobahnJS/) [from NPM](https://www.npmjs.org/package/autobahn) and dependencies (globally):
 
 ```shell
 sudo npm install -g autobahn
