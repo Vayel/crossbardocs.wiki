@@ -1,3 +1,12 @@
+In this recipe we will use **Crossbar**.io to generate an application template for a WAMP component written in Erlang using [Erwa](https://github.com/bwegh/erwa), an open-source Erlang WAMP implementation (both client and router). The generated application includes a JavaScript frontend to run in a browser.
+
+The frontend and backend components will talk with each other using all four main interactions available in WAMP:
+
+ 1. call a remote procedure
+ 2. register a procedure for remote calling
+ 3. publish an event to a topic
+ 4. subscribe to a topic to receive events
+
 # Prerequisites
 
 Install [Erlang](http://www.erlang.org/):
