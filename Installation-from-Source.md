@@ -1,4 +1,4 @@
-Here is how to build Python/PyPy and Crossbar.io from sources.
+Here is how to build Python or PyPy and Crossbar.io from sources.
 
 This is a reliable, quick way of installation that does not require supervisor rights and can install to any location (such as your home directory).
 
@@ -24,9 +24,9 @@ sudo apt-get install build-essential libssl-dev libffi-dev \
 > Note: These packages really should be installed system-wide, whereas the Python and Crossbar we build and install in an arbitrary (non-system) location.
 
 
-## Crossbar on Python from Sources
+## CPython
 
-Build Python from vanilla sources and install it to your home directory:
+After the [prepare-step](#prepare), build Python from vanilla sources and install it to your home directory:
 
 ```shell
 cd $HOME
@@ -71,7 +71,7 @@ Check the Crossbar installation:
 ~/python277/bin/crossbar version
 ```
 
-## Crossbar on PyPy from Sources
+## PyPy
 
 Install PyPy to your home directory:
 
