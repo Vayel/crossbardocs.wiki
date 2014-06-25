@@ -123,7 +123,7 @@ You have just watched the Erlang backend component talking to the JavaScript fro
 
 # Hacking the code
 
-All the Python backend code is in `hello/hello.py` while all the JavaScript frontend code is in `hello/web/index.html`.
+All the Erlang backend code is in `src/crossbar_client.erl` while all the JavaScript frontend code is in `web/index.html`.
 
 The code in both the backend and the frontend each performs all four main interactions:
 
