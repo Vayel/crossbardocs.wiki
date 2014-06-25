@@ -1,66 +1,81 @@
 # Create an app
 
-To create a new **Crossbar**.io node and generate a Python-based "Hello world!" example application:
+To create a new **Crossbar**.io node and generate a [Python](https://www.python.org/) / [AutobahnPython](https://github.com/tavendo/AutobahnPython) based "Hello world!" example application:
 
 ```shell
-crossbar init --template hello:python --appdir $HOME/cbtest_hello
+crossbar init --template hello:python --appdir $HOME/hello
 ```
 
-This will initialize a new node and application under `$HOME/cbtest_hello` using the application template `hello:python`.
+This will initialize a new node and application under `$HOME/hello` using the application template `hello:python`.
 
 > To get a list of available templates, use `crossbar templates`.
 
 You should see the application template being initialized:
 
-> ```shell
-> Crossbar.io application directory '/home/oberstet/cbtest_hello' created
-> Initializing application template 'hello:python'
-> Creating directory /home/oberstet/cbtest_hello/.crossbar
-> Creating directory /home/oberstet/cbtest_hello/hello
-> Creating file      /home/oberstet/cbtest_hello/MANIFEST.in
-> Creating file      /home/oberstet/cbtest_hello/README.md
-> Creating file      /home/oberstet/cbtest_hello/setup.py
-> Creating file      /home/oberstet/cbtest_hello/.crossbar/config.json
-> Creating directory /home/oberstet/cbtest_hello/hello/web
-> Creating file      /home/oberstet/cbtest_hello/hello/__init__.py
-> Creating file      /home/oberstet/cbtest_hello/hello/hello.py
-> Creating file      /home/oberstet/cbtest_hello/hello/web/autobahn.min.js
-> Creating file      /home/oberstet/cbtest_hello/hello/web/index.html
-> Application template initialized
+```shell
+oberstet@vbox-ubuntu1310:~$ crossbar init --template hello:python --appdir $HOME/hello
+Crossbar.io application directory '/home/oberstet/hello' created
+Initializing application template 'hello:python' in directory '/home/oberstet/hello'
+Creating directory /home/oberstet/hello/.crossbar
+Creating directory /home/oberstet/hello/hello
+Creating file      /home/oberstet/hello/MANIFEST.in
+Creating file      /home/oberstet/hello/README.md
+Creating file      /home/oberstet/hello/setup.py
+Creating file      /home/oberstet/hello/.crossbar/config.json
+Creating directory /home/oberstet/hello/hello/web
+Creating file      /home/oberstet/hello/hello/__init__.py
+Creating file      /home/oberstet/hello/hello/hello.py
+Creating file      /home/oberstet/hello/hello/web/autobahn.min.js
+Creating file      /home/oberstet/hello/hello/web/index.html
+Application template initialized
 
-> To start your node, run 'crossbar start --cbdir /home/oberstet/cbtest_hello/.crossbar'
-> ```
+To start your node, run 'crossbar start --cbdir /home/oberstet/hello/.crossbar'
+```
 
 # Start the node
 
 Start your new **Crossbar**.io node using:
 
 ```shell
-crossbar start --cbdir $HOME/cbtest_hello/.crossbar
+cd $HOME/hello
+crossbar start
 ```
 
 You should see the node starting:
 
-> ```shell
-> 2014-06-01 22:37:18+0200 [Controller   4347] Log opened.
-> 2014-06-01 22:37:18+0200 [Controller   4347] ============================== Crossbar.io ==============================
-> 	
-> 2014-06-01 22:37:18+0200 [Controller   4347] Crossbar.io 0.9.4 starting
-> 2014-06-01 22:37:19+0200 [Controller   4347] Running on CPython using EPollReactor reactor
-> 2014-06-01 22:37:19+0200 [Controller   4347] Starting from node directory /home/oberstet/cbtest_hello/.crossbar
-> 2014-06-01 22:37:19+0200 [Controller   4347] Starting from local configuration '/home/oberstet/cbtest_hello/.crossbar/config.json'
-> 2014-06-01 22:37:19+0200 [Controller   4347] No WAMPlets detected in enviroment.
-> 2014-06-01 22:37:19+0200 [Controller   4347] Starting Router with ID 'worker1' ..
-> 2014-06-01 22:37:19+0200 [Router       4350] Log opened.
-> 2014-06-01 22:37:20+0200 [Router       4350] Running under CPython using EPollReactor reactor
-> 2014-06-01 22:37:20+0200 [Router       4350] Entering event loop ..
-> 2014-06-01 22:37:20+0200 [Controller   4347] Router with ID 'worker1' and PID 4350 started
-> 2014-06-01 22:37:20+0200 [Controller   4347] Router 'worker1': PYTHONPATH extended
-> 2014-06-01 22:37:20+0200 [Controller   4347] Router 'worker1': component 'component1' started
-> 2014-06-01 22:37:20+0200 [Router       4350] Site starting on 8080
-> 2014-06-01 22:37:20+0200 [Controller   4347] Router 'worker1': transport 'transport1' started
-> ...
-> ```
+```shell
+oberstet@vbox-ubuntu1310:~/hello$ crossbar start
+2014-06-25 21:19:58+0200 [Controller   4983] Log opened.
+2014-06-25 21:19:58+0200 [Controller   4983] ============================== Crossbar.io ==============================
+	
+2014-06-25 21:19:58+0200 [Controller   4983] Crossbar.io 0.9.6 starting
+2014-06-25 21:19:59+0200 [Controller   4983] Running on CPython using EPollReactor reactor
+2014-06-25 21:19:59+0200 [Controller   4983] Starting from node directory /home/oberstet/hello/.crossbar
+2014-06-25 21:19:59+0200 [Controller   4983] Starting from local configuration '/home/oberstet/hello/.crossbar/config.json'
+2014-06-25 21:19:59+0200 [Controller   4983] No WAMPlets detected in enviroment.
+2014-06-25 21:19:59+0200 [Controller   4983] Starting Router with ID 'worker1' ..
+2014-06-25 21:19:59+0200 [Router       4992] Log opened.
+2014-06-25 21:20:00+0200 [Router       4992] Running under CPython using EPollReactor reactor
+2014-06-25 21:20:00+0200 [Router       4992] Entering event loop ..
+2014-06-25 21:20:00+0200 [Controller   4983] Router with ID 'worker1' and PID 4992 started
+2014-06-25 21:20:00+0200 [Controller   4983] Router 'worker1': PYTHONPATH extended
+2014-06-25 21:20:00+0200 [Router       4992] Monkey-patched MIME table (0 of 551 entries)
+2014-06-25 21:20:00+0200 [Router       4992] Site starting on 8080
+2014-06-25 21:20:00+0200 [Controller   4983] Router 'worker1': transport 'transport1' started
+2014-06-25 21:20:00+0200 [Controller   4983] Starting Container with ID 'worker2' ..
+2014-06-25 21:20:00+0200 [Container    4995] Log opened.
+2014-06-25 21:20:01+0200 [Container    4995] Running under CPython using EPollReactor reactor
+2014-06-25 21:20:01+0200 [Container    4995] Entering event loop ..
+2014-06-25 21:20:01+0200 [Controller   4983] Container with ID 'worker2' and PID 4995 started
+2014-06-25 21:20:01+0200 [Controller   4983] Container 'worker2': PYTHONPATH extended
+2014-06-25 21:20:01+0200 [Controller   4983] Container 'worker2': component 'component1' started
+2014-06-25 21:20:01+0200 [Container    4995] subscribed to topic 'onhello'
+2014-06-25 21:20:01+0200 [Container    4995] procedure add2() registered
+2014-06-25 21:20:01+0200 [Container    4995] published to 'oncounter' with counter 0
+2014-06-25 21:20:02+0200 [Container    4995] published to 'oncounter' with counter 1
+2014-06-25 21:20:03+0200 [Container    4995] published to 'oncounter' with counter 2
+...
+```
 
 # Open the frontend
 
