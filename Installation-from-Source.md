@@ -1,6 +1,6 @@
 Here is how to build Python or PyPy and Crossbar.io from sources.
 
-This is a reliable, quick way of installation that does not require supervisor rights and can install to any location (such as your home directory).
+This is a reliable, quick way of installation that does not require supervisor rights, can install to any location (such as your home directory) and does not depend on system Python packages.
 
 > Note: This recipe was tested on a completely fresh install of [Ubuntu](http://www.ubuntu.com/) [14.04 LTS 64-bit Server](http://www.ubuntu.com/download/server) running as a [Oracle VirtualBox](https://www.virtualbox.org/) virtual machine.
 
