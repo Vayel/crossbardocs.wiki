@@ -162,14 +162,7 @@ The JavaScript frontend component (only JS shown):
 ```javascript
 // the URL of the WAMP Router (Crossbar.io)
 //
-var wsuri;
-if (document.location.origin == "file://") {
-   wsuri = "ws://127.0.0.1:8080/ws";
-
-} else {
-   wsuri = (document.location.protocol === "http:" ? "ws:" : "wss:") + "//" +
-               document.location.host + "/ws";
-}
+var wsuri = "ws://localhost:8080/ws";
 
 
 // the WAMP connection to the Router
