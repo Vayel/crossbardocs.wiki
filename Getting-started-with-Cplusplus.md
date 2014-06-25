@@ -1,3 +1,14 @@
+In this recipe we will use **Crossbar**.io to generate an application template for a [WAMP](http://wamp.ws/) application written in JavaScript using [AutobahnCpp](https://github.com/tavendo/AutobahnCpp), an open-source C++ 11 WAMP implementation. The generated application includes a JavaScript frontend to run in a browser.
+
+The frontend and backend components will talk with each other using all four main interactions available in WAMP:
+
+ 1. call a remote procedure
+ 2. register a procedure for remote calling
+ 3. publish an event to a topic
+ 4. subscribe to a topic to receive events
+
+We will run the whole application with **Crossbar**.io serving as a WAMP router, static Web server and C++/Autobahn application component host.
+
 # Prerequisites
 
 This example requires a (decent) C++ 11 compiler, Boost, MsgPack and AutobahnCpp. For installation, please see [here](https://github.com/tavendo/AutobahnCpp#building).
