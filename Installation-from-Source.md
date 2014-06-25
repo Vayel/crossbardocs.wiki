@@ -38,20 +38,20 @@ make
 make install
 ```
 
-Install Pip:
+Install [Pip](https://pypi.python.org/pypi/pip):
 
 ```shell
 wget https://bootstrap.pypa.io/get-pip.py
 ~/python277/bin/python get-pip.py
 ```
 
-To install Crossbar:
+Now, to install Crossbar from [PyPi](https://pypi.python.org/pypi/crossbar):
 
 ```shell
 ~/python277/bin/pip install crossbar[tls,msgpack,manhole,system]
 ```
 
-To install Crossbar directly from the source tree, follow this:
+**or** install Crossbar directly from [GitHub](https://github.com/crossbario/crossbar):
 
 ```shell
 cd $HOME
@@ -59,7 +59,7 @@ git clone git@github.com:crossbario/crossbar.git
 cd crossbar/crossbar
 git tag -l
 git checkout v0.9.4
-pip install -e .[tls,msgpack,manhole,system]
+~/python277/bin/pip install -e .[tls,msgpack,manhole,system]
 ```
 
 Note: Generally, you should only use *tagged* versions from the source tree. The *head* of *master* and/or other branches than *master* might be broken or incomplete.
@@ -73,7 +73,7 @@ Check the Crossbar installation:
 
 ## PyPy
 
-Install PyPy to your home directory:
+After the [prepare-step](#prepare), install PyPy to your home directory:
 
 ```shell
 cd $HOME
@@ -81,20 +81,20 @@ wget https://bitbucket.org/pypy/pypy/downloads/pypy-2.3-linux64.tar.bz2
 tar xvjf pypy-2.3-linux64.tar.bz2
 ```
 
-Install Pip:
+Install [Pip](https://pypi.python.org/pypi/pip):
 
 ```shell
 wget https://bootstrap.pypa.io/get-pip.py
 ~/pypy-2.3-linux64/bin/pypy get-pip.py
 ```
 
-To install Crossbar from PyPi:
+Now, to install Crossbar from [PyPi](https://pypi.python.org/pypi/crossbar):
 
 ```shell
 ~/pypy-2.3-linux64/bin/pip install crossbar[tls,msgpack,manhole,system]
 ```
 
-To install Crossbar directly from the source tree, follow this:
+**or** install Crossbar directly from [GitHub](https://github.com/crossbario/crossbar):
 
 ```shell
 cd $HOME
@@ -102,7 +102,7 @@ git clone git@github.com:crossbario/crossbar.git
 cd crossbar/crossbar
 git tag -l
 git checkout v0.9.4
-pip install -e .[tls,msgpack,manhole,system]
+~/pypy-2.3-linux64/bin/pip install -e .[tls,msgpack,manhole,system]
 ```
 
 Note: Generally, you should only use *tagged* versions from the source tree. The *head* of *master* and/or other branches than *master* might be broken or incomplete.
