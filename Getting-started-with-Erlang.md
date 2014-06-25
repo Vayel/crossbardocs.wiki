@@ -41,6 +41,14 @@ Now build the Erlang/Erwa client by entering 'make', start Crossbar using 'cross
 
 # Build the example
 
+The Erlang example application needs to be *built*. For this, you (obviously) need Erlang:
+
+```shell
+sudo apt-get install erlang
+```
+
+and then build the example:
+
 ```shell
 cd $HOME/hello
 make
