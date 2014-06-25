@@ -6,7 +6,7 @@ Install [NodeJS](http://nodejs.org/) and the [Node package manager](https://www.
 sudo apt-get install nodejs npm
 ```
 
-Install [AutobahnJS](https://github.com/tavendo/AutobahnJS/) [from NPM](https://www.npmjs.org/package/autobahn) and dependencies (globally):
+Install [AutobahnJS](https://github.com/tavendo/AutobahnJS/) and dependencies [from NPM]:
 
 ```shell
 sudo npm install -g autobahn
