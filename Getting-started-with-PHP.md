@@ -1,3 +1,14 @@
+In this recipe we will use **Crossbar**.io to generate an application template for a [WAMP](http://wamp.ws/) application written in PHP using [Thruway](https://github.com/voryx/Thruway), an open-source PHP WAMP implementation and run natively under [PHP](http://php.net/). The generated application includes a JavaScript frontend to run in a browser.
+
+The frontend and backend components will talk with each other using all four main interactions available in WAMP:
+
+ 1. call a remote procedure
+ 2. register a procedure for remote calling
+ 3. publish an event to a topic
+ 4. subscribe to a topic to receive events
+
+We will run the whole application with **Crossbar**.io serving as a WAMP router, static Web server and PHP/Thruway application component host.
+
 # Prerequisites
 
 Install [PHP](http://www.php.net/) and [Composer](https://getcomposer.org/):
@@ -10,7 +21,7 @@ sudo mv composer.phar /usr/local/bin/composer
 
 # Create an example application
 
-To create a new **Crossbar**.io node and generate a [PHP](http://www.php.net/)/[Thruway](https://github.com/voryx/Thruway)-based "Hello world!" example application:
+To create a new **Crossbar**.io node and generate a [PHP](http://www.php.net/) / [Thruway](https://github.com/voryx/Thruway) based "Hello world!" example application:
 
 ```shell
 crossbar init --template hello:php --appdir $HOME/hello
