@@ -89,43 +89,8 @@ Open [`http://localhost:8080/`](http://localhost:8080/) in your browser. When yo
 
 Hooray! That means: it works;)
 
-You have just called a Python procedure from JavaScript running in the browser. The call was transferred via WAMP, and routed by **Crossbar**.io between the application front- and backend components.
+You have just watched the Python backend component talking to the JavaScript frontend component and vice-versa. The calls and events were exchanged over [WAMP](http://wamp.ws/) and routed by **Crossbar**.io between the application components.
 
 # Hacking the code
 
-All the Python backend code is in `hello/hello.py`:
-
-```python
-from autobahn.twisted.wamp import ApplicationSession
-
-class AppSession(ApplicationSession):
-
-   def onJoin(self, details):
-
-      def hello():
-         return "Hello from Python!"
-
-      self.register(hello, 'com.hello.hello')
-```
-
-This registers a single Python procedure `hello` under the URI `com.hello.hello`. Other WAMP clients will then be able to call the procedure remotely.
-
-The relevant JavaScript code running in the browser is:
-
-```javascript
-connection.onopen = function (session) {
-
-   console.log("Connected");
-
-   session.call('com.hello.hello').then(
-      function (res) {
-         console.log(res);
-      },
-      function (err) {
-         console.log(err);
-      }
-   );
-};
-```
-
-Upon a new WAMP session being opened, this code then calls the remote procedure `com.hello.hello` and prints the result.
+All the Python backend code is in `hello/hello.py` while all the JavaScript frontend code is in `hello/web/index.html`.
