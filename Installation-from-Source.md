@@ -65,7 +65,7 @@ pip install -e .[tls,msgpack,manhole,system]
 Note: Generally, you should only use *tagged* versions from the source tree. The *head* of *master* and/or other branches than *master* might be broken or incomplete.
 > Note: You should use the latest *tagged* version from the repo, *not* trunk.
 
-Run Crossbar:
+Check the Crossbar installation:
 
 ```shell
 ~/python277/bin/crossbar version
@@ -108,7 +108,7 @@ pip install -e .[tls,msgpack,manhole,system]
 Note: Generally, you should only use *tagged* versions from the source tree. The *head* of *master* and/or other branches than *master* might be broken or incomplete.
 > Note: You should use the latest *tagged* version from the repo, *not* trunk.
 
-Run Crossbar:
+Check the Crossbar installation:
 
 ```shell
 ~/pypy-2.3-linux64/bin/crossbar version
