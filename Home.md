@@ -12,6 +12,9 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [[Getting started with Python|Getting started with Python]]
 * [[Getting started with NodeJS|Getting started with NodeJS]]
 * [[Getting started with C++|Getting started with C++]]
+* [[Getting started with Erlang|Getting started with Erlang]]
+* [[Getting started with PHP|Getting started with PHP]]
+* [[Getting started with Lua|Getting started with Lua]]
 
 ## Administration
 
