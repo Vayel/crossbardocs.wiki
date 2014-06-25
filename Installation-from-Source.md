@@ -23,6 +23,11 @@ sudo apt-get install build-essential libssl-dev libffi-dev \
 
 > Note: These packages really should be installed system-wide, whereas the Python and Crossbar we build and install in an arbitrary (non-system) location.
 
+Now continue to build for:
+
+ 1. [CPython](#cpython) or
+ 2. [PyPy](#pypy)
+
 
 ## CPython
 
