@@ -4,11 +4,11 @@
 
 Imagine you have an existing application which isn't based on WAMP components. Say a REST or classical Web application using HTTP.
 
-Now what if you just want to *add* some real-time features *without* changing your existing app to use WAMP or from synchronous, blocking code?
+Now what if you just want to *add* some real-time features *without* changing your existing app to use WAMP or migrate from synchronous, blocking to asynchronous, non-blocking code?
 
 This is where the *HTTP Pusher Service* of Crossbar can help.
 
-The *HTTP Pusher* is a service that can be configured on a path of a Crossbar Web transport. The service allows to submit PubSub events via plain old HTTP/POST requests. Crossbar will receive the event data, and forward the event via standard WAMP to any connected subscribers.
+The *HTTP Pusher* is a service that can be configured on a path of a Crossbar Web transport. The service allows to submit PubSub events via plain old HTTP/POST requests. Crossbar will receive the event data via the HTTP/POST and forward the event via standard WAMP to any connected subscribers in real-time.
 
 ## Try it
 
@@ -70,7 +70,7 @@ client = crossbarconnect.Client("http://127.0.0.1:8080/push")
 client.publish("com.myapp.topic1", "Hello, world!", 23)
 ```
 
-The app template `pusher` from which we create a Crossbar demo node above also created 2 Python scripts for testing unsigned requests
+The app template `pusher` from which we create a Crossbar demo node above also created two Python scripts for testing unsigned requests
 
 ```shell
 python publish.py
