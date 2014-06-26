@@ -59,6 +59,8 @@ To make using the *HTTP Pusher* service even easier, we've created a (trivial) l
 pip install crossbarconnect
 ```
 
+> `crossbarconnect` does *not* depend on `crossbar` and does *not* depend on `autobahn`. It only uses the Python standard library.
+
 You can publish events from Python like this
 
 ```python
