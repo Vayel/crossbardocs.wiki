@@ -23,7 +23,12 @@ E.g. is a client allowed to call procedure `com.example.proc1` or is a client al
 
 The natural place to *enforce* authorization is the WAMP router. The router is the one actually doing the WAMP call and event routing, and it is hence the right place to put restrictions regarding routing into effect.
 
-Crossbar.io provides a simple yet flexible permissions scheme which can be setup via configuration.
+Crossbar.io provides two mechnisms for authorization:
+
+1. [Static Authorization](#static-authorization)
+2. [Dynamic Authorization](#dynamic-authorization)
+
+a simple, yet flexible permissions scheme which can be setup via configuration
 
 # Authorization Procedure
 
