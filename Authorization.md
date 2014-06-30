@@ -96,21 +96,30 @@ Dynamic reconfiguration via management API.
 
 # Custom Authorization Hooks
 
+Besides static configuration and dynamic reconfiguration of the URI-pattern based authorization scheme above, Crossbar.io provides a mechnism to hook up custom authorization code.
+
+With custom authorization, your application must provide a WAMP procedure (with a defined signature) that Crossbar.io will then call to determine the permissions of other clients.
+
+E.g. consider the following Python function
+
 ```python
+@wamp.register('com.example.authorize')
 def custom_authorize(session, authid, authrole, uri, interaction):
    ## your custom authorization logic to determine whether client
    ## with authid/role should be allowed to perform interaction on uri
    ...
-   return wamp.ALLOW_ALWAYS # allow always (permit caching of permission inside Crossbar.io)
+   # allow always (permit caching of permission inside Crossbar.io)
+   return wamp.ALLOW_ALWAYS
 ```
 
-The return values of your authorizing function must be one of:
+This function can be called from Crossbar.io to determine whether a client should be allowed the specified interaction on the given URI. Here, the return values of your authorizing function must be one of:
 
 * `wamp.ALLOW_ALWAYS`
 * `wamp.ALLOW_ONCE`
 * `wamp.DENY_ALWAYS`
 * `wamp.DENY_ONCE`
 
+You can then configure Crossbar.io to use this custom authorizing function:
 
 ```javascript
 "realms": [
