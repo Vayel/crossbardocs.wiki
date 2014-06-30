@@ -36,6 +36,8 @@ E.g. a client that joined realm `realm1` with role `role1` might have the follow
 3. Allow to **subscribe** to any topic
 4. Allow to **publish** to any topic that starts with URI `com.example.frontend`
 
+# Static Configuration
+
 The configure Crossbar.io to enforce above permissions, the following part of a router configuration could be used:
 
 ```javascript
@@ -87,12 +89,51 @@ Above rule, using the wildcard URI pattern `"*"` would apply to *any* URI.
 
 > When a given concrete URI matches more than one rule, the rule with the longest matching URI (pattern) wins.
 
-# Dynamic Configuration
+# Dynamic Authorization
 
 Dynamic reconfiguration via management API.
 
 
 # Custom Authorization Hooks
+
+```python
+def custom_authorize(session, authid, authrole, uri, interaction):
+   ## your custom authorization logic to determine whether client
+   ## with authid/role should be allowed to perform interaction on uri
+   ...
+   return wamp.ALLOW_ALWAYS # allow always (permit caching of permission inside Crossbar.io)
+```
+
+The return values of your authorizing function must be one of:
+
+* `wamp.ALLOW_ALWAYS`
+* `wamp.ALLOW_ONCE`
+* `wamp.DENY_ALWAYS`
+* `wamp.DENY_ONCE`
+
+
+```javascript
+"realms": [
+   {
+      "name": "realm1",
+      "roles": [
+         {
+            "name": "approver",
+            "permissions": [
+               {
+                  "uri": "com.example.authorize",
+                  "register": true
+               }
+            ]
+         },
+         {
+            "name": "user",
+            "authorize": "com.example.authorize"
+         }
+      ]
+   }
+]
+```
 
 Set of permissions when joining
 
@@ -102,9 +143,6 @@ def custom_authorize(session, authid, authrole)
 
 Per client cache of permissions:
 
-```python
-def custom_authorize(session, authid, authrole, uri, interaction)
-```
 
 
 
