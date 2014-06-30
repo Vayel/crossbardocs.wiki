@@ -1,6 +1,10 @@
-This chapter is about WAMP **authorization** concepts and configuration with Crossbar.io. WAMP **authentication** is described in [[Authentication|Authentication]].
+This chapter is about WAMP **authorization** concepts and configuration with Crossbar.io.
 
 > Note: This feature is not yet implemented in Crossbar.io - planned for Q3/2014.
+
+See also:
+
+ * [[Authentication|Authentication]]
 
 # Introduction
 
