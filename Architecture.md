@@ -89,8 +89,13 @@ On Linux, this feature makes use of [TCP socket sharing](http://lwn.net/Articles
 
 *Planned Feature*
 
-Crossbar.io allows router processes to *link* to other routers, including routers running on different hosts. This allows routing to be scaled-out for performance, scalability and fault-tolerance to multiple nodes in a cluster or federated system.
+Crossbar.io allows router processes to *link* to other routers, including routers running on different hosts. 
+
+![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_08.png)
+
+This allows routing to be scaled-out for performance, scalability and fault-tolerance to multiple nodes in a cluster or federated system.
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_05.png)
 
 This feature leverages the same *Router-to-Router* communication as with multiple *Router* processes running on a single host. The only difference is: with local *Router-to-Router* traffic, the bytes will usually be shuffled over fast, local IPC mechanisms like Unix domain sockets, while for remote *Router-to-Router* traffic, the bytes will be carried over regular TCP connections.
+
