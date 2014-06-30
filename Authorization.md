@@ -28,7 +28,10 @@ Crossbar.io provides two mechnisms for authorization:
 1. [Static Authorization](#static-authorization)
 2. [Dynamic Authorization](#dynamic-authorization)
 
-a simple, yet flexible permissions scheme which can be setup via configuration
+*Static Authorization* is a simple, yet flexible permissions scheme which can be setup via configuration only.
+
+*Dynamic Authorization* allows to hook up arbitrary, custom authorization code which is then called by Crossbar.io to determine client permissions.
+
 
 # Authorization Procedure
 
