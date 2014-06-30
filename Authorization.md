@@ -86,3 +86,25 @@ is a dictionary with 4 boolean attributes for the WAMP interaction (`call`, `reg
 Above rule, using the wildcard URI pattern `"*"` would apply to *any* URI.
 
 > When a given concrete URI matches more than one rule, the rule with the longest matching URI (pattern) wins.
+
+# Dynamic Configuration
+
+Dynamic reconfiguration via management API.
+
+
+# Custom Authorization Hooks
+
+Set of permissions when joining
+
+```python
+def custom_authorize(session, authid, authrole)
+```
+
+Per client cache of permissions:
+
+```python
+def custom_authorize(session, authid, authrole, uri, interaction)
+```
+
+
+
