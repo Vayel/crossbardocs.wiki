@@ -89,9 +89,7 @@ Above rule, using the wildcard URI pattern `"*"` would apply to *any* URI.
 
 > When a given concrete URI matches more than one rule, the rule with the longest matching URI (pattern) wins.
 
-# Dynamic Authorization
-
-Dynamic reconfiguration via management API.
+> Crossbar.io can be dynamically reconfigured via the [[Management API|Management API]]. This includes the ability to reconfigure the authorization and permissions.
 
 
 # Dynamic Authorization
