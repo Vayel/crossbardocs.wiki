@@ -36,7 +36,7 @@ E.g. a client that joined realm `realm1` with role `role1` might have the follow
 3. Allow to **subscribe** to any topic
 4. Allow to **publish** to any topic that starts with URI `com.example.frontend`
 
-# Static Configuration
+# Static Authorization
 
 The configure Crossbar.io to enforce above permissions, the following part of a router configuration could be used:
 
@@ -94,11 +94,11 @@ Above rule, using the wildcard URI pattern `"*"` would apply to *any* URI.
 Dynamic reconfiguration via management API.
 
 
-# Custom Authorization Hooks
+# Dynamic Authorization
 
-Besides static configuration and dynamic reconfiguration of the URI-pattern based authorization scheme above, Crossbar.io provides a mechnism to hook up custom authorization code.
+Besides *Static Authorization* using the URI-pattern based authorization scheme above, Crossbar.io also provides a mechnism to hook up arbitrary custom code which is dynamically called by Crossbar.io for authorization.
 
-With custom authorization, your application must provide a WAMP procedure (with a defined signature) that Crossbar.io will then call to determine the permissions of other clients.
+With *Dynamic Authorization* your application will provide a WAMP procedure (with a defined signature) that Crossbar.io will then call to determine the permissions of other clients.
 
 E.g. consider the following Python function
 
