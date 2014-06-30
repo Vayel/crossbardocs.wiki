@@ -144,14 +144,13 @@ You can then configure Crossbar.io to use this custom authorizing function:
 ]
 ```
 
-Set of permissions when joining
+Above configuration defines two roles:
 
-```python
-def custom_authorize(session, authid, authrole)
-```
+ * `"approver"`
+ * `"user"`
 
-Per client cache of permissions:
+The `"approver"` role is for the application component that contains the custom authorization function (`custom_authorize()`).
 
+The `"user"` role is for application components that should be authorized using the custom authorization function. Hence, it does not define a `permissions` attribute, but a `authorize` attribute giving the URI of the custom authorization function to call.
 
-
-
+> For WAMP sessions using custom authorization, Crossbar.io maintains permissions cache for that session. When a client wants to perform an interaction, it'll look into the cache, and only upon a cache miss ask the custom authorization function to determine the permissions.
