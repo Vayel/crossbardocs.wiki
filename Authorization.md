@@ -1,7 +1,23 @@
+This chapter is about *WAMP authorization* concepts and configuration. *WAMP authentication* is described [[Authentication|Authentication]].
+
+# Introduction
+
+*Authentication* with Crossbar.io determines the identity of a connecting WAMP *Client*, while *authorization* determines which permissions a *Client* is granted, once it's identity has been established.
+
 With **Crossbar**.io, *authentication* and *authorization* of WAMP connections are orthogonal aspects which can be configured on transports and routers running on a node.
 
-*WAMP authentication* is described [[Authentication|Authentication]]. This chapter is about *WAMP authorization* concepts and configuration.
+Permissions in the context of WAMP refers to allowance of the four main interactions
 
+* call
+* register
+* publish
+* subscribe
+
+E.g. is a client allowed to call procedure `com.example.proc1` or is a client allowed to subscribe topic `com.example.topic1`?
+
+The natural place to *enforce* authorization is the WAMP router. The router is the one actually doing the WAMP call and event routing, and it is hence the right place to put restrictions regarding routing into effect. 
+
+# Authorization Procedure
 
 A *Client* connects to a *Router* establishing a WAMP session by joining a *Realm*. The *Client* can announce which authentication methods it is willing to perform to authenticate itself. The *Router* will choose an authentication method and initiate the authentication procedure.
 
