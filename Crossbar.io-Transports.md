@@ -13,6 +13,11 @@ Crossbar.io currently supports **18** WAMP transports in total:
 
 ![Crossbar.io: supported WAMP Transports](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_transports_1.png)
 
+References:
+
+ * [WAMP-WebSocket Transport](https://github.com/tavendo/WAMP/blob/master/spec/basic.md#websocket-transport)
+ * [WAMP-HTTP/Longpoll Transport](https://github.com/tavendo/WAMP/blob/master/spec/advanced.md#long-poll-transport)
+
 ## Common WAMP Transports
 
 The most common transports are the following:
