@@ -7,4 +7,8 @@ WAMP runs over any transport with the following characteristics (see the [spec](
 
 Crossbar.io currently supports **18** WAMP transports in total:
 
+![Crossbar.io: supported WAMP Transports](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_transports_1.png)
+
 The most common transports are the following:
+
+![Common WAMP Transports](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_transports_2.png)
