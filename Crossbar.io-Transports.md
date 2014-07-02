@@ -1,9 +1,11 @@
-WAMP runs over any transport with the following characteristics (see the [spec](https://github.com/tavendo/WAMP/blob/master/spec/basic.md#transports)):
+[WAMP](http://wamp.ws/) runs over any transport with the following characteristics (see the [spec](https://github.com/tavendo/WAMP/blob/master/spec/basic.md#transports)):
 
 1. message-based
 2. reliable
 3. ordered
 4. bidirectional (full-duplex)
+
+Over which WAMP transport an application component is connected to a router does not matter. It's completely transparent from the application component point of view.
 
 ## Crossbar.io Transport Support
 
