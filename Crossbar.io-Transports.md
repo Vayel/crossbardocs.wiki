@@ -17,6 +17,7 @@ References:
 
  * [WAMP-WebSocket Transport](https://github.com/tavendo/WAMP/blob/master/spec/basic.md#websocket-transport)
  * [WAMP-HTTP/Longpoll Transport](https://github.com/tavendo/WAMP/blob/master/spec/advanced.md#long-poll-transport)
+ * [WAMP-RawSocket Transport](https://github.com/tavendo/WAMP/issues/77)
 
 ## Common WAMP Transports
 
