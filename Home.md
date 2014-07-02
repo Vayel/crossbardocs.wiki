@@ -57,6 +57,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [[Automatic startup and restart|Automatic startup and restart]]
 * [[Network Tuning|Network Tuning]]
 * [[Network Monitoring|Network Monitoring]]
+* [[Load-balancers and Proxies|Load-balancers and Proxies]]
 
 ### Compliance and Performance
 * [[WebSocket Compliance Testing|WebSocket Compliance Testing]]
