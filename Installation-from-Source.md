@@ -35,10 +35,10 @@ After the [prepare-step](#prepare), build Python from vanilla sources and instal
 
 ```shell
 cd $HOME
-wget https://www.python.org/ftp/python/2.7.7/Python-2.7.7.tar.xz
-tar xvf Python-2.7.7.tar.xz
-cd Python-2.7.7
-./configure --prefix=$HOME/python277
+wget https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz
+tar xvf Python-2.7.8.tar.xz
+cd Python-2.7.8
+./configure --prefix=$HOME/python278
 make
 make install
 ```
@@ -53,7 +53,7 @@ wget https://bootstrap.pypa.io/get-pip.py
 Now, to install Crossbar from [PyPi](https://pypi.python.org/pypi/crossbar):
 
 ```shell
-~/python277/bin/pip install crossbar[tls,msgpack,manhole,system]
+~/python278/bin/pip install crossbar[tls,msgpack,manhole,system]
 ```
 
 **or** install Crossbar directly from [GitHub](https://github.com/crossbario/crossbar):
@@ -64,7 +64,7 @@ git clone git@github.com:crossbario/crossbar.git
 cd crossbar/crossbar
 git tag -l
 git checkout v0.9.4
-~/python277/bin/pip install -e .[tls,msgpack,manhole,system]
+~/python278/bin/pip install -e .[tls,msgpack,manhole,system]
 ```
 
 Note: Generally, you should only use *tagged* versions from the source tree. The *head* of *master* and/or other branches than *master* might be broken or incomplete.
@@ -73,7 +73,7 @@ Note: Generally, you should only use *tagged* versions from the source tree. The
 Check the Crossbar installation:
 
 ```shell
-~/python277/bin/crossbar version
+~/python278/bin/crossbar version
 ```
 
 ## PyPy
