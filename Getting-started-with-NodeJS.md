@@ -30,6 +30,17 @@ Add the following to your `.profile` (see [here](http://nodejs.org/api/modules.h
 export NODE_PATH=/usr/local/lib/node_modules
 ```
 
+and do a `source ~/.profile`. To check the installation:
+
+```shell
+oberstet@ubuntu1404:~$ node
+> var autobahn = require('autobahn');
+undefined
+> autobahn.version
+'0.9.3'
+>
+```
+
 # Create an app
 
 To create a new **Crossbar**.io node and generate a [JavaScript](http://en.wikipedia.org/wiki/JavaScript) / [AutobahnJS](https://github.com/tavendo/AutobahnJS) based "Hello world!" example application:
