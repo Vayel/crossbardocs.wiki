@@ -76,6 +76,12 @@ Check the Crossbar installation:
 ~/python278/bin/crossbar version
 ```
 
+If everything went fine, add the following to your `$HOME/.profile`:
+
+```shell
+export PATH=${HOME}/python278/bin:${PATH}
+```
+
 ## PyPy
 
 After the [prepare-step](#prepare), install PyPy to your home directory:
@@ -117,4 +123,10 @@ Check the Crossbar installation:
 
 ```shell
 ~/pypy-2.3-linux64/bin/crossbar version
+```
+
+If everything went fine, add the following to your `$HOME/.profile`:
+
+```shell
+export PATH=${HOME}/pypy-2.3-linux64/bin:${PATH}
 ```
