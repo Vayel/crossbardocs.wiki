@@ -11,13 +11,13 @@ After a fresh install of Linux (we use Ubuntu 14.04 LTS 64-bit Server), first up
 
 ```shell
 sudo apt-get update
-sudo apt-get dist-upgrade
+sudo apt-get -y dist-upgrade
 ```
 
 Then install some build tools:
 
 ```shell
-sudo apt-get install build-essential libssl-dev libffi-dev \
+sudo apt-get -y install build-essential libssl-dev libffi-dev \
    libreadline-dev libbz2-dev libsqlite3-dev libncurses5-dev
 ```
 
