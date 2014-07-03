@@ -47,9 +47,9 @@ option | description
 
 ## Testing
 
-Here is how to test the *Long-Poll Service* using curl.
+Here is how to test the *Long-Poll Service* using [curl](http://curl.haxx.se/).
 
-We are using the following config:
+We are using the following config for Crossbar.io (put that into `.crossbar/config.json`):
 
 ```javascript
 
