@@ -14,7 +14,7 @@ We will run the whole application with **Crossbar**.io serving as a WAMP router,
 Install [NodeJS](http://nodejs.org/) and the [Node package manager](https://www.npmjs.org/):
 
 ```shell
-sudo apt-get install nodejs npm
+sudo apt-get -y install nodejs npm
 ```
 
 Install [AutobahnJS](https://github.com/tavendo/AutobahnJS/) and dependencies [from NPM](https://www.npmjs.org/package/autobahn):
@@ -34,7 +34,7 @@ export NODE_PATH=/usr/local/lib/node_modules
 To create a new **Crossbar**.io node and generate a [JavaScript](http://en.wikipedia.org/wiki/JavaScript) / [AutobahnJS](https://github.com/tavendo/AutobahnJS) based "Hello world!" example application:
 
 ```shell
-crossbar init --template hello:nodejs--appdir $HOME/hello
+crossbar init --template hello:nodejs --appdir $HOME/hello
 ```
 
 This will initialize a new node and application under `$HOME/hello` using the application template `hello:nodejs`.
