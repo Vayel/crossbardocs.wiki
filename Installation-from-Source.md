@@ -47,7 +47,7 @@ Install [Pip](https://pypi.python.org/pypi/pip):
 
 ```shell
 wget https://bootstrap.pypa.io/get-pip.py
-~/python277/bin/python get-pip.py
+~/python278/bin/python get-pip.py
 ```
 
 Now, to install Crossbar from [PyPi](https://pypi.python.org/pypi/crossbar):
