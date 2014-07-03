@@ -14,7 +14,7 @@ sudo apt-get update
 sudo apt-get -y dist-upgrade
 ```
 
-Then install some build tools:
+and reboot. Then install some build tools:
 
 ```shell
 sudo apt-get -y install build-essential libssl-dev libffi-dev \
