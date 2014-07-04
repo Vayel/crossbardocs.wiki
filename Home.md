@@ -67,11 +67,11 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 
 The following are language specific guides for application developers working with Crossbar.io.
 
-* [[HTML5 Application Components|HTML5 Application Components]]
-* [[Node.js Application Components|Node.js Application Components]]
-* [[Python Application Components|Python Application Components]]
-* [[Cplusplus Application Components|Cplusplus Application Components]]
-
+* Writing Application Components
+  - [[HTML5 Application Components|HTML5 Application Components]]
+  - [[Node.js Application Components|Node.js Application Components]]
+  - [[Python Application Components|Python Application Components]]
+  - [[Cplusplus Application Components|Cplusplus Application Components]]
 * Advanced Topics
   - [[Sesssion Metaevents|Session Metaevents]]
 
