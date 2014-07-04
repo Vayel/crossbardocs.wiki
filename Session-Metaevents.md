@@ -5,13 +5,13 @@ E.g. when a new WAMP session is joins, a metaevent `wamp.metaevent.session.on_jo
 Here is usage from Python:
 
 ```python
-class MyComponent(ApplicationSession):
+class MyBackendComponent(ApplicationSession):
 
    @inlineCallbacks
    def onJoin(self, details):
 
       ## session metaevents: these are fired by Crossbar.io
-      ## upon _other_ WAMP session joining/leaving the router
+      ## upon _other_ WAMP sessions joining/leaving the router
       ##
       @inlineCallbacks
       def on_session_join(details):
