@@ -72,6 +72,8 @@ The following are language specific guides for application developers working wi
 * [[Python Application Components|Python Application Components]]
 * [[Cplusplus Application Components|Cplusplus Application Components]]
 
+* Advanced Topics
+  - [[Sesssion Metaevents|Session Metaevents]]
 
 ## Contributing
 
