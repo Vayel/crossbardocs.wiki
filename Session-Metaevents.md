@@ -9,6 +9,9 @@ will be generated.
 Here is usage from Python:
 
 ```python
+from twisted.internet.defer import inlineCallbacks
+from autobahn.twisted.wamp import ApplicationSession
+
 class MyBackendComponent(ApplicationSession):
 
    @inlineCallbacks
@@ -29,4 +32,34 @@ class MyBackendComponent(ApplicationSession):
          print("on_session_leave: {}".format(details))
 
       yield self.subscribe(on_session_leave, 'wamp.metaevent.session.on_leave')
+```
+
+To test:
+
+```html
+<!DOCTYPE html>
+<html>
+   <body>
+      <h1>Hello WAMP</h1>
+      <p>Open JavaScript console to watch output.</p>
+      <script>AUTOBAHN_DEBUG = true;</script>
+      <script src="https://autobahn.s3.amazonaws.com/autobahnjs/latest/autobahn.min.jgz"></script>
+      <script>
+         var connection = new autobahn.Connection({
+            url: "ws://127.0.0.1:8080/ws",
+            realm: "realm1"
+         });
+
+         connection.onopen = function (session, details) {
+            console.log("Connected");
+         };
+
+         connection.onclose = function (reason, details) {
+            console.log("Connection lost: " + reason);
+         }
+
+         connection.open();
+      </script>
+   </body>
+</html>
 ```
