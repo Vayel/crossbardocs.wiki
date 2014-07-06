@@ -27,6 +27,19 @@ Psycopg can be used under asyncio via [aiopg](https://github.com/aio-libs/aiopg)
 
 This chapter describes accessing PostgreSQL databases from Python/Twisted-based WAMP application components.
 
+### Approaches
+
+Assuming you have settled on [psycopg2](https://pypi.python.org/pypi/psycopg2) (or [Psycopg2cffi](https://github.com/chtd/psycopg2cffi) when running on PyPy) as your underlying database driver, there are two options with Twisted:
+
+ 1. [twisted.enterprise.adbapi](http://twistedmatrix.com/documents/current/core/howto/rdbms.html)
+ 2. [txpostgres](https://pypi.python.org/pypi/txpostgres)
+
+The first one is running (blocking) database connections on a background thread pool and exposes an asynchronous API to applications. It is very stable, has been around forever and comes built into Twisted. However, it is using threads.
+
+The second one is running PostgreSQL database connections in "asynchronous mode". Note that the word "asynchronous" in this case refers to a PostgreSQL client library / database protocol feature. This means there will be no threads! Which is great. Less overhead, less stuff that can go wield.
+
+
+
 
  * [Twisted RDBMS support](http://twistedmatrix.com/documents/current/core/howto/rdbms.html)
  * [`twisted.enterprise.adbapi.ConnectionPool`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html)
