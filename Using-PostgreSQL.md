@@ -1,0 +1,127 @@
+## Example
+
+```python
+import psycopg2
+
+from twisted.enterprise import adbapi
+from twisted.internet.defer import inlineCallbacks, returnValue
+
+from autobahn import wamp
+from autobahn.twisted.wamp import ApplicationSession
+
+
+
+class AppSession(ApplicationSession):
+
+   @inlineCallbacks
+   def onJoin(self, details):
+
+      ## create a new database connection pool. connections are created lazy (as needed)
+      ## see: https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html
+      ##
+      def onPoolConnectionCreated(conn):
+         print("New DB connection created (backend PID {})".format(conn.get_backend_pid()))
+
+      pool = adbapi.ConnectionPool("psycopg2",
+                                    host = '192.168.1.132',
+                                    port = 5432,
+                                    database = 'ccs',
+                                    user = 'ccs',
+                                    password = '23664775',
+                                    cp_min = 3,
+                                    cp_max = 10,
+                                    cp_noisy = True,
+                                    cp_openfun = onPoolConnectionCreated,
+                                    cp_reconnect = True,
+                                    cp_good_sql = "SELECT 1")
+
+      ## we'll be doing all database access via this database connection pool
+      ##
+      self.db = pool
+
+      ## register all procedures on this class which have been
+      ## decorated to register them for remoting.
+      ##
+      regs = yield self.register(self)
+      print("registered {} procedures".format(len(regs)))
+
+
+   @wamp.register('com.example.now.v1')
+   def get_dbnow(self):
+      ## this variant demonstrates basic usage for running queries
+
+      d = self.db.runQuery("SELECT now()")
+
+      def got(rows):
+         res = "{0}".format(rows[0][0])
+         return res
+
+      d.addCallback(got)
+      return d
+
+
+   @wamp.register('com.example.now.v2')
+   @inlineCallbacks
+   def get_dbnow_inline(self):
+      ## this variant is using inline callbacks which makes code "look synchronous",
+      ## nevertheless run asynchronous under the hood
+
+      rows = yield self.db.runQuery("SELECT now()")
+      res = "{0}".format(rows[0][0])
+      returnValue(res)
+
+
+   @wamp.register('com.example.now.v3')
+   def get_dbnow_interaction(self):
+      def run(txn):
+         ## this variant runs the query inside a transaction (which might do more,
+         ## and still be atomically committed/rolled back)
+
+         txn.execute("SELECT now()")
+         rows = txn.fetchall()
+         res = "{0}".format(rows[0][0])
+         return res
+
+      return self.db.runInteraction(run)
+```
+
+Test:
+
+```html
+<!DOCTYPE html>
+<html>
+   <body>
+      <script src="https://autobahn.s3.amazonaws.com/autobahnjs/latest/autobahn.min.jgz">
+      </script>
+      <script>
+         var connection = new autobahn.Connection({
+            url: "ws://127.0.0.1:8080/ws",
+            realm: "realm1"
+         });
+
+         connection.onopen = function (session, details) {
+            console.log("Connected");
+
+            for (var i = 1; i < 4; ++i) {
+               (function (_i) {                  
+                  session.call("com.example.now.v" + _i).then(
+                     function (res) {
+                        console.log("result " + _i, res);
+                     },
+                     function (err) {
+                        console.log("error " + _i, err);
+                     }
+                  );
+               })(i);
+            }
+         };
+
+         connection.onclose = function (reason, details) {
+            console.log("Connection lost: " + reason);
+         }
+
+         connection.open();
+      </script>
+   </body>
+</html>
+```
