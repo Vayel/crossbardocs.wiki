@@ -28,7 +28,7 @@ You'll be interacting with the database via a database connection from the datab
  3. [`runInteraction`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html#runInteraction): Use this to run a series of SQL statements in one SQL transaction. Any modifications done from within the interaction will be part of the (single) transaction, and either be committed or rolled back completely.
 
 
-## Example
+### Example
 
 ```python
 import psycopg2
