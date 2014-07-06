@@ -51,7 +51,8 @@ To test:
       <h1>Hello WAMP</h1>
       <p>Open JavaScript console to watch output.</p>
       <script>AUTOBAHN_DEBUG = true;</script>
-      <script src="https://autobahn.s3.amazonaws.com/autobahnjs/latest/autobahn.min.jgz"></script>
+      <script src="https://autobahn.s3.amazonaws.com/autobahnjs/latest/autobahn.min.jgz">
+      </script>
       <script>
          var connection = new autobahn.Connection({
             url: "ws://127.0.0.1:8080/ws",
