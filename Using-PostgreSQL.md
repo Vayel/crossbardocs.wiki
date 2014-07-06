@@ -3,6 +3,13 @@
  * [Twisted RDBMS support](http://twistedmatrix.com/documents/current/core/howto/rdbms.html)
  * [`twisted.enterprise.adbapi.ConnectionPool`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html)
 
+You'll be interacting with the database via a database connection from the database connection pool created by Twisted, and run on a background pool of worker threads. Ther three main functions to use are:
+
+ 1. [`runQuery`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html#runQuery): Use this to run a single SQL query and get the result.
+ 2. [`runOperation`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html#runOperation): Use this to run a single SQL statement that does not return anything (such as an `INSERT`, `DELETE` or `UPDATE`).
+ 3. [`runInteraction`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html#runInteraction): Use this to run a series of SQL statements in one SQL transaction. Any modifications done from within the interaction will be part of the (single) transaction, and either be committed or rolled back completely.
+
+
 ## Example
 
 ```python
