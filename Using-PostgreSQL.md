@@ -1,5 +1,7 @@
-https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html
+## Twisted
 
+ * [Twisted RDBMS support](http://twistedmatrix.com/documents/current/core/howto/rdbms.html)
+ * [`twisted.enterprise.adbapi.ConnectionPool`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html)
 
 ## Example
 
@@ -21,7 +23,10 @@ class AppSession(ApplicationSession):
       ## create a new database connection pool. connections are created lazy (as needed)
       ##
       def onPoolConnectionCreated(conn):
-         print("New DB connection created (backend PID {})".format(conn.get_backend_pid()))
+         ## callback fired when Twisted adds a new database connection to the pool.
+         ## use this to do any app specific configuration / setup on the connection
+         pid = conn.get_backend_pid()
+         print("New DB connection created (backend PID {})".format(pid))
 
       pool = adbapi.ConnectionPool("psycopg2",
                                     host = '192.168.1.132',
