@@ -1,3 +1,11 @@
+
+
+| Python / Networking Framework | Twisted | asyncio |
+| ----------------------------- |-------- | ------- |
+| CPython | psycopg2 + txpostgres | psycopg2 + aiopg |
+| PyPy | psycopg2.cffi + txpostgres | psycopg2.cffi + aiopgs |
+
+
 ## Drivers
 
 To access PostgreSQL from Python, you will need a **database driver**. There are multiple drivers (e.g. see [here](https://wiki.python.org/moin/PostgreSQL) and [here](https://wiki.postgresql.org/wiki/Python)), however, the most commonly used is **[Psycopg](http://initd.org/psycopg/)**.
