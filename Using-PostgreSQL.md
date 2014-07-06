@@ -1,4 +1,20 @@
+## Drivers
+
+To access PostgreSQL from Python, you will need a **database driver**. There are multiple drivers (e.g. see [here](https://wiki.python.org/moin/PostgreSQL) and [here](https://wiki.postgresql.org/wiki/Python)), however, the most commonly used is **[Psycopg](http://initd.org/psycopg/)**.
+
+**Psycopg** can be used to access PostgreSQL from WAMP application components written in Python, and running under Twisted or asyncio.
+
+
+## Asyncio
+
+Psycopg can be used under asyncio via [aiopg](https://github.com/aio-libs/aiopg), a wrapper which builds on Psycopg, exposing an asynchronous interface to the database. For an introduction, please see the [aiopg documentation](http://aiopg.readthedocs.org/).
+
+> aiopg will run the underlying PostgreSQL database connection in "asynchronous connection mode" and hence does NOT run a background thread pool (since it doesn't need to overcome the blocking nature of PostgreSQL connection which do not run in asynchronous mode). It is comparable to **txpostgres** - which is for Twisted.
+
 ## Twisted
+
+This chapter describes accessing PostgreSQL databases from Python/Twisted-based WAMP application components.
+
 
  * [Twisted RDBMS support](http://twistedmatrix.com/documents/current/core/howto/rdbms.html)
  * [`twisted.enterprise.adbapi.ConnectionPool`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html)
