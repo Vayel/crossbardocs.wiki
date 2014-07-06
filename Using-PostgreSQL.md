@@ -4,7 +4,7 @@ To access PostgreSQL from Python, you will need a **database driver**. There are
 
 **Psycopg** can be used to access PostgreSQL from WAMP application components written in Python, and running under Twisted or asyncio.
 
-> **Psycopg** wraps the native PostgreSQL C client library [libpq](http://www.postgresql.org/docs/devel/static/libpq.html) as a Python module. It is written as a so-called CPython extension. This Python extension system has issues when running on PyPy, which is the reason for a variant [Psycopg2cffi](https://github.com/chtd/psycopg2cffi). You probably should use this on PyPy. It is using CFFI, which is the recommended way to access C libraries from PyPy.
+> **Psycopg** wraps the native PostgreSQL C client library [libpq](http://www.postgresql.org/docs/devel/static/libpq.html) as a Python module. It is written as a so-called CPython extension. This Python extension system has issues when running on PyPy, which is the reason for a variant [Psycopg2cffi](https://github.com/chtd/psycopg2cffi). You probably should use this on PyPy. It is using [CFFI](https://cffi.readthedocs.org/), which is the recommended way to access C libraries from PyPy.
 
 
 ## Asyncio
