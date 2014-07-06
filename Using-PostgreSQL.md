@@ -1,3 +1,6 @@
+https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html
+
+
 ## Example
 
 ```python
@@ -10,14 +13,12 @@ from autobahn import wamp
 from autobahn.twisted.wamp import ApplicationSession
 
 
-
 class AppSession(ApplicationSession):
 
    @inlineCallbacks
    def onJoin(self, details):
 
       ## create a new database connection pool. connections are created lazy (as needed)
-      ## see: https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html
       ##
       def onPoolConnectionCreated(conn):
          print("New DB connection created (backend PID {})".format(conn.get_backend_pid()))
@@ -25,9 +26,9 @@ class AppSession(ApplicationSession):
       pool = adbapi.ConnectionPool("psycopg2",
                                     host = '192.168.1.132',
                                     port = 5432,
-                                    database = 'ccs',
-                                    user = 'ccs',
-                                    password = '23664775',
+                                    database = 'mydb',
+                                    user = 'myuser',
+                                    password = 'mysecret',
                                     cp_min = 3,
                                     cp_max = 10,
                                     cp_noisy = True,
