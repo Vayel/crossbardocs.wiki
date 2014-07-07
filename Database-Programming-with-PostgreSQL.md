@@ -39,7 +39,7 @@ The first one is running (blocking) database connections on a background thread 
 The second one is running PostgreSQL database connections in "asynchronous mode". Note that the word "asynchronous" in this case refers to a PostgreSQL client library / database protocol feature. This means there will be no threads! Which is great. Less overhead, less stuff that can go wield.
 
 
-
+### Twisted adbapi
 
  * [Twisted RDBMS support](http://twistedmatrix.com/documents/current/core/howto/rdbms.html)
  * [`twisted.enterprise.adbapi.ConnectionPool`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html)
@@ -51,7 +51,7 @@ You'll be interacting with the database via a database connection from the datab
  3. [`runInteraction`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html#runInteraction): Use this to run a series of SQL statements in one SQL transaction. Any modifications done from within the interaction will be part of the (single) transaction, and either be committed or rolled back completely.
 
 
-### Example
+#### Example
 
 This example is using Twisted adbapi.
 
@@ -182,7 +182,9 @@ Test:
 </html>
 ```
 
-### Example
+### txpostgres
+
+#### Example
 
 This example is using txpostgres.
 
