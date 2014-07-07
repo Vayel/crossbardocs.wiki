@@ -208,9 +208,9 @@ class AppSession(ApplicationSession):
       pool = txpostgres.ConnectionPool(None,
                                        host = '192.168.1.132',
                                        port = 5432,
-                                       database = 'ccs',
-                                       user = 'ccs',
-                                       password = '23664775')
+                                       database = 'mydb',
+                                       user = 'myuser',
+                                       password = 'mysecret')
 
       yield pool.start()
       print("DB connection pool started")
