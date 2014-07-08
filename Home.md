@@ -18,8 +18,6 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [ ] [[Getting started with Erlang|Getting started with Erlang]]
 * [ ] [[Getting started with PHP|Getting started with PHP]]
 
-## Administration
-
 ### Installation
 
 * [ ] [[Installation from Source|Installation from Source]]
@@ -28,7 +26,10 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [ ] [[Installation on Mac OS X|Installation on Mac OS X]]
 * [ ] [[Installation on Windows|Installation on Windows]]
 
+## Administration
+
 ### Configuration
+
 * [ ] [[Configuration Overview|Configuration Overview]]
   - [ ] [[Endpoints|Endpoints]]
   - [ ] [[Native Worker Options|Native Worker Options]]
@@ -52,6 +53,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [ ] [[Guest Configuration|Guest Configuration]]
 
 ### Going to Production
+
 * [ ] [[Running on privileged ports|Running on privileged ports]]
 * [ ] [[Secure WebSocket and HTTPS|Secure WebSocket and HTTPS]]
 * [ ] [[WebSocket Options|WebSocket Options]]
@@ -63,6 +65,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [ ] [[SSL/TLS Interception Proxies]]
 
 ### Compliance and Performance
+
 * [ ] [[WebSocket Compliance Testing|WebSocket Compliance Testing]]
 * [ ] [[Browser Support|Browser Support]]
 
