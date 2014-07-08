@@ -30,10 +30,10 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 
 ### Choose your Weapon
 
-* [ ] [[Getting started with Python|Getting started with Python]]
-* [ ] [[Getting started with NodeJS|Getting started with NodeJS]]
+* [x] [[Getting started with Python|Getting started with Python]]
+* [x] [[Getting started with NodeJS|Getting started with NodeJS]]
 * [ ] [[Getting started with C++|Getting started with Cplusplus]]
-* [ ] [[Getting started with Erlang|Getting started with Erlang]]
+* [x] [[Getting started with Erlang|Getting started with Erlang]]
 * [ ] [[Getting started with PHP|Getting started with PHP]]
 
 ### Installation
