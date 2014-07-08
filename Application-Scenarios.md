@@ -20,10 +20,7 @@ Application components can freely talk to each other, completely unaware of the 
 
 *More information:*
 
- * [[Getting started with Python|Getting started with Python]]
- * [[Getting started with NodeJS|Getting started with NodeJS]]
- * [[Getting started with C++|Getting started with Cplusplus]]
-
+ * [[Choose your Weapon|Home#choose-your-weapon]] - Getting started with Crossbar.io in different languages.
 _____________
 <br>
 
