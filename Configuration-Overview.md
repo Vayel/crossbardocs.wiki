@@ -1,4 +1,8 @@
-## Location
+When a **Crossbar**.io node starts, the node controller will read a local configuration from a file starting services as specified in the configuration.
+
+Later, when then node runs, services can dynamically stopped, reconfigured and started via the WAMP based [[Management API]] exposed by the node controller.
+
+## Configuration File Location
 
 The local configuration of a **Crossbar**.io node is defined in a **[JSON](http://www.json.org/) file `.crossbar/config.json`** within the node directory.
 
@@ -19,7 +23,7 @@ File | Description
 `./.crossbar/myserver_key.pem` | TLS key of server
 `./.crossbar/myserver_cert.pem` | TLS certificate of server
 
-## Format
+## Configuration File Format
 
 A configuration is a [JSON](http://www.json.org/) file with two sections for `controller` configuration and definition of `workers`
 
@@ -40,7 +44,7 @@ The contents of the `controller` and `workers` section is described here:
   - [[Container Configuration|Container Configuration]]
   - [[Guest Configuration|Guest Configuration]]
 
-## Checking
+## Checking a Configuration
 
 You can check a configuration by doing:
 
@@ -57,6 +61,3 @@ Ok, configuration file looks good.
 ```
 
 > `crossbar check` will do quite some checks to see if there are any syntactical issues, e.g. invalid attributes. It will NOT catch all possible configuration issues. E.g. if you configure 2 router transports listening on the *same* TCP port, that won't work. In this case, you will only get error feedback upon starting the node.
-
-## Where to go
-
