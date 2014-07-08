@@ -21,7 +21,9 @@ Application components can freely talk to each other, completely unaware of the 
 *More information:*
 
  * [[Choose your Weapon|Home#choose-your-weapon]] - Getting started with Crossbar.io in different languages.
+
 _____________
+
 <br>
 
 ## Polyglot frontends
