@@ -48,7 +48,13 @@ crossbar init --template hello:nodejs --appdir hello
 
 > You will need to install AutobahnJS for Node by doing `npm install -g autobahn` and have `NODE_PATH` set so Node finds it.
 
-The Python variant of the application template will generate a couple of files:
+To get a list of available templates:
+
+```shell
+crossbar templates
+```
+
+When initializing an application template, a directory will be created with a couple of files prefilled. E.g. the Python variant of the application template will these files:
 
 ```shell
 ./.crossbar/config.json
