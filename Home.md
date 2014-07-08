@@ -10,7 +10,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [ ] [[Quick Start|Quick Start]]
 * [ ] [[First Steps|First Steps]]
 
-## Choose your Weapon
+### Choose your Weapon
 
 * [ ] [[Getting started with Python|Getting started with Python]]
 * [ ] [[Getting started with NodeJS|Getting started with NodeJS]]
