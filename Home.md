@@ -16,14 +16,14 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 
 *Read more:*
 
-* [ ] [[Application Scenarios|Application Scenarios]]
-* [ ] [[Crossbar.io Architecture|Architecture]]
-* [ ] [Why WAMP?](http://wamp.ws/why/)
+* [x] [[Application Scenarios|Application Scenarios]]
+* [x] [[Crossbar.io Architecture|Architecture]]
+* [x] [Why WAMP?](http://wamp.ws/why/)
 
 ## Getting Started
 
-* [ ] [[Quick Start|Quick Start]]
-* [ ] [[First Steps|First Steps]]
+* [x] [[Quick Start|Quick Start]]
+* [x] [[First Steps|First Steps]]
 
 ### Choose your Weapon
 
