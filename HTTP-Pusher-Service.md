@@ -180,3 +180,106 @@ key | timestamp | seq | nonce | body
 ```
 
 The `body` is the JSON serialized event. You can look at working code [here](https://github.com/crossbario/crossbarconnect/blob/master/python/lib/crossbarconnect/client.py#L197).
+
+## Running Standalone
+
+If you only want to run WebSocket and the HTTP Pusher Service (and no other Web path services), here is an example configuration:
+
+```javascript
+{
+   "workers": [
+      {
+         "type": "router",
+         "realms": [
+            {
+               "name": "realm1",
+               "roles": [
+                  {
+                     "name": "role1",
+                     "permissions": [
+                        {
+                           "uri": "*",
+                           "publish": true,
+                           "subscribe": true,
+                           "call": true,
+                           "register": true
+                        }
+                     ]
+                  }
+               ]
+            }
+         ],
+         "transports": [
+            {
+               "type": "websocket",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 9000
+               }
+            },
+            {
+               "type": "web",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 8080
+               },
+               "paths": {
+                  "/": {
+                     "type": "pusher",
+                     "realm": "realm1",
+                     "role": "role1"
+                  }
+               }
+            }
+         ]
+      }
+   ]
+}
+```
+
+This will run:
+
+ 1. a WAMP-over-WebSocket endpoint on `ws://localhost:9000`
+ 2. a HTTP Push Bridge endpoint on `http://localhost:8080`
+
+You can test this using
+
+```html
+<!DOCTYPE html>
+<html>
+   <body>
+      <script src="autobahn.min.js"></script>
+      <script>
+         var connection = new autobahn.Connection({
+            url: "ws://127.0.0.1:9000",
+            realm: "realm1"
+         });
+
+         connection.onopen = function (session) {
+
+            console.log("Connected");
+
+            function onevent (args, kwargs) {
+               console.log("Got event:", args, kwargs);
+            }
+
+            session.subscribe('com.myapp.topic1', onevent);
+         };
+
+         connection.onclose = function () {
+            console.log("Connection lost", arguments);
+         }
+
+         connection.open();
+      </script>
+   </body>
+</html>
+```
+
+and pushing from curl:
+
+```shell
+curl -H "Content-Type: application/json" \
+   -d '{"topic": "com.myapp.topic1", "args": ["Hello, world"]}' \
+   http://127.0.0.1:8080/
+```
