@@ -1,10 +1,10 @@
-## Introduction
+## Location
 
 The local configuration of a **Crossbar**.io node is defined in a **[JSON](http://www.json.org/) file `.crossbar/config.json`** within the node directory.
 
 > The default path of the configuration file can be overridden using the `--cbdir` and `--config` options of the **Crossbar**.io command line interface (CLI). See `crossbar start --help`.
 
-For example, here is the contents of a typical Crossbar.io node directory:
+The local configuration is required, but usually just one of the files within the node directory. For example, here is the contents of a typical Crossbar.io node directory:
 
 File | Description
 ---|---
@@ -19,7 +19,9 @@ File | Description
 `./.crossbar/myserver_key.pem` | TLS key of server
 `./.crossbar/myserver_cert.pem` | TLS certificate of server
 
-A configuration has two sections for `controller` configuration and definition of `workers`
+## Format
+
+A configuration is a [JSON](http://www.json.org/) file with two sections for `controller` configuration and definition of `workers`
 
 ```javascript
 {
@@ -30,7 +32,15 @@ A configuration has two sections for `controller` configuration and definition o
 }
 ```
 
-> Only *Worker* and *Guest* processes are listed in the configuration (not the node *Controller*).
+The contents of the `controller` and `workers` section is described here:
+
+1. [[Controller Configuration|Controller Configuration]]
+2. Worker Configuration
+  - [[Router Configuration|Router Configuration]]
+  - [[Container Configuration|Container Configuration]]
+  - [[Guest Configuration|Guest Configuration]]
+
+## Checking
 
 You can check a configuration by doing:
 
@@ -50,7 +60,3 @@ Ok, configuration file looks good.
 
 ## Where to go
 
-1. [[Controller Configuration|Controller Configuration]]
-2. [[Router Configuration|Router Configuration]]
-3. [[Container Configuration|Container Configuration]]
-4. [[Guest Configuration|Guest Configuration]]
