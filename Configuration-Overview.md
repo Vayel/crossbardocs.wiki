@@ -1,5 +1,9 @@
 ## Introduction
 
+The local configuration of a **Crossbar**.io node is defined in a **[JSON](http://www.json.org/) file `.crossbar/config.json`** within the node directory.
+
+> The default path of the configuration file can be overridden using the `--cbdir` and `--config` options of the **Crossbar**.io command line interface (CLI). See `crossbar start --help`.
+
 For example, here is the contents of a typical Crossbar.io node directory:
 
 File | Description
@@ -14,12 +18,6 @@ File | Description
 `./.crossbar/dhparam.pem` | TLS Diffie-Hellman server parameter file
 `./.crossbar/myserver_key.pem` | TLS key of server
 `./.crossbar/myserver_cert.pem` | TLS certificate of server
-
-## Local Configuration
-
-The local configuration of a **Crossbar**.io node is defined in a **[JSON](http://www.json.org/) file `.crossbar/config.json`** within the node directory.
-
-> The default path of the configuration file can be overridden using the `--cbdir` and `--config` options of the **Crossbar**.io command line interface (CLI). See `crossbar start --help`.
 
 A configuration has two sections for `controller` configuration and definition of `workers`
 
