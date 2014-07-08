@@ -1,4 +1,4 @@
-Here is how to build Python or PyPy and Crossbar.io from sources.
+Here is how to build Python or PyPy and **Crossbar**.io from sources.
 
 This is a reliable, quick way of installation that does not require supervisor rights, can install to any location (such as your home directory) and does not depend on system Python packages.
 
