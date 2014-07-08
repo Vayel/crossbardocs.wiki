@@ -18,12 +18,11 @@ sudo apt-get -y install nodejs npm
 sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
-> Note: You will need a recent NodeJS version (0.10.x). Linux distributions might only include versions too old. E.g. on Ubuntu 12.04, you need will a couple of [extra steps](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager#ubuntu-mint-elementary-os):
+> Note: You will need a recent NodeJS version (0.10.x). Linux distributions might only include versions too old. E.g. on Ubuntu 12.04, you [need](https://github.com/tavendo/AutobahnJS/issues/92) will a couple of [extra steps](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager#ubuntu-mint-elementary-os):
 >
 >     sudo add-apt-repository ppa:chris-lea/node.js
 >     sudo apt-get update
 >     sudo apt-get install python-software-properties nodejs
-
 
 Install [AutobahnJS](https://github.com/tavendo/AutobahnJS/) and dependencies [from NPM](https://www.npmjs.org/package/autobahn):
 
