@@ -1,4 +1,6 @@
-Here is an example for a WAMP-over-WebSocket *Transport*:
+*WebSocket Transports* are the default and most common way for running WAMP. In particular, WAMP-over-WebSocket is the protocol used to communicate with browsers that natively support WebSocket.
+
+To expose it's WAMP routing services you can run an *Endpoint* that talks WAMP-over-WebSocket. Here is an example (part of a Crossbar.io configuration):
 
 ```javascript
 {
