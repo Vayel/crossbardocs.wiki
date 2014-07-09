@@ -1,3 +1,17 @@
+## Quick Links
+
+**Crossbar**.io Web Services:
+
+ 1. [[Static Web Service|Static Web Service]]
+ 1. [[Web Redirection Service|Web Redirection Service]]
+ 1. [[JSON Value Service|JSON Value Service]]
+ 1. [[CGI Script Service|CGI Script Service]]
+ 1. [[WSGI Host Service|WSGI Host Service]]
+ 1. [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
+ 1. [[HTTP Pusher Service|HTTP Pusher Service]]
+
+## Introduction
+
 **Crossbar**.io includes a full-featured WAMP router to wire up your application components. But if you serve HTML5 Web clients from **Crossbar**.io, the **static Web assets** for your frontends like HTML, JavaScript and image files needs to be hosted somewhere as well.
 
 You can host static content on your existing Web server or a static hosting service like Amazon S3. It does not matter if your **Crossbar**.io nodes reside on different domain names like the static content. However, you can also let **Crossbar**.io also host the static assets. This possible by using a **Web Transport** with your router.
@@ -96,6 +110,7 @@ If present, the URL in the WebSocket part of the configuration MUST include the 
  1. [[CGI Script Service|CGI Script Service]]
  1. [[WSGI Host Service|WSGI Host Service]]
  1. [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
+ 1. [[HTTP Pusher Service|HTTP Pusher Service]]
 
 The WebSocket subpath service runs a WebSocket transport as part of a Web transport on a URL subpath.
 
