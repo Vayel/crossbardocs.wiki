@@ -13,7 +13,7 @@ A *Router* is configured as a *Worker* process of `type == "router"`:
             // any router options
          },
          "realms": [
-            // realms management by this router
+            // WAMP realms managed by this router
          ],
          "transports": [
             // WAMP transports run by this router
