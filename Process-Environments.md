@@ -1,4 +1,4 @@
-Crossbar.io **Worker** (*Routers*, *Containers* and *Guests) process enviroments can be tuned via configuration.
+Crossbar.io **Worker** (*Routers*, *Containers* and *Guests*) process enviroments can be tuned via configuration.
 
 Here is an example Guest process:
 
