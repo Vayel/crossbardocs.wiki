@@ -19,8 +19,7 @@ A *Router* is configured as a *Worker* process of `type == "router"`:
             // WAMP transports run by this router
          ],
          "components": [
-            // WAMP app components running side-by-side
-            // with this router
+            // WAMP app components running side-by-side with this router
          ]
       }
    ]
