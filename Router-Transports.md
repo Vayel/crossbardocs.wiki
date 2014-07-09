@@ -24,3 +24,12 @@ References:
 The most common transports are the following:
 
 ![Common WAMP Transports](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_transports_2.png)
+
+## Configuration
+
+For configuring *Transports* with *Routers*, please see
+
+* [[WebSocket Transports]]
+* [[RawSocket Transports]]
+* [[Web Transports and Services]]
+
