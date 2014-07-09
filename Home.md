@@ -53,7 +53,7 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
   - [ ] [[Native Worker Options|Native Worker Options]]
   - [ ] [[Process Enviroments|Process Environments]]
 * [ ] [[Router Configuration|Router Configuration]]
-  - [ ] [[Router Realsm|Router Realms]]
+  - [ ] [[Router Realms|Router Realms]]
   - [ ] [[Router Transports|Router Transports]]
      - [ ] [[WebSocket Transports|WebSocket Transports]]
      - [ ] [[RawSocket Transports|RawSocket Transports]]
