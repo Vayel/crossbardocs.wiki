@@ -60,4 +60,4 @@ Checking transport item 1 ..
 Ok, configuration file looks good.
 ```
 
-> `crossbar check` will do quite some checks to see if there are any syntactical issues, e.g. invalid attributes. It will NOT catch all possible configuration issues. E.g. if you configure 2 router transports listening on the *same* TCP port, that won't work. In this case, you will only get error feedback upon starting the node.
+`crossbar check` will do quite some checks to see if there are any syntactical issues, e.g. invalid attributes. It will NOT catch all possible configuration issues. E.g. if you configure 2 router transports listening on the *same* TCP port, that won't work. In this case, you will only get error feedback upon starting the node.
