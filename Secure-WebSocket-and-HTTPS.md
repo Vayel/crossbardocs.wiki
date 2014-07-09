@@ -74,7 +74,7 @@ The TLS configuration has a couple of options:
       "port": 443,
       "tls": {
          "key": "server_key.pem",
-         "certificate": "server_cert.pem"
+         "certificate": "server_cert.pem",
          "dhparam": "dhparam.pem",
          "ciphers": "ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:ECDH+3DES:DH+3DES:RSA+AES:RSA+3DES:!ADH:!AECDH:!MD5:!DSS"
       }
@@ -102,10 +102,21 @@ The use of Diffie-Hellman key exchange is desirable, since this provides [Perfec
 
 Using elliptic curve based ciphers ("ECDH/ECDHE") is generally considered desirable, since shorter keys than RSA support strong encryption already consuming less CPU cycles.
 
-EC crypto is fully supported by **Crossbar**.io, if the underlying OpenSSL library supports EC. You can check like this:
+EC crypto is fully supported by **Crossbar**.io, if the underlying OpenSSL library supports EC **and** you have pyOpenSSL >= 0.15 running.
 
-```
+You can check like this:
+
+```shell
 openssl ecparam -list_curves
+```
+
+To install pyOpenSSL trunk (since 0.15 isn't released yet - 2014/07/09):
+
+```shell
+cd ~
+git clone git@github.com:pyca/pyopenssl.git
+cd pyopenssl
+python setup.py install
 ```
 
 **Crossbar**.io uses the `prime256v1` curve by default.
