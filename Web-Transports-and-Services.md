@@ -1,4 +1,4 @@
-**Quick Links** - **Crossbar**.io Web Services:
+**Quick Links** - Crossbar.io Web Services:
 
  1. [[Static Web Service|Static Web Service]]
  1. [[Web Redirection Service|Web Redirection Service]]
