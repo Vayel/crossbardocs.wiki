@@ -19,7 +19,7 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 
 *Read more:*
 
-* [x] [[Application Scenarios|Application Scenarios]]
+* [x][ ] [[Application Scenarios|Application Scenarios]]
 * [x] [[Crossbar.io Architecture|Architecture]]
 * [x] [Why WAMP?](http://wamp.ws/why/)
 
