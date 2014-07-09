@@ -73,19 +73,19 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 
 ### Going to Production
 
-* [ ] [[Running on privileged ports|Running on privileged ports]]
-* [ ] [[Secure WebSocket and HTTPS|Secure WebSocket and HTTPS]]
-* [ ] [[WebSocket Options|WebSocket Options]]
-* [ ] [[WebSocket Compression|WebSocket Compression]]
-* [ ] [[Automatic startup and restart|Automatic startup and restart]]
-* [ ] [[Network Tuning|Network Tuning]]
-* [ ] [[Reverse Proxies|Reverse Proxies]]
-* [ ] [[SSL/TLS Interception Proxies]]
+* [x] [[Running on privileged ports|Running on privileged ports]]
+* [x] [[Secure WebSocket and HTTPS|Secure WebSocket and HTTPS]]
+* [x] [[WebSocket Options|WebSocket Options]]
+* [x] [[WebSocket Compression|WebSocket Compression]]
+* [x] [[Automatic startup and restart|Automatic startup and restart]]
+* [x] [[Network Tuning|Network Tuning]]
+* [x] [[Reverse Proxies|Reverse Proxies]]
+* [x] [[SSL/TLS Interception Proxies]]
 
 ### Compliance and Performance
 
-* [ ] [[WebSocket Compliance Testing|WebSocket Compliance Testing]]
-* [ ] [[Browser Support|Browser Support]]
+* [x] [[WebSocket Compliance Testing|WebSocket Compliance Testing]]
+* [x] [[Browser Support|Browser Support]]
 
 ## Programming
 
