@@ -102,6 +102,8 @@ The use of Diffie-Hellman key exchange is desirable, since this provides [Perfec
 
 Using elliptic curve based ciphers ("ECDH/ECDHE") is generally considered desirable, since shorter keys than RSA support strong encryption already consuming less CPU cycles.
 
+#### Prerequisites for EC Support
+
 EC crypto is fully supported by **Crossbar**.io, if the underlying OpenSSL library supports EC **and** you have pyOpenSSL >= 0.15 running.
 
 You can check like this:
