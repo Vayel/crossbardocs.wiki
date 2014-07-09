@@ -37,6 +37,7 @@ For the available `options` with *Routers*, please see
 
 Write me.
 
+
 ## Transports
 
 For a *Router* to be of use, it needs to accept WAMP connections incoming from WAMP *Clients*. Hence, *Routers* are configured with *Transports*.
@@ -48,3 +49,7 @@ For a *Router* to be of use, it needs to accept WAMP connections incoming from W
 3. `web`
 4. `websocket.testee`
 
+
+## Components
+
+Write me.
