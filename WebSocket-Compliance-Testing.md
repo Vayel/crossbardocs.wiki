@@ -12,6 +12,8 @@ You don't want an evil client disturb or break your servers, or fail to serve cl
 
 ## Testing yourself
 
+**Currently unworking: see [here](https://github.com/crossbario/crossbar/issues/90)**
+
 Install the testsuite:
 
 ```
@@ -25,27 +27,6 @@ cd $HOME
 mkdir test
 cd test
 crossbar init --template testee
-```
-
-This will create a **Crossbar**.io node configuration which includes a **testee transport**:
-
-```javascript
-"transports": [
-   {
-      "type": "websocket.testee",
-      "endpoint": {
-         "type": "tcp",
-         "port": 9001
-      },
-      "url": "ws://localhost:9001",
-      "options": {
-         "compression": {
-            "deflate": {
-            }
-         }
-      }
-   }
-]
 ```
 
 Now create a file `fuzzingclient.json`:
