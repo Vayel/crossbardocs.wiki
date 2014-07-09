@@ -31,24 +31,8 @@ For the available `options` with *Routers*, please see
 1. [[Native Worker Options|Native Worker Options]]
 2. [[Process Environments|Process Environments]]
 
+*Read more*
 
-## Realms
-
-Write me.
-
-
-## Transports
-
-For a *Router* to be of use, it needs to accept WAMP connections incoming from WAMP *Clients*. Hence, *Routers* are configured with *Transports*.
-
-**Crossbar**.io currently implements the following *Transport* types:
-
-1. `websocket`
-2. `rawsocket`
-3. `web`
-4. `websocket.testee`
-
-
-## Components
-
-Write me.
+* [[Router Realms]]
+* [[Router Transports]]
+* [[Router Components]]
