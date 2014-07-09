@@ -79,7 +79,6 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 * [ ] [[WebSocket Compression|WebSocket Compression]]
 * [ ] [[Automatic startup and restart|Automatic startup and restart]]
 * [ ] [[Network Tuning|Network Tuning]]
-* [ ] [[Network Monitoring|Network Monitoring]]
 * [ ] [[Reverse Proxies|Reverse Proxies]]
 * [ ] [[SSL/TLS Interception Proxies]]
 
