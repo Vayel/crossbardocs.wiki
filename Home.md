@@ -48,10 +48,10 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 
 ### Configuration
 
-* [ ] [[Configuration Overview|Configuration Overview]]
-  - [ ] [[Endpoints|Endpoints]]
-  - [ ] [[Native Worker Options|Native Worker Options]]
-  - [ ] [[Process Enviroments|Process Environments]]
+* [x] [[Configuration Overview|Configuration Overview]]
+  - [x] [[Endpoints|Endpoints]]
+  - [x] [[Native Worker Options|Native Worker Options]]
+  - [x] [[Process Enviroments|Process Environments]]
 * [ ] [[Router Configuration|Router Configuration]]
   - [ ] [[Router Realms|Router Realms]]
   - [ ] [[Router Transports|Router Transports]]
