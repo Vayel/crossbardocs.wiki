@@ -20,7 +20,7 @@ Application components can freely talk to each other, completely unaware of the 
 
 *More information:*
 
- * [[Choose your Weapon|Home#choose-your-weapon]] - Getting started with Crossbar.io in different languages.
+ * [[Choose your Weapon|Choose your Weapon]] - Getting started with Crossbar.io in different languages.
 
 _____________
 
@@ -32,7 +32,7 @@ The ability of Crossbar.io to connect application components written in differen
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_3.png)
 
-You need a Web frontend, but want to bundle the UI as a hybrid mobile app also? No problem. Want to create a native mobile app as well? Again, no issue. Crossbar.io was designed to give you freedom and choice.
+You need a Web frontend, but want to also package this as a hybrid mobile app? No problem. Want to create a native mobile app as well? Again, no issue. Crossbar.io was designed to give you freedom and choice.
 
 *More information:*
 
@@ -45,13 +45,13 @@ _____________
 
 ## JavaScript-only Web applications
 
-Since JavaScript nowerdays runs great on the server-side as well, and browsers are a ubiquitous UI technology, for some applications it is now feasible to implement the complete app in one language (JavaScript). Crossbar.io directly supports such scenarios:
+Since JavaScript nowadays runs great on the server, and browsers are a ubiquitous UI technology, for some applications it is now feasible to implement the complete app in one language (JavaScript). Crossbar.io directly supports such scenarios:
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_2.png)
 
-With above, you are not only using the *same* language (JavaScript) to implement both front- and backend components, but you are using the *same* communication patterns and library ([AutobahnJS](https://github.com/tavendo/AutobahnJS) as well.
+With the above, you are not only using the *same* language (JavaScript) to implement both front- and backend components, but you are using the *same* communication patterns and library ([AutobahnJS](https://github.com/tavendo/AutobahnJS) as well.
 
-In fact (depending on code) you can write functions that can be freely moved between the browser or NodeJS!
+In fact (depending on what dependencies your code has) you can write functions that can be freely moved between the browser or NodeJS!
 
 *More information:*
 
@@ -63,7 +63,7 @@ _____________
 
 ## Adding Chat to Web applications
 
-Sometimes you might want to add a specific, self-contained real-time feature like "Chat" to an existing Web application. With minimal changes to things existing. Crossbar.io supports this:
+Sometimes you might want to add a specific, self-contained real-time feature like "Chat" to an existing Web application, with minimal changes to existing code. Crossbar.io supports this:
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_4.png)
 
@@ -82,13 +82,13 @@ _____________
 
 Another scenario is when you have an existing, classical Web application to which you just want to *add* some real-time features without rewriting the app.
 
-Crossbar.io features a [*HTTP Pusher* service](https://github.com/crossbario/crossbar/wiki/Application-Scenarios) which allows to inject WAMP real-time events using plain old HTTP/POSTs:
+Crossbar.io features a [*HTTP Pusher* service](https://github.com/crossbario/crossbar/wiki/Using-the-REST-to-WebSocket-Pusher) which allows to inject WAMP real-time events using plain old HTTP/POSTs:
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_1.png)
 
 The *HTTP Pusher* service of Crossbar.io **can be used from any Web application framework that is able to do (outgoing) HTTP/POST requests**. It does not matter whether the framework is asynchronous, threaded, blocking or something else, as long as it can trigger HTTP/POSTs.
 
-Which means, it'll work from e.g.
+Which means it'll work from e.g.
 
 * [Django](https://www.djangoproject.com/), [Flask](http://flask.pocoo.org/), [CherryPy](http://www.cherrypy.org/) or any other [WSGI](http://en.wikipedia.org/wiki/Web_Server_Gateway_Interface) based framework
 * [PHP](http://www.php.net/)
@@ -98,7 +98,7 @@ Which means, it'll work from e.g.
 
 *More information:*
 
-* [Crossbar.io *HTTP Pusher* service](https://github.com/crossbario/crossbar/wiki/Application-Scenarios).
+* [Crossbar.io *HTTP Pusher* service](https://github.com/crossbario/crossbar/wiki/Using-the-REST-to-WebSocket-Pusher).
 
 _____________
 <br>
@@ -123,7 +123,7 @@ _____________
 
 ## Internet of Things
 
-Crossbar.io works great for connecting devices like an [Arduino Yun](http://tavendo.com/blog/post/arduino-yun-with-autobahn/) or a [RaspberryPi](http://tavendo.com/blog/post/pypy-on-the-pi/) to the Web and to server components - in real-time.
+Crossbar.io works great for connecting devices like an [Arduino Yun](http://arduino.cc/en/Main/ArduinoBoardYun?from=Products.ArduinoYUN) or a [RaspberryPi](http://www.raspberrypi.org/) to the Web and to server components - in real-time.
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_7.png)
 _____________
@@ -132,5 +132,7 @@ _____________
 
 *Read more:*
 
+* [Arduino Yun with Autobahn](http://tavendo.com/blog/post/arduino-yun-with-autobahn/)
+* [Getting started with the RaspberryPi and Autobahn](http://tavendo.com/blog/post/pypy-on-the-pi/)
 * [[Crossbar.io Architecture|Architecture]]
 * [Why WAMP?](http://wamp.ws/why/)
