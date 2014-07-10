@@ -20,7 +20,7 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 *Read more:*
 
 * [ ] [[Unified Application Messaging]]
-* [ ] [[Cross-language Integration]]
+* [ ] [[Cross-Language Integration]]
 * [ ] [[Cross-Layer Integration]]
 * [ ] [[Full-stack Services]]
 * [ ] [[Scale-up & Scale-out Architecture ]]
