@@ -49,7 +49,7 @@ Since JavaScript nowadays runs great on the server, and browsers are a ubiquitou
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_application_scenario_2.png)
 
-With the above, you are not only using the *same* language (JavaScript) to implement both front- and backend components, but you are using the *same* communication patterns and library ([AutobahnJS](https://github.com/tavendo/AutobahnJS) as well.
+With the above, you are not only using the *same* language (JavaScript) to implement both front- and backend components, but you are using the *same* communication patterns and library ([AutobahnJS])(https://github.com/tavendo/AutobahnJS) as well.
 
 In fact (depending on what dependencies your code has) you can write functions that can be freely moved between the browser or NodeJS!
 
