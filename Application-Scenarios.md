@@ -98,7 +98,7 @@ Which means it'll work from e.g.
 
 *More information:*
 
-* [Crossbar.io *HTTP Pusher* service](https://github.com/crossbario/crossbar/wiki/Using-the-REST-to-WebSocket-Pusher).
+* [[Using the REST to WebSocket Pusher]]
 
 _____________
 <br>
