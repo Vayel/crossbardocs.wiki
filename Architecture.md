@@ -12,11 +12,9 @@ Externally, the cluster will behave like a single instance.
 
 ## Nodes
 
-A Crossbar.io node runs from a **node directory**, usually named `.crossbar`. This node directory contains the data the node, e.g. its configuration. This means you can only run a single node per **node directory**:
+A Crossbar.io node runs from a **node directory**, usually named `.crossbar`. This node directory contains the data the for the node, such as its local configuration, log files and server TLS keys/certificates. This means you can only run a single node per **node directory**:
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_00b.png)
-
-The node will store things like it's local configuration, log files and server TLS keys/certificates inside the node directory.
 
 ## Processes
 
