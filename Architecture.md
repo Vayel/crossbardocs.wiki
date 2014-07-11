@@ -18,7 +18,7 @@ A Crossbar.io node runs from a **node directory**, usually named `.crossbar`. Th
 
 ## Processes
 
-Crossbar.io has a **multi-process architecture** where a single node *controller process* spawns and monitors multiple *worker processes*. The multi-process architecture enables scaling up on multi-core systems and supports secure and robust operation.
+Crossbar.io has a **multi-process architecture**. A single, default node *controller process* spawns and monitors multiple *worker processes*. The multi-process architecture enables scaling up on multi-core systems and supports secure and robust operation.
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_00c.png)
 
@@ -27,9 +27,9 @@ There are two types of processes running within a **Crossbar**.io node:
  1. *Controller*
  2. *Workers*
 
-The *Controller* is the main process managing, controlling and monitoring a single **Crossbar**.io node.
+The *Controller* is manages, controls and monitors the **Crossbar**.io node.
 
->At any point, there is exactly one node *Controller* process running for a given node directory (if the node is started); the *Controller* is started when the node starts, and stops when the node stops. When a *Controller* exits, any *Worker* (see below) that had not been shut down earlier will also exit.
+>At any point, there is exactly one node *Controller* process running for a given node. The *Controller* is started when the node starts, and stops when the node stops. When a *Controller* exits, any *Worker* (see below) that had not been shut down earlier will also exit.
 
 *Workers* are processes dynamically spawned by **Crossbar**.io to isolate functionality and scale up performance on multi-core systems. *Workers* come in the following flavors:
 
@@ -38,7 +38,10 @@ The *Controller* is the main process managing, controlling and monitoring a sing
      * *Containers*
  * *Guest Workers*
 
-*Native Workers* are WAMP *Routers* and WAMP *Containers*. *Routers* provide WAMP call and event routing services for applications and provide the core of **Crossbar**.io functionality. *Containers* can host application components written in Python (using [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython) on [Twisted](http://twistedmatrix.com/)).
+*Native Workers* are WAMP *Routers* and WAMP *Containers*. 
+
+* *Routers* provide WAMP call and event routing services for applications and provide the core of **Crossbar**.io functionality. 
+* *Containers* can host application components written in Python (using [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython) on [Twisted](http://twistedmatrix.com/)), i.e. what Crossbar.io is implemented on.
 
 *Guest Workers* are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components written in languages other than Python (or running on asyncio, not Twisted). E.g. a *Guest* might be a program written in C++ using [**Autobahn**|Cpp](https://github.com/tavendo/AutobahnCpp) or JavaScript using [**Autobahn**|JS](https://github.com/tavendo/AutobahnJS), connecting back to a WAMP router running inside a *Native Worker*.
 
@@ -56,13 +59,15 @@ A node may optionally connect to an uplink management service for remote managem
 
 ## Routers
 
-A Crossbar.io  node can run multiple types of workers, one of them being *Routers*. Using *Routers* allows to configure Crossbar.io for powerful WAMP routing services.
+A Crossbar.io  node can run multiple types of workers, one of them being *Routers*. *Routers* provide Crossbar.io  WAMP routing services between WAMP clients.
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_02.png)
 
-A *Router* can have multiple *Transports* configured such as WAMP over WebSocket/JSON over TCP, WAMP over RawSocket/MsgPack over Unix Domain sockets or WAMP over HTTP-Long-Poll. Clients can connect to the same *Router* over different *Transports* and still are able to (transparently) talk to each other.
+A *Router* can have multiple *Transports* configured such as WAMP over WebSocket/JSON over TCP, WAMP over RawSocket/MsgPack over Unix Domain sockets or WAMP over HTTP-Long-Poll. 
 
-A *Router* can connect (native Python) application components ("side-by-side") inside the same worker process (*Container*), but also application components that run outside *Container* processes - see below ("component hosts").
+Clients can connect to the same *Router* over different *Transports* and are still able to (transparently) talk to each other.
+
+Clients can be any application component which speaks WAMP. These can run outside of the node, be it on the same machine or connected via network. A Router can also connect native Python application components that run inside the same worker process (Container) as the router ("side-by-side" connection), as well as application components that run outside the router's Container process - see below ("component hosts").
 
 
 ## Component hosts: *Containers* & *Guests*
@@ -71,7 +76,11 @@ Crossbar.io can work as a component host or component container for WAMP applica
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_deployment_03.png)
 
-Crossbar.io can host native Python application components in special worker processes called *Containers*. It also can run and monitor application components running under non-Python run-times in special worker processes called *Guests*. In both cases the application components hosted will usally connect back to a locally running *Router* via fast IPC mechanisms (Unix domain sockets or loopback TCP).
+Native Python application components are hosted in special worker processes called *Containers*. 
+
+Application components running under non-Python run-times are run and monitored in special worker processes called *Guests*. 
+
+In both cases the application components hosted will usally connect back to a locally running *Router* via fast IPC mechanisms (Unix domain sockets or loopback TCP).
 
 ## Scale-up on Multi-core
 
