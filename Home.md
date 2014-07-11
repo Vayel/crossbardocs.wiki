@@ -25,7 +25,7 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 * [ ] [[Full-stack Services]]
 * [ ] [[Scale-up & Scale-out Architecture ]]
 * [[Application Scenarios|Application Scenarios]]
-* [x] [[Crossbar.io Architecture|Architecture]]
+* [[Crossbar.io Architecture|Architecture]]
 * [x] [Why WAMP?](http://wamp.ws/why/)
 
 ## Getting Started
