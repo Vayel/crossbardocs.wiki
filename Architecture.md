@@ -84,7 +84,7 @@ In both cases the application components hosted will usally connect back to a lo
 
 ## Scale-up on Multi-core
 
-*Planned Feature*
+***Planned Feature***
 
 Crossbar.io allows multiple router processes to form a single virtual router. This allows routing to be scaled-up for performance to multiple cores on a SMP machine.
 
@@ -94,7 +94,7 @@ On Linux, this feature makes use of [TCP socket sharing](http://lwn.net/Articles
 
 ## Scale-out on Multi-node
 
-*Planned Feature*
+***Planned Feature***
 
 Crossbar.io allows router processes to *link* to other routers, including routers running on different hosts. 
 
