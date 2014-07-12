@@ -76,6 +76,19 @@ Check the Crossbar installation:
 ~/python278/bin/crossbar version
 ```
 
+which should output something like
+
+```shell
+Crossbar.io software versions:
+
+Crossbar.io     : 0.9.6-2
+Autobahn        : 0.8.10
+Twisted         : 13.2.0-IOCPReactor
+Python          : 2.7.5
+UTF8 Validator  : autobahn
+XOR Masker      : autobahn
+```
+
 If everything went fine, add the following to your `$HOME/.profile`:
 
 ```shell
@@ -123,6 +136,19 @@ Check the Crossbar installation:
 
 ```shell
 ~/pypy-2.3-linux64/bin/crossbar version
+```
+
+which should output something like
+
+```shell
+Crossbar.io software versions:
+
+Crossbar.io     : 0.9.6-2
+Autobahn        : 0.8.10
+Twisted         : 13.2.0-IOCPReactor
+Python          : 2.7.5
+UTF8 Validator  : autobahn
+XOR Masker      : autobahn
 ```
 
 If everything went fine, add the following to your `$HOME/.profile`:
