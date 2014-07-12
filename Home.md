@@ -31,7 +31,7 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 ## Getting Started
 
 * [[Quick Start|Quick Start]]
-* [x] [[First Steps at the Command Line]]
+* [[First Steps at the Command Line]]
 
 ### Choose your Weapon
 
