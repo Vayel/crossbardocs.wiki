@@ -57,8 +57,13 @@ optional arguments:
 
 You can initialize a new node by doing:
 
-```
+```shell
 $ crossbar init --template default --appdir node1
+```
+
+which logs
+
+```shell
 Crossbar.io application directory 'node1' created
 Initializing application template 'default'
 Creating directory c:\Users\oberstet\node1\.crossbar
@@ -68,20 +73,28 @@ Application template initialized
 To start your node, run 'crossbar start --cbdir c:\Users\oberstet\node1\.crossbar'
 ```
 
-The `c:\Users\oberstet\node1\.crossbar` is the **Crossbar**.io *node directory*.
+In this example, `c:\Users\oberstet\node1\.crossbar` is the **Crossbar**.io *node directory*.
 
-Node templates are a quick and easy way of creating a new node, some also create a complete application. 
+The initialization above was done using the default template. Node templates are a quick and easy way of creating a new node. There are additional templates besides the basic default one. Some of these create working sample application for a specific language.
 
-You can list available templates by doing:
+You can list the available templates by doing:
 
 ```shell
 $ crossbar templates
+```
 
+which, at the time of writing, logs:
+
+```shell
 Available Crossbar.io node templates:
 
-  default              A WAMP router speaking WebSocket plus Web server.
-  hello:python         A minimal Python WAMP application hosted in a router and a HTML5 client.
   hello:nodejs         A minimal NodeJS WAMP application hosted in a router and a HTML5 client.
+  default              A WAMP router speaking WebSocket plus Web server.
+  pusher               A WAMP router with a HTTP gateway for pushing events.
+  hello:cpp            A minimal C++11/AutobahnCpp WAMP application hosted in a router and a HTML5 client.
+  hello:php            A minimal PHP/Thruway WAMP application hosted in a router and a HTML5 client.
+  hello:python         A minimal Python WAMP application hosted in a router and a HTML5 client.
+  hello:erlang         A minimal Erlang/Erwa WAMP application hosted in a router and a HTML5 client.
 ```
 
 
@@ -94,7 +107,7 @@ cd node1
 crossbar start
 ```
 
-In this case, **Crossbar**.io has automatically detected the node directory by it's canonical name `.crossbar` and used the configuration `.crossbar/config.json`.
+In this case, **Crossbar**.io has automatically detected the node directory by its canonical name `.crossbar` and used the configuration `.crossbar/config.json`.
 
 You can set a different node directory via the command line option `--cbdir` or via an environment variable `CROSSBAR_DIR`.
 
