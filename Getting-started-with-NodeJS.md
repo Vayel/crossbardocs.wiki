@@ -336,6 +336,8 @@ connection.onclose = function (reason, details) {
 connection.open();
 ```
 
+# Further information
+
 For more information about programming using WAMP and Autobahn|JS, see the [[Autobahn&#124;JS documentation|http://autobahn.ws/js/]], especially the tutorials on
 
 * [[Remote Procedure Calls|http://autobahn.ws/js/tutorial_rpc.html]]
