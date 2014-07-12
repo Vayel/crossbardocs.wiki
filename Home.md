@@ -54,7 +54,7 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 
 ### Configuration
 
-* [x] [[Configuration Overview|Configuration Overview]]
+* [[Configuration Overview|Configuration Overview]]
   - [x] [[Endpoints|Endpoints]]
   - [x] [[Native Worker Options|Native Worker Options]]
   - [x] [[Process Enviroments|Process Environments]]
