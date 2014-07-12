@@ -8,7 +8,7 @@ The local configuration of a **Crossbar**.io node is defined in a **[JSON](http:
 
 > The default path of the configuration file can be overridden using the `--cbdir` and `--config` options of the **Crossbar**.io command line interface (CLI). See `crossbar start --help`.
 
-The local configuration is required, but usually just one of the files within the node directory. For example, here is the contents of a typical Crossbar.io node directory:
+While the local configuration is the only required file in the node directory, the directory will usually contain other files. For example, here are the contents of a typical Crossbar.io node directory:
 
 File | Description
 ---|---
@@ -25,7 +25,7 @@ File | Description
 
 ## Configuration File Format
 
-A configuration is a [JSON](http://www.json.org/) file with two sections for `controller` configuration and definition of `workers`
+A configuration is a [JSON](http://www.json.org/) file with two sections: for the `controller` configuration and for the definition of `workers`
 
 ```javascript
 {
@@ -36,7 +36,7 @@ A configuration is a [JSON](http://www.json.org/) file with two sections for `co
 }
 ```
 
-The contents of the `controller` and `workers` section is described here:
+The contents of the `controller` and `workers` section is described in the following pages:
 
 1. [[Controller Configuration|Controller Configuration]]
 2. Worker Configuration
@@ -50,6 +50,11 @@ You can check a configuration by doing:
 
 ```shell
 oberstet@corei7ub1310:~/mynode1$ crossbar check
+```
+
+A sample output is
+
+```shell
 Checking local configuration file /home/oberstet/mynode1/.crossbar/config.json
 Checking process item 1 ..
 Checking process item 2 ..
@@ -60,4 +65,4 @@ Checking transport item 1 ..
 Ok, configuration file looks good.
 ```
 
-`crossbar check` will do quite some checks to see if there are any syntactical issues, e.g. invalid attributes. It will NOT catch all possible configuration issues. E.g. if you configure 2 router transports listening on the *same* TCP port, that won't work. In this case, you will only get error feedback upon starting the node.
+`crossbar check` checks to see if there are any syntactical issues, e.g. invalid attributes. It will NOT catch all possible configuration issues. E.g. if you configure 2 router transports listening on the *same* TCP port, this will not work, but the check won't raise an error. You will only get error feedback upon starting the node.
