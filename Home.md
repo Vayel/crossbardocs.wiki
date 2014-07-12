@@ -44,7 +44,7 @@ and generally **any program that can talk WAMP** over TCP loopback or Unix domai
 
 ### Installation
 
-* [x] **[[Installation from Source|Installation from Source]]**
+* [[Installation from Source|Installation from Source]]
 * [ ] [[Installation on Linux|Installation on Linux]]
 * [ ] [[Installation on FreeBSD|Installation on FreeBSD]]
 * [ ] [[Installation on Mac OS X|Installation on Mac OS X]]
