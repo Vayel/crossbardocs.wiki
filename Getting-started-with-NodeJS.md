@@ -1,4 +1,8 @@
-In this recipe we will use **Crossbar**.io to generate an application template for a [WAMP](http://wamp.ws/) application written in JavaScript using [AutobahnJS](https://github.com/tavendo/AutobahnJS), an open-source JavaScript WAMP implementation (both browser and NodeJS) and run under [NodeJS](http://nodejs.org/). The generated application includes a JavaScript frontend to run in a browser.
+In this recipe we will use **Crossbar**.io to generate an application template for a [WAMP](http://wamp.ws/) application with a JavaScript frontend and backend.
+
+Both components use the open source library [AutobahnJS](https://github.com/tavendo/AutobahnJS) to provide WAMP functionality. 
+
+The backend runs under [NodeJS](http://nodejs.org/), the frontend in the browser
 
 The frontend and backend components will talk with each other using all four main interactions available in WAMP:
 
@@ -7,11 +11,13 @@ The frontend and backend components will talk with each other using all four mai
  3. publish an event to a topic
  4. subscribe to a topic to receive events
 
-We will run the whole application with **Crossbar**.io serving as a WAMP router, static Web server and JavaScript/NodeJS application component host.
+We will run the whole application with **Crossbar**.io serving as a WAMP router, static Web server for the frontend files and JavaScript/NodeJS application component host for the backend code.
 
 # Prerequisites
 
-Install [NodeJS](http://nodejs.org/) and the [Node package manager](https://www.npmjs.org/):
+Install [NodeJS](http://nodejs.org/) and the [Node package manager](https://www.npmjs.org/).
+
+As an example, on Linux/BSD systems, do
 
 ```shell
 sudo apt-get -y install nodejs npm
@@ -36,7 +42,11 @@ Add the following to your `.profile` (see [here](http://nodejs.org/api/modules.h
 export NODE_PATH=/usr/local/lib/node_modules
 ```
 
-and do a `source ~/.profile`. To check the installation:
+and do a `source ~/.profile`. 
+
+For other systems, follow the installation instructions at the [NodeJS website](http://nodejs.org/).
+
+Once you're finished, to check the installation, open a shell and do
 
 ```shell
 oberstet@ubuntu1404:~$ node
@@ -216,7 +226,7 @@ connection.onopen = function (session) {
 connection.open();
 ```
 
-And here the JavaScript frontend component:
+And here is the JavaScript frontend component:
 
 ```javascript
 // the URL of the WAMP Router (Crossbar.io)
@@ -326,3 +336,7 @@ connection.onclose = function (reason, details) {
 connection.open();
 ```
 
+For more information about programming using WAMP and Autobahn|JS, see the [[Autobahn|JS documentation|http://autobahn.ws/js/]], especially the tutorials on
+
+* [[Remote Procedure Calls|http://autobahn.ws/js/tutorial_rpc.html]]
+* [[Publish & Subscribe|http://autobahn.ws/js/tutorial_pubsub.html]]
