@@ -1,6 +1,6 @@
-When a **Crossbar**.io node starts, the node controller will read a local configuration from a file starting services as specified in the configuration.
+When a **Crossbar**.io node starts, the node controller reads a local configuration from a file and start services as specified in the configuration.
 
-Later, when then node runs, services can dynamically stopped, reconfigured and started via the WAMP based [[Management API]] exposed by the node controller.
+Later, when then node runs, services can be dynamically stopped, reconfigured and started via the WAMP based [[Management API]] exposed by the node controller.
 
 ## Configuration File Location
 
