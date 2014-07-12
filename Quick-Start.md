@@ -54,7 +54,7 @@ To get a list of available templates:
 crossbar templates
 ```
 
-When initializing an application template, a directory will be created with a couple of files prefilled. E.g. the Python variant of the application template will these files:
+When initializing an application template, a directory will be created with a couple of files prefilled. E.g. the Python variant of the application template will create the following files:
 
 ```shell
 ./.crossbar/config.json
@@ -69,24 +69,31 @@ When initializing an application template, a directory will be created with a co
 
 Here, `./.crossbar/config.json` is a configuration file for a Crossbar.io node while the other file are for the application itself.
 
+For further information about getting started with specific languages, see this [[overview|Choose your weapon]].
+
 ## Run the App
 
-Start the **Crossbar**.io node
+To start the **Crossbar**.io node switch to the application directory
 
 ```shell
 cd hello
+```
+
+and do
+
+```shell
 crossbar start
 ```
 
-and open [`http://localhost:8080/`](http://localhost:8080/) in your browser. Make sure to open the JavaScript console as well to see logging output.
+Then open [`http://localhost:8080/`](http://localhost:8080/) in your browser. Make sure to open the JavaScript console as well to see logging output.
 
-What you should see logged is a message like "Hello from Python" or "Hello from NodeJS", indicating that the JavaScript code running in the browser just successfully called a remote procedure in another WAMP application component implemented in Python or NodeJS.
+What you should see logged is a message such as "Hello from Python" or "Hello from NodeJS", indicating that the JavaScript code running in the browser just successfully called a remote procedure in another WAMP application component implemented in Python or NodeJS.
 
 You can find the backend code in `./hello/hello.py` (for the Python variant) and the frontend code in `./hello/web/index.html`.
 
 ## What now?
 
-Go to [[First Steps]] to learn about the Crossbar.io command line tool or jump into one of the language specific getting started:
+Go to [[First Steps]] to learn about the Crossbar.io command line tool or jump into one of the language specific getting starteds:
 
   * [[Getting started with Python|Getting started with Python]]
   * [[Getting started with NodeJS|Getting started with NodeJS]]
