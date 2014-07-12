@@ -6,6 +6,11 @@ To get help, type
 
 ```shell
 $ crossbar --help
+```
+
+which should log 
+
+```shell
 usage: crossbar [-h] [-d] [--reactor {select,poll,epoll,kqueue,iocp}]
                 {version,init,templates,start,check} ...
 
@@ -28,10 +33,15 @@ commands:
     check               Check a Crossbar.io node`s local configuration file.
 ```
 
-The `crossbar` tool has multiple subcommands, and you can get help on those also:
+The `crossbar` tool has multiple subcommands, and you can get help on those also, e.g.
 
 ```shell
 $ crossbar init --help
+```
+
+which logs
+
+```shell
 usage: crossbar init [-h] [--template TEMPLATE] [--appdir APPDIR]
 
 optional arguments:
@@ -43,7 +53,7 @@ optional arguments:
 
 ## Initializing a Node
 
-**Crossbar**.io runs from a node directory. The node directory, usually `.crossbar`, contains a node configuration file `.crossbar/config.json` and things like log files. It is for internal use, and you shouldn't add or modify files there (other than the `config.json`).
+**Crossbar**.io runs from a node directory. The node directory, usually `.crossbar`, contains a node configuration file `.crossbar/config.json` and other data such as log files. It is for internal use, and you should not add or modify files other than the `config.json`.
 
 You can initialize a new node by doing:
 
