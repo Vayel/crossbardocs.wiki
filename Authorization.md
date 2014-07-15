@@ -127,6 +127,19 @@ def custom_authorize(session, uri, action):
 
 This function can be called from Crossbar.io to determine whether a client should be allowed the specified action on the given URI. Here, the return value of your authorizing function must be a boolean.
 
+The `session` argument is a dictionary with details on the session that wishes to perform the action:
+
+```python
+{
+   "realm": "realm1",
+   "authprovider": None,
+   "authid": "VA-TKRAaIT44meQKZ6n5y7wk",
+   "authrole": "frontend",
+   "authmethod": "anonymous",
+   "session": 1849286409148650
+}
+```
+
 You can then configure Crossbar.io to use this custom authorizing function:
 
 ```javascript
