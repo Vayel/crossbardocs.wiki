@@ -175,3 +175,119 @@ The `"approver"` role is for the application component that contains the custom 
 The `"user"` role is for application components that should be authorized using the custom authorization function. Hence, it does not define a `permissions` attribute, but a `authorize` attribute giving the URI of the custom authorization function to call.
 
 > For WAMP sessions using custom authorization, Crossbar.io maintains permissions cache for that session. When a client wants to perform an interaction, it'll look into the cache, and only upon a cache miss ask the custom authorization function to determine the permissions.
+
+## Example
+
+Here is a Python based custom authorizer:
+
+```python
+from twisted.internet.defer import inlineCallbacks
+from autobahn.twisted.wamp import ApplicationSession
+
+
+class MyAuthorizer(ApplicationSession):
+
+    @inlineCallbacks
+    def onJoin(self, details):
+       print("MyAuthorizer.onJoin({})".format(details))
+       try:
+           yield self.register(self.authorize, 'com.example.auth')
+           print("MyAuthorizer: authorizer registered")
+       except Exception as e:
+           print("MyAuthorizer: failed to register authorizer procedure ({})".format(e))
+
+    def authorize(self, session, uri, action):
+       print("MyAuthorizer.authorize({}, {}, {})".format(session, uri, action))
+       return True
+```
+
+Above could be used in a node configuration like this:
+
+```javascript
+
+{
+   "controller": {
+   },
+   "workers": [
+      {
+         "type": "router",
+         "options": {
+            "pythonpath": [".."]
+         },
+         "realms": [
+            {
+               "name": "realm1",
+               "roles": [
+                  {
+                     "name": "backend",
+                     "permissions": [
+                        {
+                           "uri": "com.example.*",
+                           "publish": true,
+                           "subscribe": true,
+                           "call": true,
+                           "register": true
+                        }
+                     ]
+                  },
+                  {
+                     "name": "authorizer",
+                     "permissions": [
+                        {
+                           "uri": "com.example.auth",
+                           "register": true
+                        }
+                     ]
+                  },
+                  {
+                     "name": "frontend",
+                     "authorizer": "com.example.auth"
+                  }
+               ]
+            }
+         ],
+         "transports": [
+            {
+               "type": "web",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 8080
+               },
+               "paths": {
+                  "/": {
+                     "type": "static",
+                     "directory": "../hello/web"
+                  },
+                  "ws": {
+                     "type": "websocket",
+                     "cookie": {
+                        "database": "cookies.db"
+                     },
+                     "auth": {
+                        "anonymous": {
+                           "role": "frontend"
+                        }
+                     }
+                  }
+               }
+            }
+         ],
+         "components": [
+            {
+               "type": "class",
+               "classname": "hello.auth.MyAuthorizer",
+               "realm": "realm1",
+               "role": "authorizer"
+            },
+            {
+               "type": "class",
+               "classname": "hello.hello.AppSession",
+               "realm": "realm1",
+               "role": "backend"
+            }
+         ]
+      }
+   ]
+}
+```
+
