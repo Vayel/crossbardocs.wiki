@@ -1,7 +1,5 @@
 This chapter is about WAMP **authorization** concepts and configuration with Crossbar.io.
 
-> Note: This feature is not yet implemented in Crossbar.io - planned for Q3/2014.
-
 See also:
 
  * [[Authentication|Authentication]]
@@ -41,7 +39,7 @@ A *Client* connects to a *Router* establishing a WAMP session by joining a *Real
 
 When the authentication succeeds, the *Router* will have determined (at least) an authentication role (`authrole`) for the *Client*. The `authrole` is the role under which the *Client* was authenticated for the *Realm* joined.
 
-The set of *Permissions* a *Client* gets is then determined by the *Realm-Role* combination.
+The set of *Permissions* a *Client* gets is then determined by the *Realm-Role* combination and possibly other information from the authenticated WAMP session.
 
 E.g. a client that joined realm `realm1` with role `role1` might have the following set of permissions:
 
@@ -116,20 +114,18 @@ E.g. consider the following Python function
 
 ```python
 @wamp.register('com.example.authorize')
-def custom_authorize(session, authid, authrole, uri, interaction):
+def custom_authorize(session, uri, action):
    ## your custom authorization logic to determine whether client
-   ## with authid/role should be allowed to perform interaction on uri
-   ...
-   # allow always (permit caching of permission inside Crossbar.io)
-   return wamp.ALLOW_ALWAYS
+   ## session should be allowed to perform action on uri
+   if ...
+      ## allow action
+      return True
+   else:
+      ## deny action
+      return False
 ```
 
-This function can be called from Crossbar.io to determine whether a client should be allowed the specified interaction on the given URI. Here, the return values of your authorizing function must be one of:
-
-* `wamp.ALLOW_ALWAYS`
-* `wamp.ALLOW_ONCE`
-* `wamp.DENY_ALWAYS`
-* `wamp.DENY_ONCE`
+This function can be called from Crossbar.io to determine whether a client should be allowed the specified action on the given URI. Here, the return value of your authorizing function must be a boolean.
 
 You can then configure Crossbar.io to use this custom authorizing function:
 
