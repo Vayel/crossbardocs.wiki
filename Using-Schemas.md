@@ -1,7 +1,17 @@
-
 ## Programmatic Use
 
-The reflection services of Crossbar.io are exposed via
+The reflection services of Crossbar.io are exposed via two procedures
+
+ * `wamp.reflect.describe`
+ * `wamp.reflect.define`
+
+and two topics
+
+ * `wamp.reflect.on_define`
+ * `wamp.reflect.on_undefine`
+
+
+### wamp.reflect.describe
 
 ```javascript
 {
