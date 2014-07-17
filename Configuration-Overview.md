@@ -48,13 +48,8 @@ The contents of the `controller` and `workers` section is described in the follo
 
 You can check a configuration by doing:
 
-```shell
+```console
 oberstet@corei7ub1310:~/mynode1$ crossbar check
-```
-
-A sample output is
-
-```shell
 Checking local configuration file /home/oberstet/mynode1/.crossbar/config.json
 Checking process item 1 ..
 Checking process item 2 ..
