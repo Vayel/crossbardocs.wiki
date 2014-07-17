@@ -18,16 +18,6 @@ We will run the whole application with **Crossbar**.io serving as a WAMP router,
 To create a new **Crossbar**.io node and generate a [Python](https://www.python.org/) / [AutobahnPython](https://github.com/tavendo/AutobahnPython) based "Hello world!" example application:
 
 ```console
-crossbar init --template hello:python --appdir $HOME/hello
-```
-
-This will initialize a new node and application under `$HOME/hello` using the application template `hello:python`.
-
-> To get a list of available templates, use `crossbar templates`.
-
-You should see the application template being initialized:
-
-```console
 oberstet@vbox-ubuntu1310:~$ crossbar init --template hello:python --appdir $HOME/hello
 Crossbar.io application directory '/home/oberstet/hello' created
 Initializing application template 'hello:python' in directory '/home/oberstet/hello'
@@ -46,6 +36,10 @@ Application template initialized
 
 To start your node, run 'crossbar start --cbdir /home/oberstet/hello/.crossbar'
 ```
+
+This will initialize a new node and application under `$HOME/hello` using the application template `hello:python`.
+
+> To get a list of available templates, use `crossbar templates`.
 
 # Start the node
 
