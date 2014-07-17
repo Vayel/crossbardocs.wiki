@@ -49,14 +49,7 @@ To start your node, run 'crossbar start --cbdir /home/oberstet/hello/.crossbar'
 
 # Start the node
 
-Start your new **Crossbar**.io node using:
-
-```console
-cd $HOME/hello
-crossbar start
-```
-
-You should see the node starting:
+Start your new **Crossbar**.io node:
 
 ```console
 oberstet@vbox-ubuntu1310:~/hello$ crossbar start
