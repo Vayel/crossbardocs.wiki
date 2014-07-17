@@ -38,11 +38,11 @@ A configuration is a [JSON](http://www.json.org/) file with two sections: for th
 
 The contents of the `controller` and `workers` section is described in the following pages:
 
-1. [[Controller Configuration|Controller Configuration]]
+1. [Controller Configuration](Controller-Configuration)
 2. Worker Configuration
-  - [[Router Configuration|Router Configuration]]
-  - [[Container Configuration|Container Configuration]]
-  - [[Guest Configuration|Guest Configuration]]
+  - [Router Configuration](Router-Configuration)
+  - [Container Configuration](Container-Configuration)
+  - [Guest Configuration](Guest-Configuration)
 
 ## Checking a Configuration
 
