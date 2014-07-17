@@ -92,7 +92,7 @@ The following is a complete **Crossbar**.io configuration that starts
 
 Here is a log output
 
-```shell
+```console
 2014-04-08 17:53:01+0200 [Controller  28549] Crossbar.io 0.9.3 node starting
 2014-04-08 17:53:01+0200 [Controller  28549] Loading from local config '/home/oberstet/scm/tavendo/crossbar/crossbar/crossbar/.crossbar/config.json' ..
 2014-04-08 17:53:01+0200 [Controller  28549] Worker PID 28550 process connected

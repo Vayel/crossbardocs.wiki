@@ -4,13 +4,13 @@
 
 On **Debian** based systems, please install the following:
 
-```shell
+```console
 sudo apt-get install build-essential libssl-dev libffi-dev python-dev
 ```
 
 On **RedHat** based systems, please install the following:
 
-```shell
+```console
 yum install libffi-devel -y
 pip upgrade twisted
 pip install ez_setup
@@ -72,19 +72,19 @@ source $HOME/.profile
 
 To install **Crossbar**.io with minimal (required) dependencies:
 
-```shell
+```console
 pip install crossbar
 ```
 
 To install **Crossbar**.io with all additional (optional) dependencies:
 
-```shell
+```console
 pip install crossbar[tls,msgpack,manhole,system]
 ```
 
 To check the installation:
 
-```shell
+```console
 ubuntu@ip-10-229-126-122:~$ crossbar version
 
 Crossbar.io software versions:

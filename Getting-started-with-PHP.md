@@ -13,7 +13,7 @@ We will run the whole application with **Crossbar**.io serving as a WAMP router,
 
 Install [PHP](http://www.php.net/) and [Composer](https://getcomposer.org/):
 
-```shell
+```console
 sudo apt-get install php5 php5-json curl
 curl -s http://getcomposer.org/installer | php
 sudo mv composer.phar /usr/local/bin/composer
@@ -23,7 +23,7 @@ sudo mv composer.phar /usr/local/bin/composer
 
 To create a new **Crossbar**.io node and generate a [PHP](http://www.php.net/) / [Thruway](https://github.com/voryx/Thruway) based "Hello world!" example application:
 
-```shell
+```console
 crossbar init --template hello:php --appdir $HOME/hello
 ```
 
@@ -33,7 +33,7 @@ This will initialize a new node and application under `$HOME/hello` using the ap
 
 You should see the application template being initialized:
 
-```shell
+```console
 oberstet@ubuntu1404:~$ crossbar init --template hello:php --appdir $HOME/hello
 Crossbar.io application directory '/home/oberstet/hello' created
 Initializing application template 'hello:php' in directory '/home/oberstet/hello'
@@ -55,7 +55,7 @@ Now install dependencies for the PHP/Thruway client by entering 'make install', 
 
 The dependencies for the PHP example need to be *installed* (once):
 
-```shell
+```console
 cd $HOME/hello
 make install
 ```
@@ -65,14 +65,14 @@ make install
 
 Start your new **Crossbar**.io node using:
 
-```shell
+```console
 cd $HOME/hello
 crossbar start
 ```
 
 You should see the node starting:
 
-```shell
+```console
 oberstet@ubuntu1404:~/hello$ crossbar start
 2014-06-25 15:34:23+0200 [Controller  28900] Log opened.
 2014-06-25 15:34:23+0200 [Controller  28900] ============================== Crossbar.io ==============================

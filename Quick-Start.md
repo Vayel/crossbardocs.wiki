@@ -2,12 +2,12 @@
 
 Get [Python 2](http://python.org) (or [PyPy](http://pypy.org/)) and install Crossbar.io with *required* dependencies using [pip](https://pip.pypa.io/)
 
-```shell
+```console
 pip install crossbar
 ```
 To install Crossbar.io with *all optional* parts as well, do
 
-```shell
+```console
 pip install crossbar[tls,msgpack,manhole,system]
 ```
 
@@ -15,7 +15,7 @@ If you run into issues with installation you might check out [[these guides for 
 
 When successful, the installation will have created a `crossbar` command line tool. You can verify the install by doing:
 
-```shell
+```console
 $ crossbar version
 
 Crossbar.io software versions:
@@ -36,13 +36,13 @@ The Crossbar.io command line tool `crossbar` can generate complete, ready-to-run
 
 To create a *Hello world!* application with a HTML5/JavaScript frontend and *Python backend*:
 
-```shell
+```console
 crossbar init --template hello:python --appdir hello
 ```
 
 or to create the application with a *NodeJS backend*:
 
-```shell
+```console
 crossbar init --template hello:nodejs --appdir hello
 ```
 
@@ -50,13 +50,13 @@ crossbar init --template hello:nodejs --appdir hello
 
 To get a list of available templates:
 
-```shell
+```console
 crossbar templates
 ```
 
 When initializing an application template, a directory will be created with a couple of files prefilled. E.g. the Python variant of the application template will create the following files:
 
-```shell
+```console
 ./.crossbar/config.json
 ./hello/hello.py
 ./hello/web/autobahn.min.js
@@ -75,13 +75,13 @@ For further information about getting started with specific languages, see this 
 
 To start the **Crossbar**.io node switch to the application directory
 
-```shell
+```console
 cd hello
 ```
 
 and do
 
-```shell
+```console
 crossbar start
 ```
 

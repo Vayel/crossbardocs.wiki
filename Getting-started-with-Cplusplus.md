@@ -17,7 +17,7 @@ This example requires a (decent) C++ 11 compiler, Boost, MsgPack and AutobahnCpp
 
 To create a new **Crossbar**.io node and generate a [C++ 11](http://www.php.net/) / [AutobahnCpp](https://github.com/voryx/Thruway)-based "Hello world!" example application:
 
-```shell
+```console
 crossbar init --template hello:cpp --appdir $HOME/hello
 ```
 
@@ -27,7 +27,7 @@ This will initialize a new node and application under `$HOME/hello` using the ap
 
 You should see the application template being initialized:
 
-```shell
+```console
 oberstet@ubuntu1404:~$ crossbar init --template hello:cpp --appdir $HOME/hello
 Crossbar.io application directory '/home/oberstet/hello' created
 Initializing application template 'hello:cpp' in directory '/home/oberstet/hello'
@@ -51,7 +51,7 @@ Now build the example by doing 'scons', start Crossbar using 'crossbar start' an
 
 To build the example:
 
-```shell
+```console
 cd $HOME/hello
 scons
 ```
@@ -60,14 +60,14 @@ scons
 
 Start your new **Crossbar**.io node using:
 
-```shell
+```console
 cd $HOME/hello
 crossbar start
 ```
 
 You should see the node starting:
 
-```shell
+```console
 oberstet@ubuntu1404:~/hello$ crossbar start
 oberstet@ubuntu1404:~/hello$ crossbar start
 2014-06-25 17:38:01+0200 [Controller  15889] Log opened.

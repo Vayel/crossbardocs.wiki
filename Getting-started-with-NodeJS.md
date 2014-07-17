@@ -19,7 +19,7 @@ Install [NodeJS](http://nodejs.org/) and the [Node package manager](https://www.
 
 As an example, on Linux/BSD systems, do
 
-```shell
+```console
 sudo apt-get -y install nodejs npm
 sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
@@ -32,13 +32,13 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 Install [AutobahnJS](https://github.com/tavendo/AutobahnJS/) and dependencies [from NPM](https://www.npmjs.org/package/autobahn):
 
-```shell
+```console
 sudo npm install -g autobahn
 ```
 
 Add the following to your `.profile` (see [here](http://nodejs.org/api/modules.html#modules_loading_from_the_global_folders)):
 
-```shell
+```console
 export NODE_PATH=/usr/local/lib/node_modules
 ```
 
@@ -48,7 +48,7 @@ For other systems, follow the installation instructions at the [NodeJS website](
 
 Once you're finished, to check the installation, open a shell and do
 
-```shell
+```console
 oberstet@ubuntu1404:~$ node
 > var autobahn = require('autobahn');
 undefined
@@ -61,7 +61,7 @@ undefined
 
 To create a new **Crossbar**.io node and generate a [JavaScript](http://en.wikipedia.org/wiki/JavaScript) / [AutobahnJS](https://github.com/tavendo/AutobahnJS) based "Hello world!" example application:
 
-```shell
+```console
 crossbar init --template hello:nodejs --appdir $HOME/hello
 ```
 
@@ -71,7 +71,7 @@ This will initialize a new node and application under `$HOME/hello` using the ap
 
 You should see the application template being initialized:
 
-```shell
+```console
 oberstet@vbox-ubuntu1310:~$ crossbar init --template hello:nodejs --appdir $HOME/hello
 Crossbar.io application directory '/home/oberstet/hello' created
 Initializing application template 'hello:nodejs' in directory '/home/oberstet/hello'
@@ -92,14 +92,14 @@ To start your node, run 'crossbar start --cbdir /home/oberstet/hello/.crossbar'
 
 Start your new **Crossbar**.io node using:
 
-```shell
+```console
 cd $HOME/hello
 crossbar start
 ```
 
 You should see the node starting:
 
-```shell
+```console
 oberstet@vbox-ubuntu1310:~/hello$ crossbar start
 2014-06-25 22:48:31+0200 [Controller   5849] Log opened.
 2014-06-25 22:48:31+0200 [Controller   5849] ============================== Crossbar.io ==============================

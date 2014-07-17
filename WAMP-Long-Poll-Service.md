@@ -112,7 +112,7 @@ Above config enables debug mode, and sets a fixed transport ID `kjmd3sBLOUnb3Fyr
 
 You can now **open** a new connection by running the following in a first terminal:
 
-```shell
+```console
 curl -H "Content-Type: application/json" \
    -d '{"protocols": ["wamp.2.json"]}' \
    http://127.0.0.1:8080/lp/open
@@ -120,14 +120,14 @@ curl -H "Content-Type: application/json" \
 
 then **receive** WAMP messages by long-polling:
 
-```shell
+```console
 curl -H "Content-Type: application/json" -d "" \
    http://127.0.0.1:8080/lp/kjmd3sBLOUnb3Fyr/receive
 ```
 
 Now, in a second terminal, **establish** a WAMP session over the transport by sending a WAMP `HELLO` message:
 
-```shell
+```console
 curl -H "Content-Type: application/json" \
    -d '[1, "realm1", {"roles": {"subscriber": {}, "publisher": {}}}]' \
    http://127.0.0.1:8080/lp/kjmd3sBLOUnb3Fyr/send
@@ -135,7 +135,7 @@ curl -H "Content-Type: application/json" \
 
 and **subscribe** to a topic by sending a `SUBSCRIBE` message:
 
-```shell
+```console
 curl -H "Content-Type: application/json" \
    -d '[32, 1, {}, "com.myapp.topic1"]' \
    http://127.0.0.1:8080/lp/kjmd3sBLOUnb3Fyr/send
@@ -145,7 +145,7 @@ The first terminal (which is doing the receive long-poll), will now receive WAMP
 
 To **close** the transport:
 
-```shell
+```console
 curl -H "Content-Type: application/json" -d '' \
    http://127.0.0.1:8080/lp/kjmd3sBLOUnb3Fyr/close
 ```

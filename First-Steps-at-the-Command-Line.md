@@ -4,13 +4,13 @@
 
 To get help, type
 
-```shell
+```console
 $ crossbar --help
 ```
 
 which should log 
 
-```shell
+```console
 usage: crossbar [-h] [-d] [--reactor {select,poll,epoll,kqueue,iocp}]
                 {version,init,templates,start,check} ...
 
@@ -35,13 +35,13 @@ commands:
 
 The `crossbar` tool has multiple subcommands, and you can get help on those also, e.g.
 
-```shell
+```console
 $ crossbar init --help
 ```
 
 which logs
 
-```shell
+```console
 usage: crossbar init [-h] [--template TEMPLATE] [--appdir APPDIR]
 
 optional arguments:
@@ -57,13 +57,13 @@ optional arguments:
 
 You can initialize a new node by doing:
 
-```shell
+```console
 $ crossbar init --template default --appdir node1
 ```
 
 which logs
 
-```shell
+```console
 Crossbar.io application directory 'node1' created
 Initializing application template 'default'
 Creating directory c:\Users\oberstet\node1\.crossbar
@@ -79,13 +79,13 @@ The initialization above was done using the default template. Node templates are
 
 You can list the available templates by doing:
 
-```shell
+```console
 $ crossbar templates
 ```
 
 which, at the time of writing, logs:
 
-```shell
+```console
 Available Crossbar.io node templates:
 
   hello:nodejs         A minimal NodeJS WAMP application hosted in a router and a HTML5 client.

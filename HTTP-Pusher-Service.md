@@ -14,7 +14,7 @@ The *HTTP Pusher* is a service that can be configured on a path of a Crossbar We
 
 Create a Crossbar sample configuration and code snippets:
 
-```shell
+```console
 mkdir $HOME/test1
 cd $HOME/test1
 crossbar init --template pusher
@@ -22,7 +22,7 @@ crossbar init --template pusher
 
 This will create the following files:
 
-```shell
+```console
 ./.crossbar
 ./.crossbar/config.json
 ./publish.py
@@ -35,7 +35,7 @@ This will create the following files:
 
 Now start Crossbar:
 
-```shell
+```console
 crossbar start
 ```
 
@@ -43,7 +43,7 @@ and open [http://localhost:8080](http://localhost:8080) in your browser. Open th
 
 To submit events via HTTP/POST, you can use [curl](http://curl.haxx.se/)
 
-```shell
+```console
 curl -H "Content-Type: application/json" \
    -d '{"topic": "com.myapp.topic1", "args": ["Hello, world"]}' \
    http://127.0.0.1:8080/push
@@ -55,7 +55,7 @@ or any other HTTP/POST capable tool or library. Blocking or non-blocking. Does n
 
 To make using the *HTTP Pusher* service even easier, we've created a (trivial) library which you can install by doing:
 
-```shell
+```console
 pip install crossbarconnect
 ```
 
@@ -72,13 +72,13 @@ client.publish("com.myapp.topic1", "Hello, world!", 23)
 
 The app template `pusher` from which we create a Crossbar demo node above also created two Python scripts for testing unsigned requests
 
-```shell
+```console
 python publish.py
 ```
 
 and signed requests
 
-```shell
+```console
 python publish_signed.py
 ```
 
@@ -278,7 +278,7 @@ You can test this using
 
 and pushing from curl:
 
-```shell
+```console
 curl -H "Content-Type: application/json" \
    -d '{"topic": "com.myapp.topic1", "args": ["Hello, world"]}' \
    http://127.0.0.1:8080/

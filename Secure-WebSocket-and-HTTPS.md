@@ -108,13 +108,13 @@ EC crypto is fully supported by **Crossbar**.io, if the underlying OpenSSL libra
 
 You can check like this:
 
-```shell
+```console
 openssl ecparam -list_curves
 ```
 
 To install pyOpenSSL trunk (since 0.15 isn't released yet - 2014/07/09):
 
-```shell
+```console
 cd ~
 git clone git@github.com:pyca/pyopenssl.git
 cd pyopenssl
@@ -302,7 +302,7 @@ verify the CA certificate fingerprint:
 
 You can use `openssl client` command to check your server in the end:
 
-```shell
+```console
 oberstet@corei7ub1310:~/scm/3rdparty/openssl$ ~/openssl/bin/openssl s_client -brief -connect demo.crossbar.io:443
 depth=1 C = IL, O = StartCom Ltd., OU = Secure Digital Certificate Signing, CN = StartCom Class 1 Primary Intermediate Server CA
 verify error:num=20:unable to get local issuer certificate

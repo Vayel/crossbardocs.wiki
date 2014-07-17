@@ -9,14 +9,14 @@ This is a reliable, quick way of installation that does not require supervisor r
 
 After a fresh install of Linux (we use Ubuntu 14.04 LTS 64-bit Server), first update your system (recommended):
 
-```shell
+```console
 sudo apt-get update
 sudo apt-get -y dist-upgrade
 ```
 
 and reboot. Then install some build tools:
 
-```shell
+```console
 sudo apt-get -y install build-essential libssl-dev libffi-dev \
    libreadline-dev libbz2-dev libsqlite3-dev libncurses5-dev
 ```
@@ -33,7 +33,7 @@ Now continue to build for:
 
 After the [prepare-step](#prepare), build Python from vanilla sources and install it to your home directory:
 
-```shell
+```console
 cd $HOME
 wget https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz
 tar xvf Python-2.7.8.tar.xz
@@ -45,20 +45,20 @@ make install
 
 Install [Pip](https://pypi.python.org/pypi/pip):
 
-```shell
+```console
 wget https://bootstrap.pypa.io/get-pip.py
 ~/python278/bin/python get-pip.py
 ```
 
 Now, to install Crossbar from [PyPi](https://pypi.python.org/pypi/crossbar):
 
-```shell
+```console
 ~/python278/bin/pip install crossbar[tls,msgpack,manhole,system]
 ```
 
 **or** install Crossbar directly from [GitHub](https://github.com/crossbario/crossbar):
 
-```shell
+```console
 cd $HOME
 git clone git@github.com:crossbario/crossbar.git
 cd crossbar/crossbar
@@ -72,13 +72,13 @@ Note: Generally, you should only use *tagged* versions from the source tree. The
 
 Check the Crossbar installation:
 
-```shell
+```console
 ~/python278/bin/crossbar version
 ```
 
 which should output something like
 
-```shell
+```console
 Crossbar.io software versions:
 
 Crossbar.io     : 0.9.6-2
@@ -91,7 +91,7 @@ XOR Masker      : autobahn
 
 If everything went fine, add the following to your `$HOME/.profile`:
 
-```shell
+```console
 export PATH=${HOME}/python278/bin:${PATH}
 ```
 
@@ -99,7 +99,7 @@ export PATH=${HOME}/python278/bin:${PATH}
 
 After the [prepare-step](#prepare), install PyPy to your home directory:
 
-```shell
+```console
 cd $HOME
 wget https://bitbucket.org/pypy/pypy/downloads/pypy-2.3-linux64.tar.bz2
 tar xvjf pypy-2.3-linux64.tar.bz2
@@ -107,20 +107,20 @@ tar xvjf pypy-2.3-linux64.tar.bz2
 
 Install [Pip](https://pypi.python.org/pypi/pip):
 
-```shell
+```console
 wget https://bootstrap.pypa.io/get-pip.py
 ~/pypy-2.3-linux64/bin/pypy get-pip.py
 ```
 
 Now, to install Crossbar from [PyPi](https://pypi.python.org/pypi/crossbar):
 
-```shell
+```console
 ~/pypy-2.3-linux64/bin/pip install crossbar[tls,msgpack,manhole,system]
 ```
 
 **or** install Crossbar directly from [GitHub](https://github.com/crossbario/crossbar):
 
-```shell
+```console
 cd $HOME
 git clone git@github.com:crossbario/crossbar.git
 cd crossbar/crossbar
@@ -134,13 +134,13 @@ Note: Generally, you should only use *tagged* versions from the source tree. The
 
 Check the Crossbar installation:
 
-```shell
+```console
 ~/pypy-2.3-linux64/bin/crossbar version
 ```
 
 which should output something like
 
-```shell
+```console
 Crossbar.io software versions:
 
 Crossbar.io     : 0.9.6-2
@@ -153,6 +153,6 @@ XOR Masker      : autobahn
 
 If everything went fine, add the following to your `$HOME/.profile`:
 
-```shell
+```console
 export PATH=${HOME}/pypy-2.3-linux64/bin:${PATH}
 ```

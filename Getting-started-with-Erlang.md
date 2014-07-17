@@ -13,7 +13,7 @@ We will run the whole application with **Crossbar**.io serving as a WAMP router,
 
 Install [Erlang](http://www.erlang.org/):
 
-```shell
+```console
 sudo apt-get install erlang
 ```
 
@@ -21,7 +21,7 @@ sudo apt-get install erlang
 
 To create a new **Crossbar**.io node and generate a [Erlang](http://www.erlang.org/) / [Erwa](https://github.com/bwegh/erwa) based "Hello world!" example application:
 
-```shell
+```console
 crossbar init --template hello:erlang --appdir $HOME/hello
 ```
 
@@ -31,7 +31,7 @@ This will initialize a new node and application under `$HOME/hello` using the ap
 
 You should see the application template being initialized:
 
-```shell
+```console
 oberstet@vbox-ubuntu1310:~$ crossbar init --template hello:erlang --appdir $HOME/hello
 Crossbar.io application directory '/home/oberstet/hello' created
 Initializing application template 'hello:erlang' in directory '/home/oberstet/hello'
@@ -61,7 +61,7 @@ Now build the Erlang/Erwa client by entering 'make', start Crossbar using 'cross
 
 To build the example:
 
-```shell
+```console
 cd $HOME/hello
 make
 ```
@@ -70,14 +70,14 @@ make
 
 Start your new **Crossbar**.io node using:
 
-```shell
+```console
 cd $HOME/hello
 crossbar start
 ```
 
 You should see the node starting:
 
-```shell
+```console
 oberstet@vbox-ubuntu1310:~/hello$ crossbar start
 2014-06-25 23:32:54+0200 [Controller   7097] Log opened.
 2014-06-25 23:32:54+0200 [Controller   7097] ============================== Crossbar.io ==============================

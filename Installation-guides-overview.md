@@ -1,6 +1,6 @@
 To install Crossbar.io all you'll often need to do is
 
-```shell
+```console
 pip install crossbar
 ```
 

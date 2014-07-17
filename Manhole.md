@@ -53,7 +53,7 @@ The `users` parameter defines authorized users and their passwords.
 
 Given above config, you can then log into the Worker via SSH:
 
-```shell
+```console
 ssh -p 6022 oberstet@127.0.0.1
 ``` 
 

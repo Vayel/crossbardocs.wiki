@@ -126,7 +126,7 @@ This will run a WAMP router for frontends to connect, and run an embedded WAMP s
 
 Here is log output
 
-```shell
+```console
 $ crossbar start
 2014-03-25 16:54:59+0100 [Controller 11104] Log opened.
 2014-03-25 16:54:59+0100 [Controller 11104] ============================== Crossbar.io ==============================
@@ -233,7 +233,7 @@ The application component will run in a separate process that connects over loop
 
 Here is log output:
 
-```shell
+```console
 $ crossbar start
 2014-03-25 17:00:58+0100 [Controller 8316] Log opened.
 2014-03-25 17:00:58+0100 [Controller 8316] ============================== Crossbar.io ==============================
@@ -365,7 +365,7 @@ This node will run a single application host process with our application compon
 
 Here is log output from the first node (the router):
 
-```shell
+```console
 $ crossbar start
 2014-03-25 17:09:08+0100 [Controller 5468] Log opened.
 2014-03-25 17:09:08+0100 [Controller 5468] ============================== Crossbar.io ==============================
@@ -393,7 +393,7 @@ $ crossbar start
 
 And here is log output from the second node (Python component host):
 
-```shell
+```console
 $ crossbar start
 2014-03-25 17:09:23+0100 [Controller 8176] Log opened.
 2014-03-25 17:09:23+0100 [Controller 8176] ============================== Crossbar.io ==============================

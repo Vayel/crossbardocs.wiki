@@ -30,19 +30,19 @@ pypy get-pip.py
 
 To install **Crossbar**.io with minimal (required) dependencies:
 
-```shell
+```console
 pip install crossbar
 ```
 
 To install **Crossbar**.io with all additional (optional) dependencies:
 
-```shell
+```console
 pip install crossbar[tls,msgpack,manhole,system]
 ```
 
 To check the installation:
 
-```shell
+```console
 [oberstet@tvd_build_txpypy ~]$ crossbar version
 
 Crossbar.io software versions:

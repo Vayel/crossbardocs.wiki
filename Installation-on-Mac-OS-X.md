@@ -48,7 +48,7 @@ virtualenv -p ~/pypy-2.2.1-osx64/bin/pypy my-pypy-env
 
 The virtualenv comes with its own pip, so it is easy to continue with the step _Installing **Crossbar.io**_ after the virtualenv has been activated:
 
-```shell
+```console
 cd my-pypy-env
 source bin/activate
 ```
@@ -56,7 +56,7 @@ source bin/activate
 ## Installing **Crossbar.io**
 Fingers crossed now, and:
 
-```shell
+```console
 pip install crossbar
 ```
 
@@ -64,7 +64,7 @@ will give you no errors!
 
 The latter will install **Crossbar**.io with minimal (required) dependencies. To install **Crossbar**.io with all additional (optional) dependencies:
 
-```shell
+```console
 pip install crossbar[tls,msgpack,manhole,system]
 ```
 

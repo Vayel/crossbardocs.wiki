@@ -6,7 +6,7 @@ The following is a minimalistic example showing how to send and receive events i
 
 **1. Create a new Crossbar.io node**
 
-```shell
+```console
 cd $HOME
 mkdir test1
 cd test1
@@ -15,7 +15,7 @@ crossbar init
 
 **2. Create a file `$HOME/test1/index.html`**
 
-```shell
+```console
 cd $HOME/test1
 touch index.html
 ```
@@ -89,14 +89,14 @@ and insert the following contents
 
 Start **Crossbar**.io
 
-```shell
+```console
 cd $HOME/test1
 crossbar start
 ```
 
 **Crossbar**.io will log to console while starting:
 
-```shell
+```console
 oberstet@COREI7 ~/test1
 $ crossbar start
 2014-04-02 13:46:44+0200 [Controller 2596] Log opened.
