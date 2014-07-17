@@ -52,6 +52,7 @@ To start your node, run 'crossbar start --cbdir /home/oberstet/hello/.crossbar'
 Start your new **Crossbar**.io node:
 
 ```console
+oberstet@vbox-ubuntu1310:~$ cd hello
 oberstet@vbox-ubuntu1310:~/hello$ crossbar start
 2014-06-25 21:19:58+0200 [Controller   4983] Log opened.
 2014-06-25 21:19:58+0200 [Controller   4983] ============================== Crossbar.io ==============================
