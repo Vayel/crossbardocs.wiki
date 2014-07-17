@@ -1,12 +1,12 @@
 **Quick Links** - Crossbar.io Web Services:
 
- 1. [[Static Web Service|Static Web Service]]
- 1. [[Web Redirection Service|Web Redirection Service]]
- 1. [[JSON Value Service|JSON Value Service]]
- 1. [[CGI Script Service|CGI Script Service]]
- 1. [[WSGI Host Service|WSGI Host Service]]
- 1. [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
- 1. [[HTTP Pusher Service|HTTP Pusher Service]]
+ 1. [Static Web Service](Static Web Service)
+ 1. [Web Redirection Service](Web Redirection Service)
+ 1. [JSON Value Service](JSON Value Service)
+ 1. [CGI Script Service](CGI Script Service)
+ 1. [WSGI Host Service](WSGI Host Service)
+ 1. [WAMP Long-Poll Service](WAMP Long-Poll Service)
+ 1. [HTTP Pusher Service](HTTP Pusher Service)
 
 ## Introduction
 
@@ -58,13 +58,13 @@ The Web transport has a couple of parameters:
  3. `paths` is a dictionary for configuring services on subpaths (*required* - see below). 
  4. `options` is an optional dictionary for additional transport wide configuration:
 
-option | description
----|---
-**`access_log`** | set to `true` to enable Web access logging (default: **false**)
-**`display_tracebacks`** | set to `true` to enable rendering of Python tracebacks (default: **false**)
-**`hsts`** | set to `true` to enable [HTTP Strict Transport Security (HSTS)](http://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) (only applicable when using a TLS endpoint) (default: **false**)
-**`hsts_max_age`** | for HSTS, use this maximum age (only applicable when using a TLS endpoint). (default: **31536000**)
-**`hixie76_aware`** | set to `true` to support use of WebSocket Hixie-76 on any path services configured (default: **false**)
+option ]( description
+---](---
+**`access_log`** ]( set to `true` to enable Web access logging (default: **false**)
+**`display_tracebacks`** ]( set to `true` to enable rendering of Python tracebacks (default: **false**)
+**`hsts`** ]( set to `true` to enable [HTTP Strict Transport Security (HSTS)](http://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) (only applicable when using a TLS endpoint) (default: **false**)
+**`hsts_max_age`** ]( for HSTS, use this maximum age (only applicable when using a TLS endpoint). (default: **31536000**)
+**`hixie76_aware`** ]( set to `true` to support use of WebSocket Hixie-76 on any path services configured (default: **false**)
 
 ## Web Transport Services
 
@@ -102,13 +102,13 @@ If present, the URL in the WebSocket part of the configuration MUST include the 
 
 **Crossbar**.io implements multiple subpath services for use with Web transports:
 
- 1. [[Static Web Service|Static Web Service]]
- 1. [[Web Redirection Service|Web Redirection Service]]
- 1. [[JSON Value Service|JSON Value Service]]
- 1. [[CGI Script Service|CGI Script Service]]
- 1. [[WSGI Host Service|WSGI Host Service]]
- 1. [[WAMP Long-Poll Service|WAMP Long-Poll Service]]
- 1. [[HTTP Pusher Service|HTTP Pusher Service]]
+ 1. [Static Web Service](Static Web Service)
+ 1. [Web Redirection Service](Web Redirection Service)
+ 1. [JSON Value Service](JSON Value Service)
+ 1. [CGI Script Service](CGI Script Service)
+ 1. [WSGI Host Service](WSGI Host Service)
+ 1. [WAMP Long-Poll Service](WAMP Long-Poll Service)
+ 1. [HTTP Pusher Service](HTTP Pusher Service)
 
 The WebSocket subpath service runs a WebSocket transport as part of a Web transport on a URL subpath.
 

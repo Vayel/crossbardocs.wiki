@@ -1,6 +1,6 @@
 [**Crossbar**.io](http://crossbar.io/) allows to integrate application components running on [Python](http://python.org/) into a WAMP based system.
 
-Application components use [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython) to connect to **Crossbar**.io.
+Application components use [**Autobahn**](Python](https://github.com/tavendo/AutobahnPython) to connect to **Crossbar**.io.
 
 The following is a step-by-step guide that shows how to run Python-based application components in a **Crossbar**.io connected system.
 

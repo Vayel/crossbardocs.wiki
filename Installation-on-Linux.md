@@ -105,4 +105,4 @@ pip install -U crossbar
 
 ## Next
 
-Ready to go? Please follow the [[First Steps|First Steps]].
+Ready to go? Please follow the [First Steps](First Steps).

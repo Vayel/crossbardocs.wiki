@@ -20,7 +20,7 @@ Application components can freely talk to each other, completely unaware of the 
 
 *More information:*
 
- * [[Choose your Weapon|Choose your Weapon]] - Getting started with Crossbar.io in different languages.
+ * [Choose your Weapon](Choose your Weapon) - Getting started with Crossbar.io in different languages.
 
 _____________
 
@@ -55,7 +55,7 @@ In fact (depending on what dependencies your code has) you can write functions t
 
 *More information:*
 
- * [[Getting started with NodeJS|Getting started with NodeJS]]
+ * [Getting started with NodeJS](Getting started with NodeJS)
  * [AutobahnJS](https://github.com/tavendo/AutobahnJS)
 
 _____________
@@ -98,7 +98,7 @@ Which means it'll work from e.g.
 
 *More information:*
 
-* [[Using the REST to WebSocket Pusher]]
+* [Using the REST to WebSocket Pusher)
 
 _____________
 <br>
@@ -134,5 +134,5 @@ _____________
 
 * [Arduino Yun with Autobahn](http://tavendo.com/blog/post/arduino-yun-with-autobahn/)
 * [Getting started with the RaspberryPi and Autobahn](http://tavendo.com/blog/post/pypy-on-the-pi/)
-* [[Crossbar.io Architecture|Architecture]]
+* [Crossbar.io Architecture](Architecture)
 * [Why WAMP?](http://wamp.ws/why/)

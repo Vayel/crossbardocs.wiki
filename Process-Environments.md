@@ -25,10 +25,10 @@ Here is an example Guest process:
 
 The `options.env` dictionary has the following configuration parameters:
 
-option | description
----|---
-**`inherit`** | If `True`, inherit the complete controller enviroment. If `False`, don't inherit anything. If a list, only inherit the list of enviroment variables given (default: **True**)
-**`vars`** | A dictionary of environment variables to set in the worker, e.g. `{"FOOBAR": "big"}` (default: **{}**)
+option ]( description
+---](---
+**`inherit`** ]( If `True`, inherit the complete controller enviroment. If `False`, don't inherit anything. If a list, only inherit the list of enviroment variables given (default: **True**)
+**`vars`** ]( A dictionary of environment variables to set in the worker, e.g. `{"FOOBAR": "big"}` (default: **{}**)
 
 
 `options.env` allows you to control the environment that the process will run under.

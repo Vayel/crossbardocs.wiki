@@ -31,7 +31,7 @@ The Python component has a couple of parameters:
 3. `router`: the router to connect to - see below (*required*)
 4. `options`: an optional dictionary for additional process wide configuration:
 
-Option | Description
-----|----
-**`pythonpath`** | optional list of paths to add to PYTHONPATH module search path, e.g. `".."` (relative to node directory) or `"/home/joe/myapp/"`
-**`cpu_affinity`** | optional list of CPU IDs to set process affinity to, e.g. `[1, 2]`
+Option ]( Description
+----](----
+**`pythonpath`** ]( optional list of paths to add to PYTHONPATH module search path, e.g. `".."` (relative to node directory) or `"/home/joe/myapp/"`
+**`cpu_affinity`** ]( optional list of CPU IDs to set process affinity to, e.g. `[1, 2]`

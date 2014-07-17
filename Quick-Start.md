@@ -11,7 +11,7 @@ To install Crossbar.io with *all optional* parts as well, do
 pip install crossbar[tls,msgpack,manhole,system]
 ```
 
-If you run into issues with installation you might check out [[these guides for specific operating systems|Installation guides overview]].
+If you run into issues with installation you might check out [these guides for specific operating systems](Installation guides overview).
 
 When successful, the installation will have created a `crossbar` command line tool. You can verify the install by doing:
 
@@ -69,7 +69,7 @@ When initializing an application template, a directory will be created with a co
 
 Here, `./.crossbar/config.json` is a configuration file for a Crossbar.io node while the other file are for the application itself.
 
-For further information about getting started with specific languages, see this [[overview|Choose your weapon]].
+For further information about getting started with specific languages, see this [overview](Choose your weapon).
 
 ## Run the App
 
@@ -93,10 +93,10 @@ You can find the backend code in `./hello/hello.py` (for the Python variant) and
 
 ## What now?
 
-Go to [[First Steps]] to learn about the Crossbar.io command line tool or jump into one of the language specific getting starteds:
+Go to [First Steps) to learn about the Crossbar.io command line tool or jump into one of the language specific getting starteds:
 
-  * [[Getting started with Python|Getting started with Python]]
-  * [[Getting started with NodeJS|Getting started with NodeJS]]
-  * [[Getting started with C++|Getting started with Cplusplus]]
-  * [[Getting started with Erlang|Getting started with Erlang]]
-  * [[Getting started with PHP|Getting started with PHP]]
+  * [Getting started with Python](Getting started with Python)
+  * [Getting started with NodeJS](Getting started with NodeJS)
+  * [Getting started with C++](Getting started with Cplusplus)
+  * [Getting started with Erlang](Getting started with Erlang)
+  * [Getting started with PHP](Getting started with PHP)

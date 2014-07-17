@@ -46,15 +46,15 @@ Here is an *Endpoint* that is listening on TCP port 8080 (on all network interfa
 
 TCP listening *Endpoints* can be configured using the following parameters:
 
-Option | Description
------|------
-**`type`** | must be `"tcp"` (*required*)
-**`port`** | the TCP port to listen on (*required*)
-**`version`** | the IP protocol version to speak - either `4` or `6` (default: **4**)
-**`interface`** | optional interface to listen on, e.g. `127.0.0.1` to only listen on IPv4 loopback or `::1` to only listen on IPv6 loopback.
-**`backlog`** | optional accept queue depth of listening endpoints (default: **50**)
-**`shared`** | flag which controls sharing the socket between multiple workers - this currently only works on Linux >= 3.9 (default: **false**)
-**`tls`** | optional endpoint TLS configuration
+Option ]( Description
+-----](------
+**`type`** ]( must be `"tcp"` (*required*)
+**`port`** ]( the TCP port to listen on (*required*)
+**`version`** ]( the IP protocol version to speak - either `4` or `6` (default: **4**)
+**`interface`** ]( optional interface to listen on, e.g. `127.0.0.1` to only listen on IPv4 loopback or `::1` to only listen on IPv6 loopback.
+**`backlog`** ]( optional accept queue depth of listening endpoints (default: **50**)
+**`shared`** ]( flag which controls sharing the socket between multiple workers - this currently only works on Linux >= 3.9 (default: **false**)
+**`tls`** ]( optional endpoint TLS configuration
 
 #### TCP Connecting Endpoints
 
@@ -70,14 +70,14 @@ Here is an *Endpoint* that is connecting over TCP to `localhost` on port 8080:
 
 TCP connecting *Endpoints* can be configured using the following parameters:
 
-Option | Description
------|------
-**`type`** | must be `"tcp"` (*required*)
-**`host`** | the host IP or hostname to connect to (*required*)
-**`port`** | the TCP port to connect to (*required*)
-**`version`** | the IP protocol version to speak - either `4` or `6` (default: **4**)
-**`timeout`** | optional connection timeout in seconds (default: **10**)
-**`tls`** | optional endpoint TLS configuration
+Option ]( Description
+-----](------
+**`type`** ]( must be `"tcp"` (*required*)
+**`host`** ]( the host IP or hostname to connect to (*required*)
+**`port`** ]( the TCP port to connect to (*required*)
+**`version`** ]( the IP protocol version to speak - either `4` or `6` (default: **4**)
+**`timeout`** ]( optional connection timeout in seconds (default: **10**)
+**`tls`** ]( optional endpoint TLS configuration
 
 ### Unix Domain Sockets
 
@@ -98,11 +98,11 @@ Here is an *Endpoint* that is listening on Unix domain socket `/tmp/socket1`:
 
 Unix domain socket listening *Endpoints* can be configured using the following parameters:
 
-Option | Description
------|------
-**`type`** | must be `"unix"` (*required*)
-**`path`** | absolute or relative path (relative to node directory) of Unix domain socket (*required*)
-**`backlog`** | optional accept queue depth of listening endpoints (default: **50**)
+Option ]( Description
+-----](------
+**`type`** ]( must be `"unix"` (*required*)
+**`path`** ]( absolute or relative path (relative to node directory) of Unix domain socket (*required*)
+**`backlog`** ]( optional accept queue depth of listening endpoints (default: **50**)
 
 #### Unix Domain Socket Connecting Endpoints
 
@@ -117,8 +117,8 @@ Here is an *Endpoint* that is connecting over Unix domain socket `/tmp/socket1`:
 
 Unix domain socket *Endpoints* can be configured using the following parameters:
 
-Option | Description
------|------
-**`type`** | must be `"unix"` (*required*)
-**`path`** | absolute or relative path (relative to node directory) of Unix domain socket (*required*)
-**`timeout`** | optional connection timeout in seconds (default: **10**)
+Option ]( Description
+-----](------
+**`type`** ]( must be `"unix"` (*required*)
+**`path`** ]( absolute or relative path (relative to node directory) of Unix domain socket (*required*)
+**`timeout`** ]( optional connection timeout in seconds (default: **10**)

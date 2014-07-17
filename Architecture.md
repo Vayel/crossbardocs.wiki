@@ -41,9 +41,9 @@ The *Controller* is manages, controls and monitors the **Crossbar**.io node.
 *Native Workers* are WAMP *Routers* and WAMP *Containers*. 
 
 * *Routers* provide WAMP call and event routing services for applications and provide the core of **Crossbar**.io functionality. 
-* *Containers* can host application components written in Python (using [**Autobahn**|Python](https://github.com/tavendo/AutobahnPython) on [Twisted](http://twistedmatrix.com/)), i.e. what Crossbar.io is implemented on.
+* *Containers* can host application components written in Python (using [**Autobahn**](Python](https://github.com/tavendo/AutobahnPython) on [Twisted](http://twistedmatrix.com/)), i.e. what Crossbar.io is implemented on.
 
-*Guest Workers* are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components written in languages other than Python (or running on asyncio, not Twisted). E.g. a *Guest* might be a program written in C++ using [**Autobahn**|Cpp](https://github.com/tavendo/AutobahnCpp) or JavaScript using [**Autobahn**|JS](https://github.com/tavendo/AutobahnJS), connecting back to a WAMP router running inside a *Native Worker*.
+*Guest Workers* are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components written in languages other than Python (or running on asyncio, not Twisted). E.g. a *Guest* might be a program written in C++ using [**Autobahn**](Cpp](https://github.com/tavendo/AutobahnCpp) or JavaScript using [**Autobahn**](JS](https://github.com/tavendo/AutobahnJS), connecting back to a WAMP router running inside a *Native Worker*.
 
 
 ## Controller
@@ -54,7 +54,7 @@ A Crossbar.io node runs from a *node directory*, which contains (among other thi
 
 A node always runs a (single) node controller process. The node controller dynamically starts, monitors and stops worker processes. Node worker processes include *Routers*, *Containers* and *Guests*. These are described below.
 
-A node may optionally connect to an uplink management service for remote management and monitoring. This is possible since Crossbar.io exposes all its services via WAMP (see [[Management-API|Management-API]].
+A node may optionally connect to an uplink management service for remote management and monitoring. This is possible since Crossbar.io exposes all its services via WAMP (see [Management-API](Management-API).
 
 
 ## Routers

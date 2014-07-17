@@ -56,10 +56,10 @@ A **Static Web Service** has a couple of options you can configure using an `opt
 
 The available options are:
 
-option | description
----|---
-**`enable_directory_listing`** | set to `true` to enable rendering of directory listings (default: **false**)
-**`mime_types`** | a dictionary of (additional) MIME types to set, e.g. `{".jgz": "text/javascript", ".svg": "image/svg+xml"}` (default: **{}**)
+option ]( description
+---](---
+**`enable_directory_listing`** ]( set to `true` to enable rendering of directory listings (default: **false**)
+**`mime_types`** ]( a dictionary of (additional) MIME types to set, e.g. `{".jgz": "text/javascript", ".svg": "image/svg+xml"}` (default: **{}**)
 
 You can also put (another) **Static Web Service** on a **subpath** serving assets from a directory and this directory can be different from the base directory of the containing **Web Transport**:
 

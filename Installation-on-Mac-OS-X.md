@@ -1,6 +1,6 @@
 ## Prerequisites
 
-It is possible to run **Crossbar.io** based on the CPython interpreter, but running on the PyPy infrastructure has speed advantages. Have a try for yourself, e.g. using [[virtualenv|http://www.virtualenv.org/en/latest/]]!
+It is possible to run **Crossbar.io** based on the CPython interpreter, but running on the PyPy infrastructure has speed advantages. Have a try for yourself, e.g. using [virtualenv](http://www.virtualenv.org/en/latest/)!
 
 ### Running under CPython
 
@@ -14,7 +14,7 @@ Continue with the step _Installing **Crossbar.io**_
 
 These instructions have largely been tested with PyPy 2.2.1 on Mac OS X v10.9.2.
 
-Download [[the Mac OS X version of PyPy 2.2.1|https://bitbucket.org/pypy/pypy/downloads/pypy-2.2.1-osx64.tar.bz2]] (or find a newer version in https://bitbucket.org/pypy/pypy/downloads).
+Download [the Mac OS X version of PyPy 2.2.1](https://bitbucket.org/pypy/pypy/downloads/pypy-2.2.1-osx64.tar.bz2) (or find a newer version in https://bitbucket.org/pypy/pypy/downloads).
 
 Let's extract it into your $HOME.
 
@@ -93,4 +93,4 @@ pip install -U crossbar
 ```
 
 ## Next
-Ready to go? Please follow the [[First Steps|First Steps]].
+Ready to go? Please follow the [First Steps](First Steps).

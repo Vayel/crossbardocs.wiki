@@ -28,11 +28,11 @@ A *Router* is configured as a *Worker* process of `type == "router"`:
 
 For the available `options` with *Routers*, please see
 
-1. [[Native Worker Options|Native Worker Options]]
-2. [[Process Environments|Process Environments]]
+1. [Native Worker Options](Native Worker Options)
+2. [Process Environments](Process Environments)
 
 *Read more*
 
-* [[Router Realms]]
-* [[Router Transports]]
-* [[Router Components]]
+* [Router Realms)
+* [Router Transports)
+* [Router Components)

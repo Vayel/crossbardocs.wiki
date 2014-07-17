@@ -15,7 +15,7 @@ Install [PHP](http://www.php.net/) and [Composer](https://getcomposer.org/):
 
 ```console
 sudo apt-get install php5 php5-json curl
-curl -s http://getcomposer.org/installer | php
+curl -s http://getcomposer.org/installer ]( php
 sudo mv composer.phar /usr/local/bin/composer
 ```
 
@@ -101,8 +101,8 @@ oberstet@ubuntu1404:~/hello$ crossbar start
 2014-06-25 15:34:24+0200 [Guest       28912] Received: [17,1471889554670221,2585505197144630]
 2014-06-25 15:34:24+0200 [Guest       28912] Publish Acknowledged!
 2014-06-25 15:34:24+0200 [Guest       28912] Received: [65,1471889554673262,8658327088018463]
-2014-06-25 15:34:24+0200 [Guest       28912] Received: [68,4406464655528414,8658327088018463,{},[2,3]]
-2014-06-25 15:34:24+0200 [Guest       28912] Received: [50,1471889554675782,{},[5]]
+2014-06-25 15:34:24+0200 [Guest       28912] Received: [68,4406464655528414,8658327088018463,{},[2,3)
+2014-06-25 15:34:24+0200 [Guest       28912] Received: [50,1471889554675782,{},[5)
 2014-06-25 15:34:24+0200 [Guest       28912] Result: 5
 ...
 ```

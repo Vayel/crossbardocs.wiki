@@ -113,24 +113,24 @@ The *HTTP Pusher* is configured on a path of a Web transport - here is part of a
 
 The service dictionary has the following parameters:
 
-option | description
----|---
-**`type`** | MUST be `"pusher"` (*required*)
-**`realm`** | The realm to which the forwarding session is attached that will inject the submitted events, e.g. `"realm1"` (*required*)
-**`role`** | The fixed (authentication) role the forwarding session is authenticated as when attaching to the router-realm, e.g. `"role1"` (*required*)
-**`options`** | A dictionary of options (optional, see below).
+option ]( description
+---](---
+**`type`** ]( MUST be `"pusher"` (*required*)
+**`realm`** ]( The realm to which the forwarding session is attached that will inject the submitted events, e.g. `"realm1"` (*required*)
+**`role`** ]( The fixed (authentication) role the forwarding session is authenticated as when attaching to the router-realm, e.g. `"role1"` (*required*)
+**`options`** ]( A dictionary of options (optional, see below).
 
 The `options` dictionary has the following configuration parameters:
 
-option | description
----|---
-**`key`** | A string that when present provides the *key* from which request signatures are computed. If present, the `secret` must also be provided. E.g. `"myapp1"`.
-**`secret`** | A string with the *secret* from which request signatures are computed. If present, the `key` must also be provided. E.g. `"kkjH68GiuUZ"`).
-**`post_body_limit`** | An integer when present limits the length of a HTTP/POST body that will be accepted. If the request body exceed this limit, the request is rejected. If 0, accept unlimited length. (default: **0**)
-**`timestamp_delta_limit`** | An integer when present limits the difference between a signature's timestamp and current time. If 0, allow any divergence. (default: **0**).
-**`require_ip`** | A list of strings with single IP addresses or IP networks. When given, only clients with an IP from the designated list are accepted. Otherwise a request is denied. E.g. `["192.168.1.1/255.255.255.0", "127.0.0.1"]` (default: **-**).
-**`require_tls`** | A flag that indicates if only requests running over TLS are accepted. (default: **false**).
-**`debug`** | A boolean that activates debug output for this service. (default: **false**).
+option ]( description
+---](---
+**`key`** ]( A string that when present provides the *key* from which request signatures are computed. If present, the `secret` must also be provided. E.g. `"myapp1"`.
+**`secret`** ]( A string with the *secret* from which request signatures are computed. If present, the `key` must also be provided. E.g. `"kkjH68GiuUZ"`).
+**`post_body_limit`** ]( An integer when present limits the length of a HTTP/POST body that will be accepted. If the request body exceed this limit, the request is rejected. If 0, accept unlimited length. (default: **0**)
+**`timestamp_delta_limit`** ]( An integer when present limits the difference between a signature's timestamp and current time. If 0, allow any divergence. (default: **0**).
+**`require_ip`** ]( A list of strings with single IP addresses or IP networks. When given, only clients with an IP from the designated list are accepted. Otherwise a request is denied. E.g. `["192.168.1.1/255.255.255.0", "127.0.0.1"]` (default: **-**).
+**`require_tls`** ]( A flag that indicates if only requests running over TLS are accepted. (default: **false**).
+**`debug`** ]( A boolean that activates debug output for this service. (default: **false**).
 
 
 ## Requests
@@ -168,7 +168,7 @@ Signed requests work like unsigned requests, but have the following additional q
 The signature computed as the Base64 encoding of the following value:
 
 ```
-HMAC[SHA256]_{secret} (key | timestamp | seq | nonce | body)
+HMAC[SHA256]_{secret} (key ]( timestamp ]( seq ]( nonce ]( body)
 ```
 
 Here, `secret` is the secret shared between the pushing application and Crossbar. This value will never travel the wire.
@@ -176,7 +176,7 @@ Here, `secret` is the secret shared between the pushing application and Crossbar
 The **HMAC[SHA256]** is computed w.r.t. the `secret`, and over the concatenation
 
 ```
-key | timestamp | seq | nonce | body
+key ]( timestamp ]( seq ]( nonce ]( body
 ```
 
 The `body` is the JSON serialized event. You can look at working code [here](https://github.com/crossbario/crossbarconnect/blob/master/python/lib/crossbarconnect/client.py#L197).

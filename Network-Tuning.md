@@ -42,7 +42,7 @@ Check that you actually got large (`1048576`) FD limit:
 
 	ulimit -n
 
-Probably also check that above `sysctl` settings actually are in place (`sysctl -a | grep ..` or such). I am paranoid.
+Probably also check that above `sysctl` settings actually are in place (`sysctl -a ]( grep ..` or such). I am paranoid.
 
 FIXME: Twisted backlog.
 
