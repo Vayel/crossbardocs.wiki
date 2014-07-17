@@ -63,7 +63,7 @@ Testing will take some time. It runs over 500 test cases. In the end, it'll leav
 
 ```
 oberstet@COREI7 /c/Temp
-$ ls -la reports/servers/ ]( wc -l
+$ ls -la reports/servers/ | wc -l
    1047
 oberstet@COREI7 /c/Temp
 $ ls -la reports/servers/index.html

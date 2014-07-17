@@ -58,13 +58,13 @@ The Web transport has a couple of parameters:
  3. `paths` is a dictionary for configuring services on subpaths (*required* - see below). 
  4. `options` is an optional dictionary for additional transport wide configuration:
 
-option ]( description
----](---
-**`access_log`** ]( set to `true` to enable Web access logging (default: **false**)
-**`display_tracebacks`** ]( set to `true` to enable rendering of Python tracebacks (default: **false**)
-**`hsts`** ]( set to `true` to enable [HTTP Strict Transport Security (HSTS)](http://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) (only applicable when using a TLS endpoint) (default: **false**)
-**`hsts_max_age`** ]( for HSTS, use this maximum age (only applicable when using a TLS endpoint). (default: **31536000**)
-**`hixie76_aware`** ]( set to `true` to support use of WebSocket Hixie-76 on any path services configured (default: **false**)
+option | description
+---|---
+**`access_log`** | set to `true` to enable Web access logging (default: **false**)
+**`display_tracebacks`** | set to `true` to enable rendering of Python tracebacks (default: **false**)
+**`hsts`** | set to `true` to enable [HTTP Strict Transport Security (HSTS)](http://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) (only applicable when using a TLS endpoint) (default: **false**)
+**`hsts_max_age`** | for HSTS, use this maximum age (only applicable when using a TLS endpoint). (default: **31536000**)
+**`hixie76_aware`** | set to `true` to support use of WebSocket Hixie-76 on any path services configured (default: **false**)
 
 ## Web Transport Services
 

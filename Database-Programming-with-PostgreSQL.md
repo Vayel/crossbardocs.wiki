@@ -2,10 +2,10 @@ This chapter covers [PostgreSQL](http://www.postgresql.org/) database programmin
 
 You will need some Python packages to do so. Depending on the Python implementation and the underlying network framework you plan to use, this is what we recommend:
 
-]( Python / Networking Framework ]( [Twisted](http://www.twistedmatrix.com/) ]( [asyncio](https://docs.python.org/3/library/asyncio.html) ](
-]( ----------------------------- ](-------- ]( ------- ](
-]( **[CPython](https://www.python.org/)** ]( [psycopg2](https://pypi.python.org/pypi/psycopg2) + [txpostgres](https://pypi.python.org/pypi/txpostgres) ]( [psycopg2](https://pypi.python.org/pypi/psycopg2) + [aiopg](https://pypi.python.org/pypi/aiopg) ](
-]( **[PyPy](http://pypy.org/)** ]( [psycopg2cffi](https://pypi.python.org/pypi/psycopg2cffi) + [txpostgres](https://pypi.python.org/pypi/txpostgres) ]( [psycopg2cffi](https://pypi.python.org/pypi/psycopg2cffi) + [aiopg](https://pypi.python.org/pypi/aiopg) ](
+]( Python / Networking Framework | [Twisted](http://www.twistedmatrix.com/) | [asyncio](https://docs.python.org/3/library/asyncio.html) ](
+]( ----------------------------- ](-------- | ------- ](
+]( **[CPython](https://www.python.org/)** | [psycopg2](https://pypi.python.org/pypi/psycopg2) + [txpostgres](https://pypi.python.org/pypi/txpostgres) | [psycopg2](https://pypi.python.org/pypi/psycopg2) + [aiopg](https://pypi.python.org/pypi/aiopg) ](
+]( **[PyPy](http://pypy.org/)** | [psycopg2cffi](https://pypi.python.org/pypi/psycopg2cffi) + [txpostgres](https://pypi.python.org/pypi/txpostgres) | [psycopg2cffi](https://pypi.python.org/pypi/psycopg2cffi) + [aiopg](https://pypi.python.org/pypi/aiopg) ](
 
 
 ## Drivers

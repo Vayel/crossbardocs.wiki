@@ -29,21 +29,21 @@ The *Long-Poll Service* is configured on a path of a Web transport - here is par
 
 The service dictionary has the following parameters:
 
-option ]( description
----](---
-**`type`** ]( MUST be `"longpoll"` (*required*)
-**`options`** ]( A dictionary of options (optional, see below).
+option | description
+---|---
+**`type`** | MUST be `"longpoll"` (*required*)
+**`options`** | A dictionary of options (optional, see below).
 
 The `options` dictionary has the following configuration parameters:
 
-option ]( description
----](---
-**`request_timeout`** ]( An integer which determines the timeout in seconds of long-poll requests. If 0, do not timeout. (default: **10**)
-**`session_timeout`** ]( An integer which determines the timeout on inactivity of sessions. If 0, do not timeout. (default: **30**)
-**`queue_limit_bytes`** ]( Limit the number of total queued bytes. If 0, don't enforce a limit. (default: **131072**)
-**`queue_limit_messages`** ]( Limit the number of queued messages. If 0, don't enforce a limit. (default: **100**)
-**`debug`** ]( A boolean that activates debug output for this service. (default: **false**).
-**`debug_transport_id`** ]( If given (e.g. `"kjmd3sBLOUnb3Fyr"`), use this fixed transport ID. (default: **null**).
+option | description
+---|---
+**`request_timeout`** | An integer which determines the timeout in seconds of long-poll requests. If 0, do not timeout. (default: **10**)
+**`session_timeout`** | An integer which determines the timeout on inactivity of sessions. If 0, do not timeout. (default: **30**)
+**`queue_limit_bytes`** | Limit the number of total queued bytes. If 0, don't enforce a limit. (default: **131072**)
+**`queue_limit_messages`** | Limit the number of queued messages. If 0, don't enforce a limit. (default: **100**)
+**`debug`** | A boolean that activates debug output for this service. (default: **false**).
+**`debug_transport_id`** | If given (e.g. `"kjmd3sBLOUnb3Fyr"`), use this fixed transport ID. (default: **null**).
 
 ## Testing
 
