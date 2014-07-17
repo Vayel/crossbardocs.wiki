@@ -1,6 +1,6 @@
 When a **Crossbar**.io node starts, the node controller reads a local configuration from a file and start services as specified in the configuration.
 
-Later, when then node runs, services can be dynamically stopped, reconfigured and started via the WAMP based [[Management API]] exposed by the node controller.
+Later, when then node runs, services can be dynamically stopped, reconfigured and started via the WAMP based [Management API]() exposed by the node controller.
 
 ## Configuration File Location
 
@@ -38,11 +38,11 @@ A configuration is a [JSON](http://www.json.org/) file with two sections: for th
 
 The contents of the `controller` and `workers` section is described in the following pages:
 
-1. [Controller Configuration](Controller-Configuration)
+1. [Controller Configuration](./../Controller-Configuration)
 2. Worker Configuration
-  - [Router Configuration](Router-Configuration)
-  - [Container Configuration](Container-Configuration)
-  - [Guest Configuration](Guest-Configuration)
+  - [Router Configuration](./../Router-Configuration)
+  - [Container Configuration](./../Container-Configuration)
+  - [Guest Configuration](./../Guest-Configuration)
 
 ## Checking a Configuration
 
