@@ -2,7 +2,7 @@
 
 A *Router* is configured as a *Worker* process of `type == "router"`:
 
-```javascript
+```json
 {
    "controller": {
    },
