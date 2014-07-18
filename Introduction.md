@@ -1,14 +1,24 @@
-**Crossbar**.io is a high-performance, robust and secure [WAMP](http://wamp.ws) application router written on top of [AutobahnPython](https://github.com/tavendo/AutobahnPython) and [Twisted](http://twistedmatrix.com) that runs on **Linux**, **\*BSD**, **OSX** and **Windows** under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
+**Crossbar**.io is a unified application router which enables application developers to create powerful systems from loosely coupled application components.
+
+Application components can talk freely to each other, whether running locally or when distributed over different machines using the application messaging services provided by **Crossbar**.io. They communicate using [**WAMP (Web Application Messaging Protocol)**](http://wamp.ws), an open protocol which provides easy to use *remote procedure calls* and *real-time event notifications*.
+
+WAMP libraries exist for multiple languages (currently: [JavaScript](http://autobahn.ws/js) [(2)](https://github.com/KSDaemon/wampy.js), [Python](http://autobahn.ws/python), [C++](https://github.com/tavendo/AutobahnCpp), [PHP](https://github.com/voryx/Thruway), [Objective-C](https://github.com/mogui/MDWamp), [Erlang](https://github.com/bwegh/erwa)), so that application components can be implemented in a language which best fits the purpose.
+
+This enables application architectures such as
+
+![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_integration.png)
+
+([[more application scenarios|Application Scenarios]])
+
+**Crossbar**.io is high-performant, scalable, robust and secure.
+
+It is written on top of [AutobahnPython](https://github.com/tavendo/AutobahnPython) and [Twisted](http://twistedmatrix.com) and runs on **Linux**, **\*BSD**, **OSX** and **Windows** under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
 
 > **Crossbar**.io runs on Twisted (not asyncio - but see below) and is prepared to work with Python 3.3+ as soon as [Twisted support for Python 3](http://twistedmatrix.com/trac/wiki/Plan/Python3) includes all features used.
 
-**Crossbar**.io can **host application components** created using
+*Where to go*
 
-* [AutobahnPython](https://github.com/tavendo/AutobahnPython) with (**) Python 2.7/3.3+ on [Twisted](http://twistedmatrix.com) / [asyncio](https://docs.python.org/3/library/asyncio.html) (see [here](http://autobahn.ws/python/#python-support))
-* [AutobahnJS](https://github.com/tavendo/AutobahnJS) with JavaScript and [NodeJS](http://nodejs.org/)
-* [AutobahnC++](https://github.com/tavendo/AutobahnCpp) with C++ 11 and [Boost/ASIO](http://www.boost.org/)
-* and more like PHP and Erlang
-
-and generally **any program that can talk WAMP** over TCP loopback or Unix domain sockets.
-
-> \**: **Crossbar**.io can run components using a 2nd, parallel Python installation under any variant desired. The Python under which **Crossbar**.io *itself* runs needs to be Python 2.7 / Twisted nevertheless.
+* [[Quick start to installing Crossbar.io and running a template sample app|Quick Start]]
+* [[Learn more about application scenarios|Application Scenarios]]
+* [[Overview of language-specific guides to getting started|Choose your Weapon]]
+* [Try out some demos](https://demo.crossbar.io/)
