@@ -1,4 +1,4 @@
-**Crossbar**.io is a unified application router which enables application developers to create powerful systems from loosely coupled application components.
+**Crossbar**.io is a open source **unified application router** which enables application developers to create powerful systems from loosely coupled application components.
 
 Application components can talk freely to each other, whether running locally or when distributed over different machines using the application messaging services provided by **Crossbar**.io. They communicate using [**WAMP (Web Application Messaging Protocol)**](http://wamp.ws), an open protocol which provides easy to use *remote procedure calls* and *real-time event notifications*.
 
