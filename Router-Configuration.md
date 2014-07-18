@@ -33,6 +33,6 @@ For the available `options` with *Routers*, please see
 
 *Read more*
 
-* [Router Realms)
-* [Router Transports)
-* [Router Components)
+* [Router Realms]
+* [Router Transports]
+* [Router Components]
