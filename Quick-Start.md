@@ -2,47 +2,49 @@
 
 Get [Python 2](http://python.org) (or [PyPy](http://pypy.org/)) and install Crossbar.io with *required* dependencies using [pip](https://pip.pypa.io/)
 
-```console
+```sh
 pip install crossbar
 ```
 To install Crossbar.io with *all optional* parts as well, do
 
-```console
+```sh
 pip install crossbar[tls,msgpack,manhole,system]
 ```
 
 If you run into issues with installation you might check out [these guides for specific operating systems](Installation guides overview).
 
+## Test the Installation
+
 When successful, the installation will have created a `crossbar` command line tool. You can verify the install by doing:
 
 ```console
-$ crossbar version
+oberstet@ubuntu1404:~$ crossbar version
 
 Crossbar.io software versions:
 
-Crossbar.io     : 0.9.5
+Crossbar.io     : 0.9.6
 Autobahn        : 0.8.10
-Twisted         : 13.2.0-IOCPReactor
-Python          : 2.7.6
-UTF8 Validator  : wsaccel-0.6.2
-XOR Masker      : wsaccel-0.6.2
+Twisted         : 14.0.0-EPollReactor
+Python          : 2.7.7
+UTF8 Validator  : autobahn
+XOR Masker      : autobahn
 ```
 
 which lists the software versions of some Crossbar.io components.
 
-## Create an App
+## Create an Application
 
 The Crossbar.io command line tool `crossbar` can generate complete, ready-to-run application templates to get you started quickly.
 
 To create a *Hello world!* application with a HTML5/JavaScript frontend and *Python backend*:
 
-```console
+```sh
 crossbar init --template hello:python --appdir hello
 ```
 
 or to create the application with a *NodeJS backend*:
 
-```console
+```sh
 crossbar init --template hello:nodejs --appdir hello
 ```
 
@@ -50,13 +52,13 @@ crossbar init --template hello:nodejs --appdir hello
 
 To get a list of available templates:
 
-```console
+```sh
 crossbar templates
 ```
 
 When initializing an application template, a directory will be created with a couple of files prefilled. E.g. the Python variant of the application template will create the following files:
 
-```console
+```sh
 ./.crossbar/config.json
 ./hello/hello.py
 ./hello/web/autobahn.min.js
@@ -71,17 +73,17 @@ Here, `./.crossbar/config.json` is a configuration file for a Crossbar.io node w
 
 For further information about getting started with specific languages, see this [overview](Choose your weapon).
 
-## Run the App
+## Run the Application
 
 To start the **Crossbar**.io node switch to the application directory
 
-```console
+```sh
 cd hello
 ```
 
 and do
 
-```console
+```sh
 crossbar start
 ```
 

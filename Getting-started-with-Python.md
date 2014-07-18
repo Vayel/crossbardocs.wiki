@@ -86,7 +86,7 @@ Open [`http://localhost:8080/`](http://localhost:8080/) in your browser. When yo
 
 ![WAMP client running in browser](https://raw.githubusercontent.com/crossbario/crossbar/master/docs/shots/hello_python.png)
 
-Hooray! That means: it works;)
+**Hooray! That means: it works;)**
 
 You have just watched the Python backend component talking to the JavaScript frontend component and vice-versa. The calls and events were exchanged over [WAMP](http://wamp.ws/) and routed by **Crossbar**.io between the application components.
 

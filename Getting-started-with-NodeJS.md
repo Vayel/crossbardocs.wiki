@@ -19,12 +19,12 @@ Install [NodeJS](http://nodejs.org/) and the [Node package manager](https://www.
 
 As an example, on Linux/BSD systems, do
 
-```console
+```sh
 sudo apt-get -y install nodejs npm
 sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
-> Note: You will need a recent NodeJS version (0.10.x). Linux distributions might only include versions too old. E.g. on Ubuntu 12.04, you [need](https://github.com/tavendo/AutobahnJS/issues/92) a couple of [extra steps](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager#ubuntu-mint-elementary-os):
+> You will need a recent NodeJS version (0.10.x). Linux distributions might only include versions too old. E.g. on Ubuntu 12.04, you [need](https://github.com/tavendo/AutobahnJS/issues/92) a couple of [extra steps](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager#ubuntu-mint-elementary-os):
 >
 >     sudo add-apt-repository ppa:chris-lea/node.js
 >     sudo apt-get update
@@ -32,13 +32,13 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 Install [AutobahnJS](https://github.com/tavendo/AutobahnJS/) and dependencies [from NPM](https://www.npmjs.org/package/autobahn):
 
-```console
+```sh
 sudo npm install -g autobahn
 ```
 
 Add the following to your `.profile` (see [here](http://nodejs.org/api/modules.html#modules_loading_from_the_global_folders)):
 
-```console
+```sh
 export NODE_PATH=/usr/local/lib/node_modules
 ```
 
@@ -61,7 +61,7 @@ undefined
 
 To create a new **Crossbar**.io node and generate a [JavaScript](http://en.wikipedia.org/wiki/JavaScript) / [AutobahnJS](https://github.com/tavendo/AutobahnJS) based "Hello world!" example application:
 
-```console
+```sh
 crossbar init --template hello:nodejs --appdir $HOME/hello
 ```
 
@@ -93,13 +93,7 @@ To start your node, run 'crossbar start --cbdir /home/oberstet/hello/.crossbar'
 Start your new **Crossbar**.io node using:
 
 ```console
-cd $HOME/hello
-crossbar start
-```
-
-You should see the node starting:
-
-```console
+oberstet@vbox-ubuntu1310:~$ cd hello
 oberstet@vbox-ubuntu1310:~/hello$ crossbar start
 2014-06-25 22:48:31+0200 [Controller   5849] Log opened.
 2014-06-25 22:48:31+0200 [Controller   5849] ============================== Crossbar.io ==============================
@@ -133,9 +127,9 @@ oberstet@vbox-ubuntu1310:~/hello$ crossbar start
 
 Open [`http://localhost:8080/`](http://localhost:8080/) in your browser. When you watch the browser's JavaScript console, you should see
 
-> ![](https://raw.githubusercontent.com/crossbario/crossbar/master/docs/shots/hello_python.png)
+![WAMP client running in browser](https://raw.githubusercontent.com/crossbario/crossbar/master/docs/shots/hello_python.png)
 
-Hooray! That means: it works;)
+**Hooray! That means: it works;)**
 
 You have just watched the JavaScript (NodeJS) backend component talking to the JavaScript frontend component and vice-versa. The calls and events were exchanged over [WAMP](http://wamp.ws/) and routed by **Crossbar**.io between the application components.
 
