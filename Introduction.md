@@ -10,7 +10,7 @@ This enables application architectures such as
 
 ([[more application scenarios|Application Scenarios]])
 
-**Crossbar**.io is high-performant, scalable, robust and secure.
+**Crossbar**.io is high-performant, scalable, robust and secure, and distributed as Open Source under the AGPL v3 license.
 
 It is written on top of [AutobahnPython](https://github.com/tavendo/AutobahnPython) and [Twisted](http://twistedmatrix.com) and runs on **Linux**, **\*BSD**, **OSX** and **Windows** under [CPython 2.7](https://www.python.org/) and [PyPy 2](http://pypy.org/).
 
