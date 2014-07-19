@@ -2,7 +2,7 @@
 
 A *Router* is configured as a *Worker* process of `type == "router"`:
 
-```json
+```javascript
 {
    "controller": {
    },
@@ -28,10 +28,10 @@ A *Router* is configured as a *Worker* process of `type == "router"`:
 
 For the available `options` with *Routers*, please see
 
-1. [Native Worker Options](Native Worker Options)
-2. [Process Environments](Process Environments)
+* [[Native Worker Options]]
+* [[Process Environments]]
 
-*Read more*
+For configuration of `realms`, `transports` and `components`, have a look here 
 
 * [[Router Realms]]
 * [[Router Transports]]

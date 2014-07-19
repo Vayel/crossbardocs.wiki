@@ -86,6 +86,7 @@ The following are language specific guides for application developers working wi
   - [Database Programming with PostgreSQL](Database Programming with PostgreSQL)
   - [Session Metaevents](Session Metaevents)
   - [Using Schemas](Using Schemas)
+  - [[AngularJS Application Components]]
 
 ## Contributing
 
