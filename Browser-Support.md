@@ -6,7 +6,7 @@ WebSockets, as an [IETF standard](http://tools.ietf.org/html/rfc6455), and with 
 * Chrome 16 + (incl. Chrome for Android)
 * Firefox 11 + (incl. Firefox for Android)
 * Internet Explorer 10 (incl. Internet Explorer Mobile on Windows Phone 8)
-* Safari 6
+* Safari 6 +
 * Opera 12.1 + (incl. Opera Mobile)
 * iOS 6.0 +
 * Blackberry 7 +
@@ -32,26 +32,22 @@ We recommend:
 
 * Chrome for Android on Android ICS+.
 * Firefox Mobile or Opera Mobile on sub-ICS devices,
-* Opera Mobile on ARMv6 devices,
+* Opera Mobile on ARMv6 devices
 
-The above browsers all offer native WebSocket support. When none of the above is an option, Flash Bridge may be an option.
+The above browsers all offer native WebSocket support. When none of the above is an option, Flash Bridge may be.
 
-Flash is increasing rare on Android devices. It is not supported anymore from 4.1 (Jelly Bean) onward. Other devices, e.g. ARMv6 devices (like the Samsung Galaxy ACE) mostly
-never had Flash support.
+Flash is increasing rare on Android devices. It is not supported anymore from 4.1 (Jelly Bean) onward. Other devices, e.g. ARMv6 devices (like the Samsung Galaxy ACE) mostly never had Flash support.
 
 If Flash fallback is needed, obviously, the Flash Plugin must be installed and active.
-The setting for Plugins on the Android built-in browser can
-be changed under "Options->Settings->Active Plugins" and should be left
-at the default "Always On".
+The setting for Plugins on the Android built-in browser can be changed under "Options->Settings->Active Plugins" and should be left at the default "Always On".
 
 Firefox Mobile runs on ARMv7+ devices, with only experimental support for ARMv6.
 
-Opera Mobile works, and is currently the only option
-on devices that do not have Flash (ARMv6 e.g. Samsung Galaxy ACE) or
-that do not have the option to run Chrome Mobile or Firefox.
+Opera Mobile works, and is currently the only option on devices that do not have Flash (ARMv6 e.g. Samsung Galaxy ACE) or that do not have the option to run Chrome Mobile or Firefox.
 
-Opera Mini is NOT supported, since it has only very limited support for
-JavaScript.
+Opera Mini is NOT supported, since it has only very limited support for JavaScript.
+
+The Android WebView supports WebSockets only starting at Android 4.4, since at this point it was switched to the Chromium engine from the Android browser.
 
 
 ***Opera***

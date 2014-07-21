@@ -1,4 +1,6 @@
-We provide a bundle with binary installers for Windows for convenience [here](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip). For building yourself, see [here](https://github.com/oberstet/scratchbox/wiki/Creating-Windows-Installers-for-Python-Extension-Packages).
+Since Windows does not have any kind of dependency package management for applications, running Crossbar.io will usually require installing some dependencies manually.
+
+For convenience, we provide a bundle with binary installers for these dependencies  [here](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip). For building yourself, see [here](https://github.com/oberstet/scratchbox/wiki/Creating-Windows-Installers-for-Python-Extension-Packages).
 
 The binaries are setting up the latest **Python 2.7 32-bit** (which we recommend for both Windows 32-bit and Windows 64-bit).
 
@@ -31,11 +33,11 @@ Note that for Oracle you will need Oracle database drivers installed as well.
 
 > Make sure you have `C:\Python27\` and `C:\Python27\Scripts` on your `PATH`.
 
-Open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
+Once you have installed all the dependencies, open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
 
     pip install crossbar
 
-This should install **Crossbar**.io from the Python Package Index and all non-binary dependencies automatically.
+This should install **Crossbar**.io from the Python Package Index, and automatically add all non-binary dependencies.
 
 To upgrade **Crossbar**.io to a new version:
 

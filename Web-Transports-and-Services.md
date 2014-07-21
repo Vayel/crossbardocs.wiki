@@ -10,9 +10,9 @@
 
 ## Introduction
 
-**Crossbar**.io includes a full-featured WAMP router to wire up your application components. But if you serve HTML5 Web clients from **Crossbar**.io, the **static Web assets** for your frontends like HTML, JavaScript and image files needs to be hosted somewhere as well.
+**Crossbar**.io includes a full-featured WAMP router to wire up your application components. But if you serve HTML5 Web clients from **Crossbar**.io, the **static Web assets** for your frontends like HTML, JavaScript and image files need to be hosted somewhere as well.
 
-You can host static content on your existing Web server or a static hosting service like Amazon S3. It does not matter if your **Crossbar**.io nodes reside on different domain names like the static content. However, you can also let **Crossbar**.io also host the static assets. This possible by using a **Web Transport** with your router.
+You can host static content on your existing Web server or a static hosting service like Amazon S3. It does not matter if your **Crossbar**.io nodes reside on different domain names from the static content. However, you can  let **Crossbar**.io also host the static assets. This is possible by using a **Web Transport** with your router.
 
 Besides hosting static content, the **Web Transport** also adds a whole number of other features like serving WSGI, redirection or CGI.
 
@@ -51,7 +51,7 @@ Here is the basic outline of a **Web Transport** configuration
 }
 ```
 
-The Web transport has a couple of parameters:
+The Web transport has a few parameters:
 
  1. `type` must be `"web"` (*required*)
  2. `endpoint` is the endpoint to listen on (*required*)
@@ -90,13 +90,13 @@ A *Web Transport* defines services on URL paths - the **Web Transport** allows t
 }
 ```
 
-This will make the subpath **/ws** into a WebSocket transport. All other paths (other than **/ws**) will serve static assets from the directory specified. The directory path can be absolute or relative to the `.crossbar` directory.
+This will make the subpath **/ws** into a WebSocket transport. All other paths will serve static assets from the directory specified. The directory path can be absolute or relative to the `.crossbar` directory.
 
-> The path `"/"` MUST always be specified, and configured with `type` either `"static"`, `"redirect"`or `"wsgi"`. The keys in `paths` MUST be proper (atomic) components from the HTTP URI scheme. Nestings subpaths is [currently](https://github.com/crossbario/crossbar/issues/10) not possible.
+> The path `"/"` MUST always be specified, and configured with `type` either `"static"`, `"redirect"`or `"wsgi"`. The keys in `paths` MUST be proper (atomic) components from the HTTP URI scheme. Nesting subpaths is [currently](https://github.com/crossbario/crossbar/issues/10) not possible.
 
-The WebSocket transport as used in above (as a subpath service) has all the parameters and options like the standalone WebSocket transport. The only exception is **endpoint**, which must be provided with standalone WebSocket transport, but which must not be specified when running as a subpath service (since the endpoint is already configured on the base Web transport).
+The WebSocket transport as used above (as a subpath service) has all the parameters and options like for a standalone WebSocket transport. The only exception is **endpoint**, which must be provided with standalone WebSocket transport, but which must not be specified when running as a subpath service (since the endpoint is already configured on the base Web transport).
 
-If present, the URL in the WebSocket part of the configuration MUST include the path component. In above, since the WebSocket transport runs on the path **/ws**, the correct URL is **ws://localhost:8080/ws**. A standalone WebSocket transport's URL would have used **ws://localhost:8080**.
+If present, the URL in the WebSocket part of the configuration MUST include the path component. In the above, since the WebSocket transport runs on the path **/ws**, the correct URL is **ws://localhost:8080/ws**. A standalone WebSocket transport's URL would have used **ws://localhost:8080**.
 
 ## Path Services
 
@@ -114,7 +114,7 @@ The WebSocket subpath service runs a WebSocket transport as part of a Web transp
 
 The Static subpath service can serve static assets from a directory. This directory can be different from the base directory of the containing Web transport.
 
-The JSON subpath service can expose part of the configuration file under a URL path and returning a document of JSON MIME type.
+The JSON subpath service can expose part of the configuration file under a URL path and return a document of JSON MIME type.
 
 Here is an example that combines three services:
 

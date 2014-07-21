@@ -6,7 +6,7 @@ See also:
 
 # Introduction
 
-**Authentication** with Crossbar.io determines the identity of a connecting WAMP *Client*, while **authorization** determines which permissions a *Client* is granted, once it's identity has been established.
+**Authentication** with Crossbar.io determines the identity of a connecting WAMP *Client*, while **authorization** determines which permissions a *Client* is granted, once its identity has been established.
 
 With Crossbar.io, authentication and authorization of WAMP connections are *orthogonal* aspects which can be configured on transports and routers running in a Crossbar.io node.
 
@@ -17,16 +17,16 @@ Permissions in the context of WAMP refers to allowance of the four main interact
 * publish
 * subscribe
 
-E.g. is a client allowed to call procedure `com.example.proc1` or is a client allowed to subscribe topic `com.example.topic1`?
+E.g. is a client allowed to **call** procedure `com.example.proc1` or is a client allowed to **subscribe** topic `com.example.topic1`?
 
 The natural place to *enforce* authorization is the WAMP router. The router is the one actually doing the WAMP call and event routing, and it is hence the right place to put restrictions regarding routing into effect.
 
-Crossbar.io provides two mechnisms for authorization:
+Crossbar.io provides two mechanisms for authorization:
 
 1. [Static Authorization](#static-authorization)
 2. [Dynamic Authorization](#dynamic-authorization)
 
-*Static Authorization* is a simple, yet flexible permissions scheme which can be setup via configuration only.
+*Static Authorization* is a simple, yet flexible permissions scheme which can be setup via the Crossbar.io configuration.
 
 *Dynamic Authorization* allows to hook up arbitrary, custom authorization code which is then called by Crossbar.io to determine client permissions.
 
@@ -37,7 +37,7 @@ The idea is to have the majority of scenarios covered using *Static Authorizatio
 
 A *Client* connects to a *Router* establishing a WAMP session by joining a *Realm*. The *Client* can announce which authentication methods it is willing to perform to authenticate itself. The *Router* will choose an authentication method and initiate the authentication procedure.
 
-When the authentication succeeds, the *Router* will have determined (at least) an authentication role (`authrole`) for the *Client*. The `authrole` is the role under which the *Client* was authenticated for the *Realm* joined.
+When the authentication succeeds, the *Router* will have determined (at least) an authentication role (`authrole`) for the *Client*. The `authrole` is the role under which the *Client* was authenticated for the *Realm* it has joined.
 
 The set of *Permissions* a *Client* gets is then determined by the *Realm-Role* combination and possibly other information from the authenticated WAMP session.
 
@@ -50,7 +50,7 @@ E.g. a client that joined realm `realm1` with role `role1` might have the follow
 
 # Static Authorization
 
-The configure Crossbar.io to enforce above permissions, the following part of a router configuration could be used:
+To configure Crossbar.io to enforce the above set of permissions, the following part of a router configuration could be used:
 
 ```javascript
 "realms": [
@@ -62,17 +62,17 @@ The configure Crossbar.io to enforce above permissions, the following part of a 
             "permissions": [
                {
                   "uri": "*",
-                  "publish": false,
-                  "subscribe": true,
                   "call": true,
-                  "register": false
+				  "register": false,
+                  "subscribe": true,
+				  "publish": false
                },
                {
                   "uri": "com.example.frontend.*",
-                  "publish": true,
-                  "subscribe": true,
                   "call": true,
                   "register": false
+				  "subscribe": true,
+				  "publish": true
                }
             ]
          }
@@ -88,25 +88,27 @@ Each permission rule, like
 ```javascript
 {
    "uri": "*",
-   "publish": false,
-   "subscribe": true,
    "call": true,
-   "register": false
+   "register": false,
+   "subscribe": true,
+   "publish": false
 }
 ```
 
 is a dictionary with 4 boolean attributes for the WAMP interaction (`call`, `register`, `publish` and `subscribe`) and string valued attribute `uri` for the URI or URI pattern the rule should apply to.
 
-Above rule, using the wildcard URI pattern `"*"` would apply to *any* URI.
+The above rule, using the wildcard URI pattern `"*"` would apply to *any* URI.
 
 > When a given concrete URI matches more than one rule, the rule with the longest matching URI (pattern) wins.
+
+In the above example configuration, a publication to `com.example.fronted.action1` would thus be allowed, since the URI pattern of the second defined rule which matches the publication URI, and which allows publication,  is longer than that of the first, which disallows publication.
 
 > Crossbar.io can be dynamically reconfigured via the [Management API](Management API). This includes the ability to reconfigure the authorization and permissions.
 
 
 # Dynamic Authorization
 
-Besides *Static Authorization* using the URI-pattern based authorization scheme above, Crossbar.io also provides a mechnism to hook up arbitrary custom code which is dynamically called by Crossbar.io for authorization.
+Besides *Static Authorization* using the URI-pattern based authorization scheme above, Crossbar.io also provides a mechanism to hook up arbitrary custom code which is dynamically called by Crossbar.io for authorization.
 
 With *Dynamic Authorization* your application will provide a WAMP procedure (with a defined signature) that Crossbar.io will then call to determine the permissions of other clients.
 
@@ -165,7 +167,7 @@ You can then configure Crossbar.io to use this custom authorizing function:
 ]
 ```
 
-Above configuration defines two roles:
+The above configuration defines two roles:
 
  * `"approver"`
  * `"user"`
@@ -174,7 +176,7 @@ The `"approver"` role is for the application component that contains the custom 
 
 The `"user"` role is for application components that should be authorized using the custom authorization function. Hence, it does not define a `permissions` attribute, but a `authorize` attribute giving the URI of the custom authorization function to call.
 
-> For WAMP sessions using custom authorization, Crossbar.io maintains permissions cache for that session. When a client wants to perform an interaction, it'll look into the cache, and only upon a cache miss ask the custom authorization function to determine the permissions.
+> For WAMP sessions using custom authorization, Crossbar.io maintains a permissions cache for that session. When a client wants to perform an interaction, it will look into the cache, and only upon a cache miss ask the custom authorization function to determine the permissions.
 
 ## Example
 

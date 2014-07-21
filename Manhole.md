@@ -1,4 +1,4 @@
-A feature useful primarily for developers working on the Crossbar.io code base is **Manhole**:
+**Manhole** is a feature useful primarily for developers working on the Crossbar.io code base.
 
 Manhole allows you to log into **live** running Crossbar.io *Controller* or *Native Worker* processes via SSH. You can then inspect and modify the internals while running.
 
@@ -37,7 +37,7 @@ Here is how you configure a *Worker* for accepting Manhole SSH connections:
 * `endpoint`
 * `users`
 
-The `endpoint` parameter defines where Manhole will listen for incoming SSH connections. You can use any options for `endpoint`, for example setup a Unix domain socket endpoint, or restrict listening to an interface, e.g. loopback:
+The `endpoint` parameter defines where Manhole will listen for incoming SSH connections. You can use any options for `endpoint`, for example set up a Unix domain socket endpoint, or restrict listening to an interface, e.g. loopback:
 
 ```javascript
 "endpoint": {
@@ -47,7 +47,16 @@ The `endpoint` parameter defines where Manhole will listen for incoming SSH conn
 }
 ```
 
-The `users` parameter defines authorized users and their passwords.
+The `users` parameter defines authorized users and their passwords, e.g.:
+
+```javascript
+"users": [
+	{
+    	"user": "oberstet",
+        "password": "secret"
+    }
+]
+```
 
 > Caution: Obviously, storing passwords in configuration files is unsafe! A user logged into your live server can do **anything**. This feature is for development - not production. You have been warned.
 

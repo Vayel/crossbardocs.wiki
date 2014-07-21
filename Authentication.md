@@ -22,9 +22,9 @@ In case of client TLS certificates, the **authid** will be the Common Name ("CN"
 To quote Mozilla:
 > [Persona](http://www.mozilla.org/en-US/persona/) allows you to sign in to sites using any of your existing email addresses; and if you use Yahoo! or Gmail for email, you will be able to sign in without having to create a new password.
 
-And **Crossbar**.io can authenticate WAMP/WebSocket connections in a fully WebSocket based authentication procedure using Cookies and [Mozilla Persona](http://www.mozilla.org/en-US/persona/).
+**Crossbar**.io can authenticate WAMP/WebSocket connections in a fully WebSocket based authentication procedure using Cookies and [Mozilla Persona](http://www.mozilla.org/en-US/persona/).
 
-All web pages using authenticated WAMP/WebSocket connections can be hosted fully statically. No dynamic Web endpoint is involved. Also, no client side local storage apart from a cookie is utilized.
+This can be done on web pages hosted fully statically. No dynamic Web endpoint is involved. On the client side there is just the storage of an authentication cookie.
 
 **To enable Mozilla Persona based authentication on a WebSocket transport:**
 
@@ -48,11 +48,11 @@ All web pages using authenticated WAMP/WebSocket connections can be hosted fully
 }
 ```
 
-This will enable both Cookie tracking and Mozilla Persona.
+This will enable both Cookie tracking and Mozilla Persona authentication.
 
-> Note: You can activate Mozilla Persona without Cookie tracking. But user will then need to login each and every time via Mozilla Persona, since no Cookie is set to track the authentication.
+> Note: You can activate Mozilla Persona without Cookie tracking, but the user will then need to re-authenticate using Persona on each page load.
 
-The above configuration maps any connection which is succesfully authenticated via Mozilla Persona to the **authrole** `com.myapp.user`. The mapped role can then be used on a **realm** to specify permissions the connection will have:
+The above configuration maps any connection which is successfully authenticated via Mozilla Persona to the **authrole** `com.myapp.user`. This mapped role can then be used to specify permissions the connection will have on a **realm** :
 
 ```javascript
 "realms": {
@@ -97,11 +97,11 @@ The Cookie tracking also has some options:
 }
 ```
 
-* `name` is the field name where Crossbar.io will store it's (random) tracking ID within the Cookie set. The default is `"cbtid"`.
+* `name` is the field name where Crossbar.io will store its (random) tracking ID within the Cookie set. The default is `"cbtid"`.
 * `length` is the length of the value for the tracking ID. The default is 24 (which amounts to 144 bits of randomness). The default should be large enough to reduce the collision probability to essentially zero.
 * `max_age` is the maximum Cookie lifetime in seconds. The default is (approximately) 1 year.
 
-To use Persona based authentication in Autobahn](JS, set a challenge handler that processes Mozilla Persona challenges:
+To use Persona based authentication in Autobahn|JS, set a challenge handler that processes Mozilla Persona challenges:
 
 ```javascript
 function onchallenge (session, method, extra) {
