@@ -160,7 +160,7 @@ You can then configure Crossbar.io to use this custom authorizing function:
          },
          {
             "name": "user",
-            "authorize": "com.example.authorize"
+            "authorizer": "com.example.authorize"
          }
       ]
    }
