@@ -41,6 +41,9 @@ The available options are:
  * `open_handshake_timeout`: WebSocket opening handshake timeout in ms or 0 to disable. (default: **0**)
  * `close_handshake_timeout`: WebSocket closing handshake timeout in ms or 0 to disable. (default: **0**)
  * `tcp_nodelay`: Set the TCP No-Delay ("Nagle") socket option (default: **true**)
+ * `auto_ping_interval`: Send a WebSocket ping every this many ms (default: **null**)
+ * `auto_ping_timeout`: Drop the connection if the peer did not respond to a previously sent ping in this many ms (default: **null**)
+ * `auto_ping_size`: Payload size for pings sent, must be between **4** and **125** (default: **null**)
 
 ## Production Settings
 
@@ -62,7 +65,10 @@ For example, here is a configuration for a production WebSocket service with con
       "auto_fragment_size": 65536,
       "fail_by_drop": true,
       "open_handshake_timeout": 2500,
-      "close_handshake_timeout": 1000
+      "close_handshake_timeout": 1000,
+      "auto_ping_interval": 10000,
+      "auto_ping_timeout": 5000,
+      "auto_ping_size": 4
    }
 }
 ```
