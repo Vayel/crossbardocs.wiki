@@ -41,7 +41,7 @@ The *Controller* is manages, controls and monitors the **Crossbar**.io node.
 *Native Workers* are WAMP *Routers* and WAMP *Containers*. 
 
 * *Routers* provide WAMP call and event routing services for applications and provide the core of **Crossbar**.io functionality. 
-* *Containers* can host application components written in Python (using [**Autobahn**](Python](https://github.com/tavendo/AutobahnPython) on [Twisted](http://twistedmatrix.com/)), i.e. what Crossbar.io is implemented on.
+* *Containers* can host application components written in Python (using [**Autobahn**](Python](https://github.com/tavendo/AutobahnPython) on [Twisted](http://twistedmatrix.com/)), i.e. what Crossbar.io is implemented on).
 
 *Guest Workers* are arbitrary programs spawned and monitored by **Crossbar**.io, usually to run user defined application components written in languages other than Python (or running on asyncio, not Twisted). E.g. a *Guest* might be a program written in C++ using [**Autobahn**](Cpp](https://github.com/tavendo/AutobahnCpp) or JavaScript using [**Autobahn**](JS](https://github.com/tavendo/AutobahnJS), connecting back to a WAMP router running inside a *Native Worker*.
 
