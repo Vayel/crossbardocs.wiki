@@ -27,7 +27,7 @@ There are two types of processes running within a **Crossbar**.io node:
  1. *Controller*
  2. *Workers*
 
-The *Controller* is manages, controls and monitors the **Crossbar**.io node.
+The *Controller* manages, controls and monitors the **Crossbar**.io node.
 
 >At any point, there is exactly one node *Controller* process running for a given node. The *Controller* is started when the node starts, and stops when the node stops. When a *Controller* exits, any *Worker* (see below) that had not been shut down earlier will also exit.
 
