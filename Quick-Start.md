@@ -69,7 +69,7 @@ When initializing an application template, a directory will be created with a co
 ./setup.py
 ```
 
-Here, `./.crossbar/config.json` is a configuration file for a Crossbar.io node while the other file are for the application itself.
+Here, `./.crossbar/config.json` is a configuration file for a Crossbar.io node while the other files are for the application itself.
 
 For further information about getting started with specific languages, see this [overview](Choose your weapon).
 
