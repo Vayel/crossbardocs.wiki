@@ -54,7 +54,7 @@ A Crossbar.io node runs from a *node directory*, which contains (among other thi
 
 A node always runs a (single) node controller process. The node controller dynamically starts, monitors and stops worker processes. Node worker processes include *Routers*, *Containers* and *Guests*. These are described below.
 
-A node may optionally connect to an uplink management service for remote management and monitoring. This is possible since Crossbar.io exposes all its services via WAMP (see [Management-API](Management-API).
+A node may optionally connect to an uplink management service for remote management and monitoring. This is possible since Crossbar.io exposes all its services via WAMP (see [Management-API](Management-API)).
 
 
 ## Routers
