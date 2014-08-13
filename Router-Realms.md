@@ -1,6 +1,6 @@
 Crossbar.io uses *Realms* as domains for separation of routing and administration.
 
-Every WAMP session between Crossbar.io and a *Client* is always attached to a specific *Realm*. Since the routing of calls and events is separate for each realm, session attached to different realms won't "see" each other.
+Every WAMP session between Crossbar.io and a *Client* is always attached to a specific *Realm*. Since the routing of calls and events is separate for each realm, sessions attached to different realms won't "see" each other.
 
 For example, consider
 
