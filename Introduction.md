@@ -8,7 +8,7 @@ This enables application architectures such as
 
 ![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_integration.png)
 
-([[more application scenarios|Application Scenarios]])
+More [Application Scenarios](Application Scenarios).
 
 **Crossbar**.io is high-performant, scalable, robust and secure, and distributed as Open Source under the AGPL v3 license.
 
