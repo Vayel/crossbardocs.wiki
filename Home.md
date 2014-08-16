@@ -3,7 +3,6 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 ## Introduction
 
 * [Introduction](Introduction)
-* [Features](Features)
 * [Application Scenarios](Application Scenarios)
 * [Crossbar.io Architecture](Architecture)
 * [Why WAMP?](http://wamp.ws/why/)
