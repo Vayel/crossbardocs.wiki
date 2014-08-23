@@ -8,12 +8,15 @@ This page aims to collect some of the more popular of these frameworks, and give
 
 ## Frameworks
 
-### AngularJS
+###AngularJS
 
-**Learn more**
+- write me -
+
+**Learn more:**
 
 - The [AngularJS website](https://angularjs.org/) offers a lot of information, including tutorials.
-- 
+- There's an [[introduction to combining Crossbar and AngularJS | AngularJS-Application-Components]] in this wiki
+
 
 ## Libraries
 
