@@ -8,7 +8,7 @@ This page aims to collect some of the more popular of these frameworks, and give
 
 ## Frameworks
 
-###AngularJS
+### [AngularJS](https://angularjs.org/)
 
 - write me -
 
@@ -16,6 +16,47 @@ This page aims to collect some of the more popular of these frameworks, and give
 
 - The [AngularJS website](https://angularjs.org/) offers a lot of information, including tutorials.
 - There's an [[introduction to combining Crossbar and AngularJS | AngularJS-Application-Components]] in this wiki
+
+### [Ember.js](http://emberjs.com/)
+
+Ember.js is a frontend framework which provides routing, templating and data binding. 
+
+- write me -
+
+notes:
+- data binding
+- components (using Handelbars)
+- routing & url handling
+
+### [Dojo](http://dojotoolkit.org/)
+
+- write me -
+
+### [Backbone.js](http://documentcloud.github.io/backbone/)
+
+- write me
+
+
+### [Polymer[(http://www.polymer-project.org/)
+
+Polymer is a framework by Google which is based on elements. Functionality is packaged into them (using the new Web Components technologies), so they can be used easily in your markup - just like existing HTML elements. Elements can also be combined to form new elements, allowing to build complex functionality from simpler blocks. It provides a large number of elements and allows you to create your own elements. Since Polymer uses the most current Web technologies, it also provides polyfills for missing APIs.
+
+Since Polymer focuses on elements, it is easy to combine with other libraries or frameworks. While we have no experience with Polymer and Crossbar.io, there are no obvious showstoppers here in combining the two.
+
+
+### [React](http://facebook.github.io/react/)
+
+- write me - 
+
+
+### [Kendo UI](http://www.telerik.com/kendo-ui)
+
+- write me - 
+
+### [Meteor](https://www.meteor.com/)
+
+Meteor is a full-stack JavaScript only framework - it covers both the frontend and the backend. As such it provides its own mechanisms for communication between the browser and Node.js, including real-time updates. While it would certainly be possible to replace parts of Meteor to use Crossbar.io, it is doubtful whether would be worth the effort. You would gain capabilities, but lose out on the integration.
+
 
 
 ## Libraries
