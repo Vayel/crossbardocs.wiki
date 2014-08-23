@@ -44,9 +44,7 @@ Polymer is a framework by Google which is based on elements. Functionality is pa
 Since Polymer focuses on elements, it is easy to combine with other libraries or frameworks. While we have no experience with Polymer and Crossbar.io, there are no obvious showstoppers here in combining the two.
 
 
-### [React](http://facebook.github.io/react/)
 
-- write me - 
 
 
 ### [Kendo UI](http://www.telerik.com/kendo-ui)
@@ -84,3 +82,7 @@ At its most basic Bootstrap provides CSS styles for your page, but you can also 
 ### jQuery mobile
 
 jQuery mobile provides both UI elements and app routing, with a focus on cross-device deployment. Our experience with this and Crossbar is purely in the combination of jQuery mobile + Knockout.JS - and that was a pain. Otherwise it should be easy enough to combine.
+
+### [React](http://facebook.github.io/react/)
+
+- write me - 
