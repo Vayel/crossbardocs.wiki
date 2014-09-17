@@ -169,12 +169,10 @@ And here the JavaScript frontend component:
 var wsuri;
 if (document.location.origin == "file://") {
    wsuri = "ws://127.0.0.1:8080/ws";
-
 } else {
    wsuri = (document.location.protocol === "http:" ? "ws:" : "wss:") + "//" +
                document.location.host + "/ws";
 }
-
 
 // the WAMP connection to the Router
 //
@@ -183,11 +181,9 @@ var connection = new autobahn.Connection({
    realm: "realm1"
 });
 
-
 // timers
 //
 var t1, t2;
-
 
 // fired when connection is established and session attached
 //
@@ -210,7 +206,6 @@ connection.onopen = function (session, details) {
       }
    );
 
-
    // PUBLISH an event every second
    //
    t1 = setInterval(function () {
@@ -218,7 +213,6 @@ connection.onopen = function (session, details) {
       session.publish('com.example.onhello', ['Hello from JavaScript (browser)']);
       console.log("published to topic 'com.example.onhello'");
    }, 1000);
-
 
    // REGISTER a procedure for remote calling
    //
@@ -236,7 +230,6 @@ connection.onopen = function (session, details) {
          console.log('failed to register procedure', err);
       }
    );
-
 
    // CALL a remote procedure every second
    //
@@ -257,7 +250,6 @@ connection.onopen = function (session, details) {
    }, 1000);
 };
 
-
 // fired when connection was lost (or could not be established)
 //
 connection.onclose = function (reason, details) {
@@ -271,7 +263,6 @@ connection.onclose = function (reason, details) {
       t2 = null;
    }
 }
-
 
 // now actually open the connection
 //
