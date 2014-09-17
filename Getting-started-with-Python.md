@@ -48,35 +48,38 @@ Start your new **Crossbar**.io node:
 ```console
 oberstet@vbox-ubuntu1310:~$ cd hello
 oberstet@vbox-ubuntu1310:~/hello$ crossbar start
-2014-06-25 21:19:58+0200 [Controller   4983] Log opened.
-2014-06-25 21:19:58+0200 [Controller   4983] ============================== Crossbar.io ==============================
-	
-2014-06-25 21:19:58+0200 [Controller   4983] Crossbar.io 0.9.6 starting
-2014-06-25 21:19:59+0200 [Controller   4983] Running on CPython using EPollReactor reactor
-2014-06-25 21:19:59+0200 [Controller   4983] Starting from node directory /home/oberstet/hello/.crossbar
-2014-06-25 21:19:59+0200 [Controller   4983] Starting from local configuration '/home/oberstet/hello/.crossbar/config.json'
-2014-06-25 21:19:59+0200 [Controller   4983] No WAMPlets detected in enviroment.
-2014-06-25 21:19:59+0200 [Controller   4983] Starting Router with ID 'worker1' ..
-2014-06-25 21:19:59+0200 [Router       4992] Log opened.
-2014-06-25 21:20:00+0200 [Router       4992] Running under CPython using EPollReactor reactor
-2014-06-25 21:20:00+0200 [Router       4992] Entering event loop ..
-2014-06-25 21:20:00+0200 [Controller   4983] Router with ID 'worker1' and PID 4992 started
-2014-06-25 21:20:00+0200 [Controller   4983] Router 'worker1': PYTHONPATH extended
-2014-06-25 21:20:00+0200 [Router       4992] Monkey-patched MIME table (0 of 551 entries)
-2014-06-25 21:20:00+0200 [Router       4992] Site starting on 8080
-2014-06-25 21:20:00+0200 [Controller   4983] Router 'worker1': transport 'transport1' started
-2014-06-25 21:20:00+0200 [Controller   4983] Starting Container with ID 'worker2' ..
-2014-06-25 21:20:00+0200 [Container    4995] Log opened.
-2014-06-25 21:20:01+0200 [Container    4995] Running under CPython using EPollReactor reactor
-2014-06-25 21:20:01+0200 [Container    4995] Entering event loop ..
-2014-06-25 21:20:01+0200 [Controller   4983] Container with ID 'worker2' and PID 4995 started
-2014-06-25 21:20:01+0200 [Controller   4983] Container 'worker2': PYTHONPATH extended
-2014-06-25 21:20:01+0200 [Controller   4983] Container 'worker2': component 'component1' started
-2014-06-25 21:20:01+0200 [Container    4995] subscribed to topic 'onhello'
-2014-06-25 21:20:01+0200 [Container    4995] procedure add2() registered
-2014-06-25 21:20:01+0200 [Container    4995] published to 'oncounter' with counter 0
-2014-06-25 21:20:02+0200 [Container    4995] published to 'oncounter' with counter 1
-2014-06-25 21:20:03+0200 [Container    4995] published to 'oncounter' with counter 2
+2014-09-17 10:26:10+0200 [Controller   1140] Log opened.
+2014-09-17 10:26:10+0200 [Controller   1140] ============================== Crossbar.io ==============================
+
+2014-09-17 10:26:10+0200 [Controller   1140] Crossbar.io 0.9.7-6 starting
+2014-09-17 10:26:14+0200 [Controller   1140] Running on CPython using IOCPReactor reactor
+2014-09-17 10:26:14+0200 [Controller   1140] Starting from node directory c:\Temp\.crossbar
+2014-09-17 10:26:14+0200 [Controller   1140] Starting from local configuration 'c:\Temp\.crossbar\config.json'
+2014-09-17 10:26:14+0200 [Controller   1140] Warning, could not set process title (setproctitle not installed)
+2014-09-17 10:26:14+0200 [Controller   1140] No WAMPlets detected in enviroment.
+2014-09-17 10:26:14+0200 [Controller   1140] Starting Router with ID 'worker1' ..
+2014-09-17 10:26:15+0200 [Router       5876] Log opened.
+2014-09-17 10:26:15+0200 [Router       5876] Warning: could not set worker process title (setproctitle not installed)
+2014-09-17 10:26:18+0200 [Router       5876] Running under CPython using IOCPReactor reactor
+2014-09-17 10:26:20+0200 [Router       5876] Entering event loop ..
+2014-09-17 10:26:20+0200 [Controller   1140] Router with ID 'worker1' and PID 5876 started
+2014-09-17 10:26:20+0200 [Controller   1140] Router 'worker1': PYTHONPATH extended
+2014-09-17 10:26:20+0200 [Controller   1140] Router 'worker1': realm 'realm1' started
+2014-09-17 10:26:20+0200 [Controller   1140] Router 'worker1': role 'role1' started on realm 'realm1'
+2014-09-17 10:26:20+0200 [Controller   1140] Router 'worker1': transport 'transport1' started
+2014-09-17 10:26:20+0200 [Controller   1140] Starting Container with ID 'worker2' ..
+2014-09-17 10:26:20+0200 [Router       5876] Site starting on 8080
+2014-09-17 10:26:21+0200 [Container    5484] Log opened.
+2014-09-17 10:26:21+0200 [Container    5484] Warning: could not set worker process title (setproctitle not installed)
+2014-09-17 10:26:24+0200 [Container    5484] Running under CPython using IOCPReactor reactor
+2014-09-17 10:26:26+0200 [Container    5484] Entering event loop ..
+2014-09-17 10:26:26+0200 [Controller   1140] Container with ID 'worker2' and PID 5484 started
+2014-09-17 10:26:26+0200 [Controller   1140] Container 'worker2': PYTHONPATH extended
+2014-09-17 10:26:26+0200 [Controller   1140] Container 'worker2': component 'component1' started
+2014-09-17 10:26:26+0200 [Container    5484] subscribed to topic 'onhello'
+2014-09-17 10:26:26+0200 [Container    5484] procedure add2() registered
+2014-09-17 10:26:26+0200 [Container    5484] published to 'oncounter' with counter 0
+2014-09-17 10:26:27+0200 [Container    5484] published to 'oncounter' with counter 1
 ...
 ```
 
@@ -111,7 +114,6 @@ from autobahn.twisted.wamp import ApplicationSession
 from autobahn.wamp.exception import ApplicationError
 
 
-
 class AppSession(ApplicationSession):
 
     @inlineCallbacks
@@ -120,11 +122,10 @@ class AppSession(ApplicationSession):
         ## SUBSCRIBE to a topic and receive events
         ##
         def onhello(msg):
-            print("onhello(): {}".format(msg))
+            print("event for 'onhello' received: {}".format(msg))
 
         sub = yield self.subscribe(onhello, 'com.example.onhello')
         print("subscribed to topic 'onhello'")
-
 
         ## REGISTER a procedure for remote calling
         ##
@@ -134,7 +135,6 @@ class AppSession(ApplicationSession):
 
         reg = yield self.register(add2, 'com.example.add2')
         print("procedure add2() registered")
-
 
         ## PUBLISH and CALL every second .. forever
         ##
@@ -147,18 +147,16 @@ class AppSession(ApplicationSession):
             print("published to 'oncounter' with counter {}".format(counter))
             counter += 1
 
-
             ## CALL a remote procedure
             ##
             try:
                 res = yield self.call('com.example.mul2', counter, 3)
-                print("mul2() result: {}".format(res))
+                print("mul2() called with result: {}".format(res))
             except ApplicationError as e:
                 ## ignore errors due to the frontend not yet having
                 ## registered the procedure we would like to call
                 if e.error != 'wamp.error.no_such_procedure':
                     raise e
-
 
             yield sleep(1)
 ```
@@ -168,7 +166,14 @@ And here the JavaScript frontend component:
 ```javascript
 // the URL of the WAMP Router (Crossbar.io)
 //
-var wsuri = "ws://localhost:8080/ws";
+var wsuri;
+if (document.location.origin == "file://") {
+   wsuri = "ws://127.0.0.1:8080/ws";
+
+} else {
+   wsuri = (document.location.protocol === "http:" ? "ws:" : "wss:") + "//" +
+               document.location.host + "/ws";
+}
 
 
 // the WAMP connection to the Router
