@@ -44,7 +44,7 @@ export NODE_PATH=/usr/local/lib/node_modules
 
 and do a `source ~/.profile`. 
 
-For other systems, follow the installation instructions at the [NodeJS website](http://nodejs.org/).
+For other systems, follow the installation instructions at the [NodeJS website](http://nodejs.org/). E.g. on Windows, `NODE_PATH` usually should point to `C:\Users\oberstet\AppData\Roaming\npm\node_modules` (replacing "oberstet" with your Windows username).
 
 Once you're finished, to check the installation, open a shell and do
 
