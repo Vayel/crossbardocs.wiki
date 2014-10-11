@@ -97,6 +97,6 @@ Notes for developers working on the **Crossbar**.io code base (*not* application
 
 ---------------------------------------
 
-Copyright (c) 2014 Tavendo GmbH. Licensed under the Creative Commons CC-BY-SA license. 
+Copyright for this documentation (c) 2014 Tavendo GmbH. Licensed under the Creative Commons CC-BY-SA license. 
 
 "WAMP", "Crossbar.io" and "Tavendo" are trademarks of Tavendo GmbH.
