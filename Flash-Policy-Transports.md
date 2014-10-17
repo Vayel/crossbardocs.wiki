@@ -6,15 +6,15 @@ Crossbar.io includes a *pseudo transport* for serving a Flash policy file. It is
 
 You can try this via an application template included:
 
-```
-cd ~/mynode1
-crossbar init --template flash
-crossbar start
+```console
+$ cd ~/mynode1
+$ crossbar init --template flash
+$crossbar start
 ```
 
 When you look at the node configuration generated (`.crossbar/config.json`), you'll find:
 
-```
+```json
 {
    "workers": [
       {
