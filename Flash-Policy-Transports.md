@@ -9,7 +9,7 @@ You can try this via an application template included:
 ```console
 $ cd ~/mynode1
 $ crossbar init --template flash
-$crossbar start
+$ crossbar start
 ```
 
 When you look at the node configuration generated (`.crossbar/config.json`), you'll find:
@@ -35,4 +35,20 @@ When you look at the node configuration generated (`.crossbar/config.json`), you
       }
    ]
 }
+```
+
+The only difference client side (in the HTML) versus a standard client is that you now include the Flash implementation *before* AutobahnJS:
+
+```html
+      <!-- Adobe Flash implementation of WebSocket: https://github.com/gimite/web-socket-js -->
+      <script>
+         WEB_SOCKET_SWF_LOCATION = "WebSocketMain.swf";
+         WEB_SOCKET_FORCE_FLASH = true; // set to false for production, otherwise it _always_ uses Flash
+         WEB_SOCKET_DEBUG = true;
+      </script>
+      <script src="swfobject.js"></script>
+      <script src="web_socket.js"></script>
+
+      <!-- AutobahnJS -->
+      <script src="autobahn.min.js"></script>
 ```
