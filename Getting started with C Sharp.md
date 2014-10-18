@@ -11,7 +11,9 @@ We will run the whole application with **Crossbar**.io serving as a WAMP router,
 
 # Prerequisites
 
-To build the generated C# WAMP application component, you will need a .NET toolchain. I am using **Microsoft Visual Studio Express 2012 for Windows Desktop**. This version of Visual Studio also already includes [NuGet](https://www.nuget.org/) which we will use to automatically get project dependencies (including WampSharp).
+To build the generated C# WAMP application component, you will need a .NET toolchain. I am using **Microsoft Visual Studio Express 2012 for Windows Desktop**.
+
+> This version of Visual Studio also already includes [NuGet](https://www.nuget.org/) which we will use to automatically get project dependencies (including WampSharp).
 
 # Running the demo app
 
