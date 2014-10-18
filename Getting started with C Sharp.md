@@ -1,11 +1,8 @@
-
+```console
+$ crossbar init --template hello:csharp
 ```
-crossbar init --template hello:csharp
-```
 
-Now open `src/Hello/Hello.sln` in Visual Studio by double clicking the file.
-
-Go `TOOLS` -> `Library Package Manager` -> `Package Manager Console` and enter:
+Now open `src/Hello/Hello.sln` in Visual Studio by double clicking the file. Go to the menu entry `TOOLS -> Library Package Manager -> Package Manager Console` in Visual Studio and enter:
 
 ```
 Install-Package WampSharp.Default -Pre
@@ -15,8 +12,8 @@ Then press F7 to build the solution.
 
 Now start the Crossbar.io node:
 
-```
-crossbar start
+```console
+$ crossbar start
 ```
 
 You should see the node and the C# WAMP application component starting:
