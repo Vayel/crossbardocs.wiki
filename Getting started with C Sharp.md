@@ -1,9 +1,54 @@
+In this recipe we will use **Crossbar**.io to generate an application template for a [WAMP](http://wamp.ws/) application written in C# using [WampSharp](https://github.com/Code-Sharp/WampSharp), an open-source WAMP implementation. The generated application includes a JavaScript frontend to run in a browser.
+
+The frontend and backend components will talk with each other using all four main interactions available in WAMP:
+
+ 1. call a remote procedure
+ 2. register a procedure for remote calling
+ 3. publish an event to a topic
+ 4. subscribe to a topic to receive events
+
+We will run the whole application with **Crossbar**.io serving as a WAMP router, static Web server and WampSharp application component host.
+
+# Prerequisites
+
+To build the generated C# WAMP application component, you will need a .NET toolchain. I am using **Microsoft Visual Studio Express 2012 for Windows Desktop**. This version of Visual Studio also already includes [NuGet](https://www.nuget.org/) which we will use to automatically get project dependencies (including WampSharp).
+
+# Running the demo app
+
 ## Initialize the application template
+
+To instantiate the demo application template, run the following from an arbitrary directory (like `$HOME/mynode1`):
 
 ```console
 $ crossbar init --template hello:csharp
 ```
 
+You should see log output like the following:
+
+```
+$ crossbar init --template hello:csharp
+Initializing application template 'hello:csharp' in directory 'c:\Temp'
+Using templates from 'c:/Python27/lib/site-packages/crossbar-0.9.8_5-py2.7.egg/crossbar/templates/hello/csharp'
+Creating directory c:\Temp\.crossbar
+Creating directory c:\Temp\src
+Creating directory c:\Temp\web
+Creating file      c:\Temp\.gitignore
+Creating file      c:\Temp\.crossbar\config.json
+Creating directory c:\Temp\src\Hello
+Creating file      c:\Temp\src\Hello.sln
+Creating directory c:\Temp\src\Hello\Properties
+Creating file      c:\Temp\src\Hello\App.config
+Creating file      c:\Temp\src\Hello\Hello.csproj
+Creating file      c:\Temp\src\Hello\packages.config
+Creating file      c:\Temp\src\Hello\Program.cs
+Creating file      c:\Temp\src\Hello\Properties\AssemblyInfo.cs
+Creating file      c:\Temp\web\autobahn.min.js
+Creating file      c:\Temp\web\index.html
+Application template initialized
+
+Now build by opening 'src/Hello/Hello.sln' in Visual Studio, start Crossbar using 'crossbar start' and open http://local
+host:8080 in your browser.
+```
 ## Build the C# application component
 
 Now open `src/Hello/Hello.sln` in Visual Studio by double clicking the file. Go to the menu entry `TOOLS -> Library Package Manager -> Package Manager Console` in Visual Studio and enter:
