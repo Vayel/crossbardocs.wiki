@@ -109,3 +109,157 @@ $ crossbar start
 ```
 
 Now open your browser at [http://127.0.0.1:8080](http://127.0.0.1:8080) and watch the JavaScript console output.
+
+The C+ code generated looks like this:
+
+```csharp
+using System;
+using System.Reactive.Subjects;
+using System.Threading.Tasks;
+using WampSharp.Core.Listener;
+using WampSharp.V2;
+using WampSharp.V2.Client;
+using WampSharp.V2.Core.Contracts;
+using WampSharp.V2.Realm;
+using WampSharp.V2.Rpc;
+
+namespace Hello
+{
+    public class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("WampSharp Hello demo starting ...");
+
+            string wsuri = "ws://127.0.0.1:8080/ws";
+            string realm = "realm1";
+            if (args.Length > 0) {
+               wsuri = args[0];
+               if (args.Length > 1) {
+                  realm = args[1];
+               }
+            }
+            
+            Task runTask = Run(wsuri, realm);
+
+            Console.ReadLine();
+        }
+
+        private async static Task Run(string wsuri, string realm)
+        {
+            Console.WriteLine("Connecting to {0}, realm {1}", wsuri, realm);
+
+            DefaultWampChannelFactory factory = new DefaultWampChannelFactory();
+
+            IWampChannel channel =
+                factory.CreateJsonChannel(wsuri, realm);
+
+            IWampClientConnectionMonitor monitor = channel.RealmProxy.Monitor;
+            
+            monitor.ConnectionBroken += OnClose;
+            monitor.ConnectionError += OnError;
+
+            await channel.Open().ConfigureAwait(false);
+
+            IWampRealmServiceProvider services = channel.RealmProxy.Services;
+
+            // SUBSCRIBE to a topic and receive events
+            ISubject<string> helloSubject = 
+                services.GetSubject<string>("com.example.onhello");
+
+            IDisposable subscription =
+                helloSubject.Subscribe
+                    (x => Console.WriteLine("event for 'onhello' received: {0}", x));
+
+            Console.WriteLine("subscribed to topic 'onhello'");
+
+
+            // REGISTER a procedure for remote calling
+            Add2Service callee = new Add2Service();
+
+            await services.RegisterCallee(callee)
+                .ConfigureAwait(false);
+            
+            Console.WriteLine("procedure add2() registered");
+
+
+            // PUBLISH and CALL every second... forever
+            ISubject<int> onCounterSubject =
+                services.GetSubject<int>("com.example.oncounter");
+
+            IMul2Service proxy =
+                services.GetCalleeProxy<IMul2Service>();
+
+            int counter = 0;
+
+            while (true)
+            {
+                // PUBLISH an event
+                onCounterSubject.OnNext(counter);
+                Console.WriteLine("published to 'oncounter' with counter {0}", counter);
+                counter++;
+
+
+                // CALL a remote procedure
+                try
+                {
+                    int result = await proxy.Multiply(counter, 3)
+                        .ConfigureAwait(false);
+
+                    Console.WriteLine("mul2() called with result: {0}", result);
+                }
+                catch (WampException ex)
+                {
+                    if (ex.ErrorUri != "wamp.error.no_such_procedure")
+                    {
+                        Console.WriteLine("call of mul2() failed: " + ex);
+                    }
+                }
+
+
+                await Task.Delay(TimeSpan.FromSeconds(1))
+                    .ConfigureAwait(false);
+            }
+        }
+
+        #region Callee
+
+        public interface IAdd2Service
+        {
+            [WampProcedure("com.example.add2")]
+            int Add(int x, int y);
+        }
+
+        public class Add2Service : IAdd2Service
+        {
+            public int Add(int x, int y)
+            {
+                Console.WriteLine("add2() called with {0} and {1}", x, y);
+                return x + y;
+            }
+        }
+
+        #endregion
+
+        #region Caller
+
+        public interface IMul2Service
+        {
+            [WampProcedure("com.example.mul2")]
+            Task<int> Multiply(int x, int y);             
+        }
+
+        #endregion
+
+        private static void OnClose(object sender, WampSessionCloseEventArgs e)
+        {
+            Console.WriteLine("connection closed. reason: " + e.Reason);
+        }
+
+        private static void OnError(object sender, WampConnectionErrorEventArgs e)
+        {
+            Console.WriteLine("connection error. error: " + e.Exception);
+        }
+    }
+}
+```
