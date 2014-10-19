@@ -112,7 +112,7 @@ Now open your browser at [http://127.0.0.1:8080](http://127.0.0.1:8080) and watc
 
 # The code
 
-The C+ code generated looks like this:
+The generated C# code generated looks like this:
 
 ```csharp
 using System;
