@@ -110,6 +110,8 @@ $ crossbar start
 
 Now open your browser at [http://127.0.0.1:8080](http://127.0.0.1:8080) and watch the JavaScript console output.
 
+# The code
+
 The C+ code generated looks like this:
 
 ```csharp
