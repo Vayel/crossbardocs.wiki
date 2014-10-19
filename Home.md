@@ -51,6 +51,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
         - [WSGI Host Service](WSGI Host Service)
         - [WAMP Long-Poll Service](WAMP Long-Poll Service)
         - [HTTP Pusher Service](HTTP Pusher Service)
+     - [Flash Policy Transports](Flash-Policy-Transports)
   - [Router Components](Router Components)
   - [Authentication](Authentication)
   - [Authorization](Authorization)
