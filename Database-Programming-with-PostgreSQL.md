@@ -50,7 +50,7 @@ You'll be interacting with the database via a database connection from the datab
  3. [`runInteraction`](https://twistedmatrix.com/documents/current/api/twisted.enterprise.adbapi.ConnectionPool.html#runInteraction): Use this to run a series of SQL statements in one SQL transaction. Any modifications done from within the interaction will be part of the (single) transaction, and either be committed or rolled back completely.
 
 
-#### Example
+#### A adbapi based database component
 
 This example is using Twisted adbapi.
 
@@ -148,7 +148,7 @@ if __name__ == '__main__':
    runner.run(MyDatabaseComponent)
 ```
 
-Test:
+For testing the database component, you can use the following AutobahnJS based WAMP client which will call all procedures of component. When running, you should see the current database time printed to the JavaScript console three times.
 
 ```html
 <!DOCTYPE html>
@@ -191,10 +191,9 @@ Test:
 
 ### txpostgres
 
-#### Example
+#### A txpostgres based database component
 
-This example is using txpostgres.
-
+This example is using txpostgres, but provides the same functionality as the Twisted adbapi example component. You can use the same AutobahnJS based client from above for testing (adjusting the loop upper bound to call all procedures).
 
 ```python
 from txpostgres import txpostgres
