@@ -8,7 +8,7 @@ sqlplus sys/oracle@localhost:1521/orcl as sysdba @create_users.sql
 sqlplus cbdb/crossbar@localhost:1521/orcl @install.sql
 ```
 
-> Note: Above assumes Oracle database can reached on `localhost` port `1521` using the service name `ORCL`, and that `SYS` still has the default password `oracle`.
+> Note: Above assumes Oracle database is listening on `localhost` port `1521` using the service name `ORCL`, and that `SYS` still has the default password `oracle`.
 
 Then start Crossbar.io
 
