@@ -34,7 +34,7 @@ The next step creates all the database objects that together make up the Crossba
 To create those objects, you must be connected as `CBDB` and run the following scripts:
 
 ```
-oberstet@THINKPAD-T410S /c/Temp/database
+$cd database
 $ sqlplus cbdb/crossbar@localhost:1521/orcl @install.sql
 
 SQL*Plus: Release 12.1.0.2.0 Production on Mon Oct 27 12:50:22 2014
