@@ -7,10 +7,9 @@ The `CBADAPTER` user is used by Crossbar.io to connect to Oracle. Other than `CR
 
 The `CBDB` user is the owning schema of the database objects making up the Crossbar.io database integration.
 
-To create those user, you must be connected as `SYS` and run the following scripts:
+To create those user, you must be connected as `SYS` and run the following script (from within the `database` directory generated):
 
 ```console
-$ cd database
 $ sqlplus sys/oracle@localhost:1521/orcl as sysdba @create_users.sql
 
 SQL*Plus: Release 12.1.0.2.0 Production on Mon Oct 27 12:49:40 2014
@@ -31,10 +30,9 @@ With the Partitioning, OLAP, Advanced Analytics and Real Application Testing opt
 
 The next step creates all the database objects that together make up the Crossbar.io database integration.
 
-To create those objects, you must be connected as `CBDB` and run the following scripts:
+To create those objects, you must be connected as `CBDB` and run the following script (from within the `database` directory generated):
 
-```
-$cd database
+```console
 $ sqlplus cbdb/crossbar@localhost:1521/orcl @install.sql
 
 SQL*Plus: Release 12.1.0.2.0 Production on Mon Oct 27 12:50:22 2014
