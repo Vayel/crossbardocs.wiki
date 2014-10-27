@@ -1,4 +1,3 @@
-
 By default, the installation scripts generated will create two database users:
 
 * `CBADAPTER`
@@ -10,8 +9,8 @@ The `CBDB` user is the owning schema of the database objects making up the Cross
 
 To create those user, you must be connected as `SYS` and run the following scripts:
 
-```
-oberstet@THINKPAD-T410S /c/Temp/database
+```console
+$ cd database
 $ sqlplus sys/oracle@localhost:1521/orcl as sysdba @create_users.sql
 
 SQL*Plus: Release 12.1.0.2.0 Production on Mon Oct 27 12:49:40 2014
