@@ -14,7 +14,7 @@ We will run the whole application with **Crossbar**.io serving as a WAMP router,
 Install [PHP](http://www.php.net/) and [Composer](https://getcomposer.org/):
 
 ```console
-sudo apt-get install php5 php5-json curl
+sudo apt-get install -y php5-cli php5-json curl
 curl -s http://getcomposer.org/installer | php
 sudo mv composer.phar /usr/local/bin/composer
 ```
