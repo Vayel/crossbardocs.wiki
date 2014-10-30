@@ -21,13 +21,13 @@ You will need:
 
 To install JDK and Maven on Ubuntu:
 
-```
+```console
 sudo apt-get install -y default-jdk maven
 ```
 
 To install jawampa:
 
-```
+```console
 cd /tmp
 git clone https://github.com/Matthias247/jawampa.git
 cd jawampa
@@ -75,7 +75,7 @@ oberstet@ubuntu1404:~/mynode1$
 
 To build the demo:
 
-```
+```console
 mvn dependency:copy-dependencies
 mvn compile
 ```
