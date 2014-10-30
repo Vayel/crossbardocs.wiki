@@ -9,3 +9,5 @@ Crossbar.io contains templates that allow you to get started quickly by creating
 * [Getting started with C++](Getting started with Cplusplus)
 * [Getting started with Erlang](Getting started with Erlang)
 * [Getting started with PHP](Getting started with PHP)
+* [Getting started with C#](Getting-started-with-CSharp)
+* [Getting started with Java](Getting-started-with-Java)
