@@ -1,23 +1,43 @@
 ## WAMP Application Router
 
+* realtime RPC and PubSub routing
+* multiple realms per router (mutliple routing & authorization domains)
+* Authentication via
+
+  * WAMP-CRA (challenge-response mechanism)
+  * Mozilla Persona
+  * OTP (e.g for Google Authenticator)
+  * cookie-based
+  * TLS client certificate (planned)
+
+* Authorization
+  * static for URI + role + realm combinations
+  * dynamic via custom authorizations handlers - use any callable WAMP procedure for authorization
+
 ## WAMP Advanced Profile Features
 
 * Subscriber Black & Whitelisting
+* Publisher and caller identification
+* Meta-events:
 
-## Multi-Transport
+  + session join & leave 
+
+## Multi-Transport & Serialization
+
+* 
+
 
 ## Component Host
 
 * host WAMP application components in Crossbar
-* native hosting and deep control for Python components
-* start, stop and monitoring for components in any runtime 
-
-## Multi-Process Architecture
+* **Native Worker** - native hosting and deep control for Python components
+* **Guest Worker** - start, stop and monitoring for components in any runtime (e.g. NodeJS, PHP, Java)
 
 ## Embedded Web Server
 
 * static web server
 * uses Twisted
+* configurable paths
 
 ## Application Template Scaffolding for Quick Start
 
@@ -26,5 +46,7 @@
 * offer a working basis to get you hacking
 
 ## JSON & YAML configuration
+
+## Multi-Process Architecture
 
 
