@@ -1,6 +1,8 @@
 ## Release 1.0
 (planned for early December 2014)
 
+Release 1.0 consolidates existing functionality and improves stability.
+
 - finish authorization & authentication mechanisms 
 - add application templates covering authentication and authorization
 - stabilization & cleanup
@@ -8,28 +10,32 @@
 ## Release 2.0
 (planned for May 2015)
 
-Database Integration
+Release 2.0 adds new features. It primarily allows databases to act as application components in WAMP applications, and adds new features from the WAMP Advanced Profile.
 
-Connect your database as a WAMP application component!
+### Database Integration
+
+Adds connectors for 
 
 * PostgreSQL
-   * PostgreSQL *Publisher* role
-   * PostgreSQL *Callee* role
-   * PostgreSQL *Subscriber* role
-   * PostgreSQL *Caller* role
 * Oracle
-   * Oracle *Callee* role
-   * Oracle *Publisher* role
-   * Oracle *Subscriber* role
-   * Oracle *Caller* role
 
-- automatic reloading of components
+These allow databases to become WAMP clients. They offer all four WAMP client roles:
 
-- new features from the WAMP Advanced Profile
+* *Publisher*
+* *Subscriber*
+* *Caller*
+* *Callee*
+
+(Note: Caller functionality may be limited due to lack of support for async operations in PL/SQL.)
+
+### Features from the WAMP Advanced Profile
    
-   - pattern-based subscription & registrations
-   - more meta events, e.g. first subscribe/last unscubscrive for a topic
+* pattern-based subscription & registrations
+* more meta events, e.g. first subscribe/last unscubscrive for a topic
 
+### Additional Features
+
+* automatic reloading of components
 
 ## Release 3.0
 (planned for August 2015)
