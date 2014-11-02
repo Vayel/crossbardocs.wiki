@@ -3,13 +3,14 @@
 
 - finish authorization & authentication mechanisms 
 - add application templates covering authentication and authorization
-- better logging
 - stabilization & cleanup
 
 ## Release 2.0
 (planned for May 2015)
 
 Database Integration
+
+Connect your database as a WAMP application component!
 
 * PostgreSQL
    * PostgreSQL *Publisher* role
