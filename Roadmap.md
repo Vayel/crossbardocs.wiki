@@ -41,9 +41,9 @@ Connect your database as a WAMP application component!
 
 Additionally, Tavendo, the maintainers of the Crossbar.io project, are planning commercial offerings to be used with Crossbar:
 
-Cloud Management Service
+* Cloud Management Service
 
-* manage your Crossbar instances centrally
-* instances connect to a central cloud management service run by Tavendo
+  * manage your Crossbar instances centrally
+  * instances connect to a central cloud management service run by Tavendo
 
-Hosted Crossbar Realms (Routing-as-a-Service)
+* Hosted Crossbar Realms (Routing-as-a-Service)
