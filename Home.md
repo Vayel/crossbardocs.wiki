@@ -6,6 +6,8 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [Application Scenarios](Application Scenarios)
 * [Crossbar.io Architecture](Architecture)
 * [Why WAMP?](http://wamp.ws/why/)
+* [Features](Features)
+* [Roadmap](Roadmap)
 
 ## Getting Started
 
