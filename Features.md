@@ -35,12 +35,12 @@
   
   * WebSocket
   * RawSocket
+  * HTTP/long poll
 
 * Transport
 
-  * TCP
+  * TCP/TLS
   * Unix Domain Socket
-  * long poll
   * Unix pipes 
 
 
