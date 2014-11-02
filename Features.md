@@ -43,6 +43,19 @@
   * Unix Domain Socket
   * Unix pipes 
 
+## Polyglot Application Components
+
+* Application components can be written in any language for which a WAMP library exists.
+* Current WAMP libraries exist for:
+
+  * Python
+  * JavaScript
+  * PHP
+  * Java
+  * C++
+  * Objective-C
+  * C#
+  * Erlang
 
 ## Component Host
 
