@@ -3,7 +3,6 @@
 
 - finish authorization & authentication mechanisms 
 - add application templates covering authentication and authorization
-- automatic reloading of components
 - better logging
 - stabilization & cleanup
 
@@ -23,11 +22,19 @@ Database Integration
    * Oracle *Subscriber* role
    * Oracle *Caller* role
 
+- automatic reloading of components
+
+- new features from the WAMP Advanced Profile
+   
+   - pattern-based subscription & registrations
+   - more meta events, e.g. first subscribe/last unscubscrive for a topic
+
+
 ## Release 3.0
 (planned for August 2015)
 
-Multicore Support
-Multi-Node Support
+* Multi-core/Multi-node Support
+* partitioned/distributed calls & events
 
 -----------------------------------
 
