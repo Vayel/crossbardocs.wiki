@@ -56,6 +56,12 @@
 * uses Twisted
 * configurable paths
 
+  * redirection
+  * JSON value
+  * CGI script
+  * WSGI host
+
+
 ## Application Template Scaffolding for Quick Start
 
 * application templates for multiple supported languages and platforms
@@ -65,5 +71,6 @@
 ## JSON & YAML configuration
 
 ## Multi-Process Architecture
+
 
 
