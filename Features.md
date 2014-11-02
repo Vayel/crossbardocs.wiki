@@ -14,6 +14,7 @@
   * static for URI + role + realm combinations
   * dynamic via custom authorizations handlers - use any callable WAMP procedure for authorization
 
+
 ## WAMP Advanced Profile Features
 
 * Subscriber Black & Whitelisting
@@ -22,9 +23,25 @@
 
   + session join & leave 
 
+
 ## Multi-Transport & Serialization
 
-* 
+* Serializations: 
+
+  * JSON
+  * msgpack
+
+* Framings:
+  
+  * WebSocket
+  * RawSocket
+
+* Transport
+
+  * TCP
+  * Unix Domain Socket
+  * long poll
+  * Unix pipes 
 
 
 ## Component Host
