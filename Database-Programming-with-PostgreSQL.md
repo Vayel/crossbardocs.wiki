@@ -7,6 +7,11 @@ Python / Networking Framework | [Twisted](http://www.twistedmatrix.com/) | [asyn
 **[CPython](https://www.python.org/)** | [psycopg2](https://pypi.python.org/pypi/psycopg2) + [txpostgres](https://pypi.python.org/pypi/txpostgres) | [psycopg2](https://pypi.python.org/pypi/psycopg2) + [aiopg](https://pypi.python.org/pypi/aiopg)
 **[PyPy](http://pypy.org/)** | [psycopg2cffi](https://pypi.python.org/pypi/psycopg2cffi) + [txpostgres](https://pypi.python.org/pypi/txpostgres) | [psycopg2cffi](https://pypi.python.org/pypi/psycopg2cffi) + [aiopg](https://pypi.python.org/pypi/aiopg)
 
+Above libraries provide a classic cursor and SQL based API to the database (like Python DBI 2.0).
+
+If you are looking for an object-relational database adapter, there obviously is SQLAlchemy. However, the latter is exposing a synchronous API and does not blend well with the asynchronous frameworks. However, there is [Twistar](http://findingscience.com/twistar/), a completely new project for Twisted which can be used with any Twisted supported relational database and provides a object-relational API.
+
+
 ## Drivers
 
 To access PostgreSQL from Python, you will need a **database driver**. There are multiple drivers (e.g. see [here](https://wiki.python.org/moin/PostgreSQL) and [here](https://wiki.postgresql.org/wiki/Python)), however, the most commonly used is **[Psycopg](http://initd.org/psycopg/)**.
