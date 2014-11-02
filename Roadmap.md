@@ -50,6 +50,7 @@ WAMP messages are routed between routers. This allows to scale Crossbar and/or i
 
 * Distributed calls allow load balancing for callees.
 * Partitioned calls enable using e.g. database sharding.
+
 -----------------------------------
 
 Additionally, Tavendo, the maintainers of the Crossbar.io project, are planning commercial offerings to be used with Crossbar:
