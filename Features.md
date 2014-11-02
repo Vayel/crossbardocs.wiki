@@ -73,4 +73,10 @@
 ## Multi-Process Architecture
 
 
+## Upcoming Features
+
+* Database connectors - databases as WAMP components
+* Mult-core and multi-node architecture
+
+For more details about upcoming features, see the [Roadmap](Roadmap).
 
