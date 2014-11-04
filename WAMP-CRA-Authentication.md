@@ -49,6 +49,38 @@ To try WAMP-CRA with *dynamic credential checking*, initialize the template by d
 crossbar init --template authenticate:wampcradynamic
 ```
 
+Both app templates also include an AutobahnJS frontend which authenticates via WAMP-CRA. The code in AutobahnJS looks like this:
+
+```javascript
+var user = "joe";
+var key = "secret2";
+
+// this callback is fired during WAMP-CRA authentication
+//
+function onchallenge (session, method, extra) {
+   if (method === "wampcra") {
+     return autobahn.auth_cra.sign(key, extra.challenge);
+   }
+}
+
+var connection = new autobahn.Connection({
+   url: 'ws://127.0.0.1:8080/ws',
+   realm: 'realm1',
+
+   // the following attributes must be set of WAMP-CRA authentication
+   //
+   authmethods: ["wampcra"],
+   authid: user,
+   onchallenge: onchallenge
+});
+
+connection.onopen = function (session, details) {
+   ... details contains authid, authrole, ...
+};
+
+connection.open();
+```
+
 ## Static Credentials
 
 With *static credentials*, you configure users and secrets in the Crossbar.io node configuration. E.g. here is part of a Crossbar.io node configuration:
