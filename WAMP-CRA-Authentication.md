@@ -10,12 +10,13 @@ WAMP-CRA is a [challenge-response authentication](http://en.wikipedia.org/wiki/C
 
 Further, Crossbar.io allows two ways of providing the credentials needed for WAMP-CRA authentication:
 
-1. Static Credential Checking
-2. Dynamic Credential Checking
+1. Static Credentials
+2. Dynamic Credentials
 
-With *static credential checking*, you configure users and secrets in the Crossbar.io node configuration.
+With *static credentials*, you configure users and secrets in the Crossbar.io node configuration. This comes in handy in many simple scenarios where nothing more than a bunch of static credentials are needed.
 
-With *dynamic credential checking*, you specify the URI of a regular WAMP procedure in the Crossbar.io node configuration. The procedure will then be called to actually check a user.
+With *dynamic credentials*, you specify the URI of a regular WAMP procedure in the Crossbar.io node configuration. The procedure will then be called to actually retrieve the secret for a given user at authentication time. You can use this to hook into your application's user database.
+
 
 ## App Templates
 
