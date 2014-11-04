@@ -49,7 +49,9 @@ To try WAMP-CRA with *dynamic credential checking*, initialize the template by d
 crossbar init --template authenticate:wampcradynamic
 ```
 
-Both app templates also include an AutobahnJS frontend which authenticates via WAMP-CRA. The code in AutobahnJS looks like this:
+Both app templates also include an AutobahnJS frontend which authenticates via WAMP-CRA.
+
+The code in AutobahnJS looks like this (unsalted passwords):
 
 ```javascript
 var user = "joe";
