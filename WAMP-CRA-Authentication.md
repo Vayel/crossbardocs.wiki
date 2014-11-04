@@ -4,9 +4,9 @@ Crossbar.io supports authenticating WAMP sessions using different mechanisms. On
 
 WAMP-CRA is a [challenge-response authentication](http://en.wikipedia.org/wiki/Challenge%E2%80%93response_authentication) mechnism using a secret shared between the client and server side:
 
-* The secret never travels the wire, hence WAMP-CRA can be used via non-TLS connections.
-* The actual pre-sharing of the secret is outside the scope of the WAMP-CRA authentication mechanism.
+* The secret never travels the wire, hence WAMP-CRA can be used via non-TLS connections. Also, WAMP-CRA is protected from replay attacks.
 * WAMP-CRA also supports the use of [salted passwords](http://en.wikipedia.org/wiki/Salt_%28cryptography%29), using the [PBKDF2](http://en.wikipedia.org/wiki/PBKDF2) key derivation algorithm.
+* The actual pre-sharing of the secret is outside the scope of the WAMP-CRA authentication mechanism.
 
 Further, Crossbar.io allows two ways of providing the credentials needed for WAMP-CRA authentication:
 
@@ -49,11 +49,9 @@ To try WAMP-CRA with *dynamic credential checking*, initialize the template by d
 crossbar init --template authenticate:wampcradynamic
 ```
 
-## Static Credential Checking
+## Static Credentials
 
-With *static credential checking*, you configure users and secrets in the Crossbar.io node configuration.
-
-To configure WAMP-CRA using static credentials, here is part of a Crossbar.io node configuration:
+With *static credentials*, you configure users and secrets in the Crossbar.io node configuration. E.g. here is part of a Crossbar.io node configuration:
 
 ```json
 {
@@ -134,6 +132,62 @@ Optional attributes are all related to the (optional) pbkdf2-based password salt
 * `keylen`: An integer parameter of the pbkdf2 algorithm.
 
 
-## Dynamic Credential Checking
+## Dynamic Credentials
 
-With *dynamic credential checking*, you specify the URI of a regular WAMP procedure in the Crossbar.io node configuration. The procedure will then be called to actually check a user.
+With *dynamic credentials*, you specify the URI of a regular WAMP procedure in the Crossbar.io node configuration. The procedure will then be called by Crossbar.io during authentication of (other) users.
+
+Here is part of a Crossbar.io node configuration:
+
+```json
+{
+   "workers": [
+      {
+         "type": "router",
+         ...
+         "transports": [
+            {
+               "type": "web",
+               ...
+               "paths": {
+                  ...
+                  "ws": {
+                     "type": "websocket",
+                     "auth": {
+                        "wampcra": {
+                           "type": "dynamic",
+                           "authenticator": "com.example.authenticate"
+                        }
+                     }
+                  }
+               }
+            }
+         ]
+      }
+      ...
+   ]
+}
+```
+
+Instead of a static list of user credentials, we now simply provide the URI `com.example.authenticate` of the procedure we want to be called to retrieve the credentials in attribute `auth.wampcra.authenticator`.
+
+The procedure will be called with two arguments, the `realm` and the `authid` of the WAMP session that wants to authenticate via WAMP-CRA:
+
+```python
+def authenticate(realm, authid):
+   ## return credentials (secret + role) for user 'authid'
+   return {'secret': 'mypassword', 'role': 'sales'}
+```
+
+The return value must be a dictionary with two mandatory attributes:
+
+* `secret`: The secret shared with the client (possibly after salting)
+* `role`: The `authrole` to assign the client to *if* successfully authenticated
+
+The dictionary can have these optional attributes:
+
+* `salt`: If `secret` was salted, the salt used (with pbkdf2)
+* `iterations`: If `secret` was salted, the iterations during salting (a parameter of the pbkdf2 algorithm used).
+* `keylen`: If `secret` was salted, the keylen of the derived key (a parameter of the pbkdf2 algorithm used).
+
+To deny a user, just raise an exception in the procedure.
+
