@@ -191,3 +191,47 @@ The dictionary can have these optional attributes:
 
 To deny a user, just raise an exception in the procedure.
 
+Here is a complete custom authenticator (this is implemented in Python, but you can write custom authenticators in any WAMP support language):
+
+```python
+from twisted.internet.defer import inlineCallbacks
+
+from autobahn.twisted.wamp import ApplicationSession
+from autobahn.wamp.exception import ApplicationError
+
+
+
+class MyAuthenticator(ApplicationSession):
+
+   USERDB = {
+      'joe': {
+         'secret': 'secret2',
+         'role': 'frontend'
+      },
+      'peter': {
+         # autobahn.wamp.auth.derive_key(secret.encode('utf8'), salt.encode('utf8')).decode('ascii')
+         'secret': 'prq7+YkJ1/KlW1X0YczMHw==',
+         'role': 'frontend',
+         'salt': 'salt123',
+         'iterations': 100,
+         'keylen': 16
+      }
+   }
+
+   @inlineCallbacks
+   def onJoin(self, details):
+
+      def authenticate(realm, authid):
+         print("authenticate called: realm = '{}', authid = '{}'".format(realm, authid))
+
+         if authid in self.USERDB:
+            return self.USERDB[authid]
+         else:
+            raise ApplicationError("com.example.no_such_user", "could not authenticate session - no such user {}".format(authid))
+
+      try:
+         yield self.register(authenticate, 'com.example.authenticate')
+         print("custom WAMP-CRA authenticator registered")
+      except Exception as e:
+         print("could not register custom WAMP-CRA authenticator: {0}".format(e))
+```
