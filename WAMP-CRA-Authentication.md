@@ -51,7 +51,44 @@ To configure WAMP-CRA using static credentials, here is part of a Crossbar.io no
                }
             }
          ]
-...
+      }
+      ...
    ]
 }
 ```
+
+This node runs a Web transport. Part of the Web transport is a WebSocket path service running on path `ws`. We configure WAMP-CRA on this transport by adding an `auth` attribute, which must be a dictionary with one key per authentication method.
+
+The `auth.wampcra` again needs to be a dictionary with one mandatory `type` attribute which can be
+
+* `static`
+* `dynamic`
+
+When `wamp.wampcra.type == 'static'`, then the user credentials against which new incoming WAMP connection will get authenticated is provided within the configuration in a `users` dictionary, indexed by `authid`:
+
+```json
+"users": {
+   "joe": {
+      "secret": "secret2",
+      "role": "frontend"
+   },
+   "peter": {
+      "secret": "prq7+YkJ1/KlW1X0YczMHw==",
+      "role": "frontend",
+      "salt": "salt123",
+      "iterations": 100,
+      "keylen": 16
+   }
+}
+```
+
+Here we define two users: `joe` and `peter`. The mandatory attributes are:
+
+* `secret`: The secret shared with the client.
+* `role`: The `authrole` a successfully authenticated client with be assigned.
+
+Optional attributes are all related to the (optional) pbkdf2-based password salting:
+
+* `salt`: If the secret isn't stored clear-text (but salted), the salt used for computing the derived secret provided in `secret`.
+* `iterations`: An integer parameter of the pbkdf2 algorithm.
+* `keylen`: An integer parameter of the pbkdf2 algorithm.
