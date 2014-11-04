@@ -2,12 +2,12 @@
 
 Crossbar.io supports authenticating WAMP sessions using different mechanisms. One of those is [WAMP-Challenge-Response-Authentication](https://github.com/tavendo/WAMP/blob/master/spec/advanced.md#wamp-challenge-response-authentication), or WAMP-CRA in short.
 
-WAMP Challenge-Response ("WAMP-CRA") authentication is a simple, secure authentication mechanism using a shared secret. The client and the server share a secret. The secret never travels the wire, hence WAMP-CRA can be used via non-TLS connections. The actual pre-sharing of the secret is outside the scope of the authentication mechanism.
+WAMP-CRA is a [challenge-response authentication](http://en.wikipedia.org/wiki/Challenge%E2%80%93response_authentication) mechnism using a secret shared between the client and server side. The secret never travels the wire, hence WAMP-CRA can be used via non-TLS connections. The actual pre-sharing of the secret is outside the scope of the authentication mechanism. WAMP-CRA also supports the use of [salted passwords](http://en.wikipedia.org/wiki/Salt_%28cryptography%29), using the [PBKDF2](http://en.wikipedia.org/wiki/PBKDF2) key derivation algorithm.
 
-Further, Crossbar.io allows two ways of providing the credentials for authentication:
+Further, Crossbar.io allows two ways of providing the credentials needed for WAMP-CRA authentication:
 
-1. static credential checking
-2. dynamic credential checking
+1. Static Credential Checking
+2. Dynamic Credential Checking
 
 With *static credential checking*, you configure users and secrets in the Crossbar.io node configuration.
 
