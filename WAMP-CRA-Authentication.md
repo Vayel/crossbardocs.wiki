@@ -1,3 +1,5 @@
+## Introduction
+
 Crossbar.io supports authenticating WAMP sessions using different mechanisms. One of those is [WAMP-Challenge-Response-Authentication](https://github.com/tavendo/WAMP/blob/master/spec/advanced.md#wamp-challenge-response-authentication), or WAMP-CRA in short.
 
 WAMP Challenge-Response ("WAMP-CRA") authentication is a simple, secure authentication mechanism using a shared secret. The client and the server share a secret. The secret never travels the wire, hence WAMP-CRA can be used via non-TLS connections. The actual pre-sharing of the secret is outside the scope of the authentication mechanism.
@@ -11,7 +13,40 @@ With *static credential checking*, you configure users and secrets in the Crossb
 
 With *dynamic credential checking*, you specify the URI of a regular WAMP procedure in the Crossbar.io node configuration. The procedure will then be called to actually check a user.
 
+## App Templates
+
+Crossbar.io comes with ready-to-run application templates, including two templates for WAMP-CRA authentication.
+
+To try WAMP-CRA with *static credential checking*, create a new empty node directory
+
+```console
+mkdir ~/mynode
+cd ~/mynode
+```
+
+initialize the template
+
+```console
+crossbar init --template authenticate:wampcra
+```
+
+start the node
+
+```console
+crossbar start
+```
+
+open [http://localhost:8080](http://localhost:8080) in your browser and watch the JavaScript and Crossbar.io log output.
+
+To try WAMP-CRA with *dynamic credential checking*, initialize the template by doing
+
+```console
+crossbar init --template authenticate:wampcradynamic
+```
+
 ## Static Credential Checking
+
+With *static credential checking*, you configure users and secrets in the Crossbar.io node configuration.
 
 To configure WAMP-CRA using static credentials, here is part of a Crossbar.io node configuration:
 
@@ -92,3 +127,8 @@ Optional attributes are all related to the (optional) pbkdf2-based password salt
 * `salt`: If the secret isn't stored clear-text (but salted), the salt used for computing the derived secret provided in `secret`.
 * `iterations`: An integer parameter of the pbkdf2 algorithm.
 * `keylen`: An integer parameter of the pbkdf2 algorithm.
+
+
+## Dynamic Credential Checking
+
+With *dynamic credential checking*, you specify the URI of a regular WAMP procedure in the Crossbar.io node configuration. The procedure will then be called to actually check a user.
