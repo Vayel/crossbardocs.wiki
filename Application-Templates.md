@@ -18,12 +18,12 @@ Hello demonstrates both RPC and PubSub functionality. A backend offers a simple 
 
 The backend is available for the following languages & runtimes:
 
-* Python (using Autobahn|Python)
-* Node.js (using Autobahn|JS)
-* C++ (using Autobahn|CPP)
-* C# (using WampSharp)
-* Erlang (using Erwa)
-* PHP (using Thruway)
+* Python (using [Autobahn|Python](http://autobahn.ws/python))
+* Node.js (using [Autobahn|JS](http://autobahn.ws/js))
+* C++ (using [Autobahn|CPP](http://autobahn.ws/cpp))
+* C# (using [WampSharp](https://github.com/Code-Sharp/WampSharp))
+* Erlang (using [Erwa](https://github.com/bwegh/erwa))
+* PHP (using [Thruway](https://github.com/voryx/Thruway))
 
 ### 'Votes' demo
 

@@ -60,6 +60,8 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
   - [Authentication](Authentication)
      - [WAMP CRA (Challenge-Response Authentication)](WAMP CRA Authentication)
      - [Mozilla Persona](Mozilla Persona)
+     - [Cookie](Cookie-Authentication)
+     - [OTP](OTP-Authentication)
   - [Authorization](Authorization)
 * [Container Configuration](Container Configuration)
 * [Guest Configuration](Guest Configuration)

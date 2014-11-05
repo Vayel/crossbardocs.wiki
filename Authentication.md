@@ -8,8 +8,10 @@ Crossbar.io supports authentication via:
 
  1. [**Mozilla Persona**](Mozilla Persona)
  2. [**WAMP Challenge-Response (WAMP-CRA)**](WAMP CRA Authentication)
+ 3. [**Cookie**](Cookie-Authentication)
+ 3. [**One-time-token based**](OTP-Authentication) (e.g. for Google Authenticator) 
  3. **Client TLS Certificates** *(under develeopment)*
- 4. **One-time-token based** *(under develeopment)*
+ 
 
 During (successful) authentication, Crossbar.io will determine an **authid** for the client connecting.
 The **authid** is then mapped to an **authrole**, and the **realm** together with the **authrole** will determine the permissions the client will have.

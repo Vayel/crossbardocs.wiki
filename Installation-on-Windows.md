@@ -1,4 +1,75 @@
-Since Windows does not have any kind of dependency package management for applications, running Crossbar.io will usually require installing some dependencies manually.
+Since Windows does not have any kind of dependency package management for applications, running Crossbar.io requires installing some dependencies manually.
+
+There are two possibilities to install Crossbar.io:
+
+* **Basic installation** - which is quick and simple, but leads to a Crossbar installation which lacks some features, e.g. SSL for connections. This is recommended for first trying out Crossbar. Demos and application templates work with basic installations.
+* **Full installation** - which requires installing more dependencies, but allows you to use all features of Crossbar.io.
+
+## Basic Installation
+
+### Installing the Dependencies
+
+Crossbar.io is a Python application. In addition to Python, setup requires the PyWin32 additions and `pip`, a Python package manager.
+
+* Download [Python for Windows](https://www.python.org/downloads/windows/) - we recommend the latest 2.7.x 32-bit version (even on 64-bit systems).
+* Once you've installed Python, add `C:\Python27\` and `C:\Python27\Scripts` to your `PATH`
+* Download [PyWin32](http://sourceforge.net/projects/pywin32/files/pywin32/) - make sure you download the 32-bit version if you've installed a 32-bit Python (as recommended)
+* To install `pip`, download the [`get-pip` script](https://bootstrap.pypa.io/get-pip.py) and run this (works from Windows Explorer or the download dialog of your browser).
+
+You now have all the dependencies for a basic Crossbar.io installation. 
+
+### Installing Crossbar.io
+
+Now you can install Crossbar.io by opening a command shell and doing
+
+```sh
+pip install crossbar
+```
+
+To verify that the installation was successful, in the shell do
+
+```sh
+crossbar version
+```
+
+which should output:
+
+```sh
+C:\Python27\lib\site-packages\twisted\internet\iocpreactor\reactor.py:30: UserWarning: pyOpenSSL 0.10 or newer is required for SSL support in iocpreactor. It is missing, so the reactor will not support SSL APIs. 
+"pyOpenSSL 0.10 or newer is required for SSL support in iocpreactor. "
+
+Crossbar.io software versions:
+
+Crossbar.io     : 0.9.9
+Autobahn        : 0.9.2
+Twisted         : 14.0.2-IOCPReactor
+Python          : 2.7.8
+UTF8 Validator  : autobahn
+XOR Masker      : autobahn
+```
+
+The initial warning is about the missing SSL support - which does not affect your initial trying out of Crossbar.
+
+### Where to go now
+
+To start exploring what Crossbar.io can do, and to get a basis for hacking your own applications, we suggest using the [application templates](Application Templates) which come with Crossbar.io. Using these, you can initialize a Crossbar.io instance which automatically starts a fully functioning (small) demo application. For example
+
+```sh
+crossbar init --template votes:browser
+```
+
+and then
+
+```sh
+crossbar start
+```
+
+will start up a Crossbar.io instance which serves the files for a small voting application at `http://localhost:8080`.
+
+
+## Full Installation
+
+The full installation requires you to install more dependencies. 
 
 For convenience, we provide a bundle with binary installers for these dependencies  [here](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip). For building yourself, see [here](https://github.com/oberstet/scratchbox/wiki/Creating-Windows-Installers-for-Python-Extension-Packages).
 
@@ -31,7 +102,7 @@ Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/cr
 
 Note that for Oracle you will need Oracle database drivers installed as well.
 
-> Make sure you have `C:\Python27\` and `C:\Python27\Scripts` on your `PATH`.
+> Make sure to add `C:\Python27\` and `C:\Python27\Scripts` on your `PATH` after installing Python!
 
 Once you have installed all the dependencies, open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
 
@@ -52,8 +123,8 @@ This should print **Crossbar**.io software versions:
 ```
 Crossbar.io software versions:
 
-Crossbar.io     : 0.9.3
-Autobahn        : 0.8.8
+Crossbar.io     : 0.9.9
+Autobahn        : 0.9.2
 Twisted         : 13.2.0-IOCPReactor
 Python          : 2.7.6
 UTF8 Validator  : wsaccel-0.6.2
