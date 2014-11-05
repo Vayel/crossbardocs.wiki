@@ -57,6 +57,8 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
      - [Flash Policy Transports](Flash-Policy-Transports)
   - [Router Components](Router Components)
   - [Authentication](Authentication)
+     - [WAMP CRA (Challenge-Response Authentication](WAMP CRA Authentication)
+     - [Mozilla Persona](Mozilla Persona)
   - [Authorization](Authorization)
 * [Container Configuration](Container Configuration)
 * [Guest Configuration](Guest Configuration)
