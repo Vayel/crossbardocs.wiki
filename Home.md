@@ -13,6 +13,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 
 * [Quick Start](Quick Start)
 * [First Steps at the Command Line](First-Steps-at-the-Command-Line)
+* [Appplication Templates](Application Templates)
 
 ### Choose your Weapon
 
@@ -57,7 +58,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
      - [Flash Policy Transports](Flash-Policy-Transports)
   - [Router Components](Router Components)
   - [Authentication](Authentication)
-     - [WAMP CRA (Challenge-Response Authentication](WAMP CRA Authentication)
+     - [WAMP CRA (Challenge-Response Authentication)](WAMP CRA Authentication)
      - [Mozilla Persona](Mozilla Persona)
   - [Authorization](Authorization)
 * [Container Configuration](Container Configuration)
