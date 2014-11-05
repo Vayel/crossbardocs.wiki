@@ -50,7 +50,7 @@ The multi-process architecture enables scaling up on multi-core systems and supp
 
 # Where to go
 
-* [[Quick start to installing Crossbar.io and running a template sample app|Quick Start]]
-* [[Learn more about application scenarios|Application Scenarios]]
-* [[Overview of language-specific guides to getting started|Choose your Weapon]]
+* [Quick start to installing Crossbar.io and running a template sample app](Quick Start)
+* [Learn more about application scenarios](Application Scenarios)
+* [Overview of language-specific guides to getting started](Choose your Weapon)
 * [Try out some demos](https://demo.crossbar.io/)
