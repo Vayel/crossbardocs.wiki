@@ -95,16 +95,15 @@ The code in AutobahnPython looks like this (unsalted passwords):
 class MyFrontendComponent(wamp.ApplicationSession):
 
    def onConnect(self):
-      print("connected. joining realm {} as user {} ...".format(self.config.realm, USER))
-      self.join(self.config.realm, [u"wampcra"], u"joe")
+      self.join(u"realm1", [u"wampcra"], u"joe")
 
    def onChallenge(self, challenge):
-      print("authentication challenge received: {}".format(challenge))
       if challenge.method == u"wampcra":
-         signature = auth.compute_wcs(u"secret2".encode('utf8), challenge.extra['challenge'].encode('utf8'))
+         signature = auth.compute_wcs(u"secret2".encode('utf8),
+                                      challenge.extra['challenge'].encode('utf8'))
          return signature.decode('ascii')
       else:
-         raise Exception("don't know how to compute challenge for authmethod {}".format(challenge.method))
+         raise Exception("don't know how to handle authmethod {}".format(challenge.method))
 
    @inlineCallbacks
    def onJoin(self, details):
