@@ -49,7 +49,7 @@ To try WAMP-CRA with *dynamic credential checking*, initialize the template by d
 crossbar init --template authenticate:wampcradynamic
 ```
 
-## JavaScript Fontend
+## JavaScript Frontend
 
 Both app templates also include an AutobahnJS frontend which authenticates via WAMP-CRA.
 
@@ -85,7 +85,7 @@ connection.onopen = function (session, details) {
 connection.open();
 ```
 
-## Python Fontend
+## Python Frontend
 
 Both app templates also include an AutobahnPython frontend which authenticates via WAMP-CRA.
 
