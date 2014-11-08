@@ -49,6 +49,8 @@ To try WAMP-CRA with *dynamic credential checking*, initialize the template by d
 crossbar init --template authenticate:wampcradynamic
 ```
 
+## JavaScript Frontend
+
 Both app templates also include an AutobahnJS frontend which authenticates via WAMP-CRA.
 
 The code in AutobahnJS looks like this (unsalted passwords):
@@ -82,6 +84,32 @@ connection.onopen = function (session, details) {
 
 connection.open();
 ```
+
+## Python Frontend
+
+Both app templates also include an AutobahnPython frontend which authenticates via WAMP-CRA.
+
+The code in AutobahnPython looks like this (unsalted passwords):
+
+```python
+class MyFrontendComponent(wamp.ApplicationSession):
+
+   def onConnect(self):
+      self.join(u"realm1", [u"wampcra"], u"joe")
+
+   def onChallenge(self, challenge):
+      if challenge.method == u"wampcra":
+         signature = auth.compute_wcs(u"secret2".encode('utf8),
+                                      challenge.extra['challenge'].encode('utf8'))
+         return signature.decode('ascii')
+      else:
+         raise Exception("don't know how to handle authmethod {}".format(challenge.method))
+
+   @inlineCallbacks
+   def onJoin(self, details):
+      print("ok, session joined!")
+```
+
 
 ## Static Credentials
 

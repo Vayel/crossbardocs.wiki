@@ -31,7 +31,7 @@ These allow databases to become WAMP clients. They offer all four WAMP client ro
 ### Features from the WAMP Advanced Profile
    
 * pattern-based subscription & registrations
-* more meta events, e.g. first subscribe/last unscubscrive for a topic
+* more meta events, e.g. first subscribe/last unsubscribe for a topic
 
 ### Additional Features
 
