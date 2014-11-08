@@ -63,16 +63,16 @@ To configure Crossbar.io to enforce the above set of permissions, the following 
                {
                   "uri": "*",
                   "call": true,
-				  "register": false,
+				      "register": false,
                   "subscribe": true,
-				  "publish": false
+				      "publish": false
                },
                {
                   "uri": "com.example.frontend.*",
                   "call": true,
                   "register": false
-				  "subscribe": true,
-				  "publish": true
+				      "subscribe": true,
+				      "publish": true
                }
             ]
          }
