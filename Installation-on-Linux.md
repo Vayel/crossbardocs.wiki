@@ -93,10 +93,10 @@ ubuntu@ip-10-229-126-122:~$ crossbar version
 
 Crossbar.io software versions:
 
-Crossbar.io     : 0.9.1
-Autobahn        : 0.8.5
-Twisted         : 13.2.0-EPollReactor
-Python          : 2.7.3
+Crossbar.io     : 0.9.9
+Autobahn        : 0.9.2
+Twisted         : 14.0.2-EPollReactor
+Python          : 2.7.8
 UTF8 Validator  : autobahn
 XOR Masker      : autobahn
 ```
