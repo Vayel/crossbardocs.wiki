@@ -70,7 +70,12 @@ To add PyPy permanently to your path:
 ```
 echo 'export PATH=${HOME}/pypy-2.4.0-linux64/bin:${PATH}' >> ~/.profile
 ```
+Finally, add a symbolic link to use PyPy instead the system Python:
 
+```
+cd pypy-2.4.0-linux64/bin
+ln -s pypy python
+```
 
 ## Crossbar.io
 
