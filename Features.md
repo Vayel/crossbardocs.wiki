@@ -21,7 +21,7 @@
 * [Publisher and caller identification](https://github.com/tavendo/WAMP/blob/master/spec/advanced.md#publisher-identification)
 * Meta-events:
 
-  + session join & leave 
+  + [session join & leave](Session Metaevents) 
 
 
 ## Multi-Transport & Serialization

@@ -29,7 +29,7 @@ The most common transports are the following:
 
 For configuring *Transports* with *Routers*, please see
 
-* [WebSocket Transports]
-* [RawSocket Transports]
-* [Web Transports and Services]
+* [WebSocket Transports](WebSocket Transports)
+* [RawSocket Transports](RawSocket Transports)
+* [Web Transports and Services](Web Transports and Services)
 
