@@ -1,8 +1,17 @@
 ## Prerequisites
 
+You can run Crossbar under CPython or PyPy. PyPy is recommended, at least for production use, since it brings significant speed gains.
+
 ### Running under CPython
 
-On **Debian** based systems, please install the following:
+Update your system (optional, but recommended anyway):
+
+```
+sudo apt-get update
+sudo apt-get dist-upgrade
+```
+
+On **Debian** based systems (such as Ubuntu), please install the following:
 
 ```console
 sudo apt-get install build-essential libssl-dev libffi-dev python-dev
@@ -56,17 +65,12 @@ wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
 pypy get-pip.py
 ```
 
-Add the following to `$HOME/.profile`:
+To add PyPy permanently to your path:
 
 ```
-export PATH=${HOME}/pypy-2.4.0-linux64/bin:${PATH}
+echo 'export PATH=${HOME}/pypy-2.4.0-linux64/bin:${PATH}' >> ~/.profile
 ```
 
-and
-
-```
-source $HOME/.profile
-```
 
 ## Crossbar.io
 
