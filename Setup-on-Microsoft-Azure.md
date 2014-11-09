@@ -11,6 +11,9 @@ To do so:
 * In the Azure management console, go to 'Virtual Machines', and there to the 'Images' tab.
 * At the bottom of the screen, select 'Browse VM Depot'.
 * Scroll down the list & select the Crossbar.io image.
+
+![Crossbar.io in VM Depot](https://github.com/crossbario/crossbar/raw/master/docs/figures/azure_01.png)
+
 * Select an image region & storage account. If you've not previously done so, you may need to create a new storage account.
 * Wait for the image to be copied into the storage account. This can take a while. The VM Depot images are uploaded to all storage regions, so which region you choose should not influence the copying time much, if at all.
 * Register the image by selecting it and clicking on 'Register' at the bottom of the screen.
@@ -26,6 +29,8 @@ We then create a virtual machine using the image we've copied.
 * Fill in the required information.
 * Note regarding keys: You need a key for the SSH connection into the virtual machine. Azure currently only accepts SSH public keys that are encapsulated in a X.509 certificate. Microsoft provides a decent [how to](http://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-use-ssh-key/) for handling this inconvenience. Don't be fooled by the fact that the wizard seemingly accepts any key file here with a 'cer' or 'pem' file type - there's no actual check until later, and the creation of the machine fails entirely at that point!
 * Create a cloud service and add a HTTP endpoint. The demos an applicatione templates which Crossbar.io provides are served on port 8080, so best add this.
+
+![Add HTTP Endpoint](https://github.com/crossbario/crossbar/raw/master/docs/figures/azure_02.png)
 
 Once you finish the creation, the machine now starts up automatically, which takes a few minutes.
 
@@ -45,3 +50,30 @@ crossbar start
 ```
 
 You can then access the demo from any (modern) browser.
+
+## Updating Crossbar.io
+
+Since Crossbar.io is under active development, the version of Crossbar installed in the image will often lag behind.
+
+There are two ways of updating Crossbar.io:
+
+### Update to latest release
+
+You can udpate to the latest release version using `pip` (a Python package manager). Simply do
+
+```
+pip install -U crossbar
+```
+
+### Update to trunk
+
+To get the most current development version of Crossbar.io, you can update from the GitHub repository. Git is already installed and the repository is cloned into `crossbar_source`. 
+
+To update do
+
+```
+cd crossbar_source
+git pull
+cd crossbar
+python setup.py install
+```

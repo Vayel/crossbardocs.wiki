@@ -15,10 +15,6 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [First Steps](First-Steps)
 * [Appplication Templates](Application Templates)
 
-### Setup in the Cloud
-
-* [Setup on Microsoft Azure](Setup on Microsoft Azure)
-* Setup on Amazon EC2 (coming soon)
 
 ### Choose your Weapon
 
@@ -38,6 +34,11 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [Installation on FreeBSD](Installation on FreeBSD)
 * [Installation on Mac OS X](Installation on Mac OS X)
 * [Installation on Windows](Installation on Windows)
+
+### Setup in the Cloud
+
+* [Setup on Microsoft Azure](Setup on Microsoft Azure)
+* Setup on Amazon EC2 (coming soon)
 
 ## Administration
 
