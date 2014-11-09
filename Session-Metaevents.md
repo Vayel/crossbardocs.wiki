@@ -20,7 +20,7 @@ Here is usage from Python:
 from twisted.internet.defer import inlineCallbacks
 from autobahn.twisted.wamp import ApplicationSession
 
-class MyBackendComponent(ApplicationSession):
+class MySessionMonitor(ApplicationSession):
 
    @inlineCallbacks
    def onJoin(self, details):
