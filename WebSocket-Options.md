@@ -24,6 +24,7 @@ Above will run a WebSocket transport, but disable the automatic rendering of a s
 
 The available options are:
 
+ * `allowed_origins`: A list of allowed WebSocket origins - can use '*' as a wildcard character, e.g. `["https://*.tavendo.com", "http://localhost:8080"]`
  * `external_port`: The *external* visible port this service be reachable under (i.e. when running behind a L2/L3 forwarding device) (default: **null**)
  * `enable_hixie76`: Enable Hixie-76 version of WebSocket (an outdated, insecure version). (default: **true**)
  * `enable_hybi10`: Enable Hybi-10 version of WebSocket (an intermediary spec). (default: **true**)
