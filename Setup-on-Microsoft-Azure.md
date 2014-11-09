@@ -15,7 +15,7 @@ To do so:
 ![Crossbar.io in VM Depot](https://github.com/crossbario/crossbar/raw/master/docs/figures/azure_01.png)
 
 * Select an image region & storage account. If you've not previously done so, you may need to create a new storage account.
-* Wait for the image to be copied into the storage account. This can take a while. The VM Depot images are uploaded to all storage regions, so which region you choose should not influence the copying time much, if at all.
+* Wait for the image to be copied into the storage account. This can take a while (up to half an hour). The Crossbar.io VM Depot image is stored on all storage regions, so which region you choose should not influence the copying time much, if at all.
 * Register the image by selecting it and clicking on 'Register' at the bottom of the screen.
 
 ## Create the machine
