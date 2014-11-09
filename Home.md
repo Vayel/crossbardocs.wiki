@@ -38,7 +38,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 ### Setup in the Cloud
 
 * [Setup on Microsoft Azure](Setup on Microsoft Azure)
-* Setup on Amazon EC2 (coming soon)
+* [Setup on Amazon EC2](Setup on Amazon EC2)
 
 ## Administration
 
