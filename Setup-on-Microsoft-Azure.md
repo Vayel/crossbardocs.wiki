@@ -9,9 +9,6 @@ You first need to create a copy of the image we provide in a storage container o
 To do so:
 
 * In the Azure management console, go to 'Virtual Machines', and there to the 'Images' tab.
-
--- image of images tab --
-
 * At the bottom of the screen, select 'Browse VM Depot'.
 * Scroll down the list & select the Crossbar.io image.
 * Select an image region & storage account. If you've not previously done so, you may need to create a new storage account.
@@ -29,9 +26,8 @@ We then create a virtual machine using the image we've copied.
 * Fill in the required information.
 * Note regarding keys: You need a key for the SSH connection into the virtual machine. Azure currently only accepts SSH public keys that are encapsulated in a X.509 certificate. Microsoft provides a decent [how to](http://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-use-ssh-key/) for handling this inconvenience. Don't be fooled by the fact that the wizard seemingly accepts any key file here with a 'cer' or 'pem' file type - there's no actual check until later, and the creation of the machine fails entirely at that point!
 * Create a cloud service and add a HTTP endpoint. The demos an applicatione templates which Crossbar.io provides are served on port 8080, so best add this.
-* Finish the creation. 
 
-The machine now starts up automatically, which takes a few minutes.
+Once you finish the creation, the machine now starts up automatically, which takes a few minutes.
 
 ## SSH into the machine
 
