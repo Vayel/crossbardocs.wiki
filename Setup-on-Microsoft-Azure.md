@@ -1,0 +1,51 @@
+We provide a Virtual Machine Image for Crossbar.io on VM Depot to make setup on Microsoft Azure as simple as possible. The image has Crossbar.io running on Ubuntu 14.04LTS (and is thus simply named 'Crossbar.io on Unbuntu 14.04.LTS').
+
+(If you want to install Crossbar.io from scratch, or run it on a different OS, see the [instructions for installation](Home#Installation).)
+
+## Prepare the image
+
+You first need to create a copy of the image we provide in a storage container of your own, and register this for usage with a virtual machine.
+
+To do so:
+
+* In the Azure management console, go to 'Virtual Machines', and there to the 'Images' tab.
+
+-- image of images tab --
+
+* At the bottom of the screen, select 'Browse VM Depot'.
+* Scroll down the list & select the Crossbar.io image.
+* Select an image region & storage account. If you've not previously done so, you may need to create a new storage account.
+* Wait for the image to be copied into the storage account. This can take a while. The VM Depot images are uploaded to all storage regions, so which region you choose should not influence the copying time much, if at all.
+* Register the image by selecting it and clicking on 'Register' at the bottom of the screen.
+
+## Create the machine
+
+We then create a virtual machine using the image we've copied.
+
+* At the bottom of the images screen press 'New'.
+* The dialog which opens should have 'Compute' and 'Virtual Machine' pre-selected.
+* Select 'From Gallery' to access the images.
+* Select 'My Images', and then the Crossbar.io image.
+* Fill in the required information.
+* Note regarding keys: You need a key for the SSH connection into the virtual machine. Azure currently only accepts SSH public keys that are encapsulated in a X.509 certificate. Microsoft provides a decent [how to](http://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-use-ssh-key/) for handling this inconvenience. Don't be fooled by the fact that the wizard seemingly accepts any key file here with a 'cer' or 'pem' file type - there's no actual check until later, and the creation of the machine fails entirely at that point!
+* Create a cloud service and add a HTTP endpoint. The demos an applicatione templates which Crossbar.io provides are served on port 8080, so best add this.
+* Finish the creation. 
+
+The machine now starts up automatically, which takes a few minutes.
+
+## SSH into the machine
+
+Now connect to the machine via SSH software of your choice.
+
+* You can find the domain name for your machine in the administration console ('Virtual Machines' --> 'Instances' --> click on the instance, select 'Dashboard', information is on the right-hand side.)
+* The user name is 'azureuser', unless you changed it during the creation of the machine.
+
+Once you've logged into the machine, you can set up Crossbar.io using the [command line](First Steps). For example, to set up the votes demo and run it, do
+
+```
+crossbar init --template votes:python --appdir votes_python
+cd votes_python
+crossbar start
+```
+
+You can then access the demo from any (modern) browser.

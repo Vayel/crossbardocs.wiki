@@ -15,6 +15,11 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [First Steps](First-Steps)
 * [Appplication Templates](Application Templates)
 
+### Setup in the Cloud
+
+* [Setup on Microsoft Azure](Setup on Microsoft Azure)
+* Setup on Amazon EC2 (coming soon)
+
 ### Choose your Weapon
 
 * [Overview](Choose your Weapon)
