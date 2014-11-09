@@ -49,13 +49,11 @@ cd votes_python
 crossbar start
 ```
 
-You can then access the demo from any (modern) browser.
+You can then access the demo from any (modern) browser by opening `http://<your Azure instance hostname>:8080`.
 
 ## Updating Crossbar.io
 
-Since Crossbar.io is under active development, the version of Crossbar installed in the image will often lag behind.
-
-There are two ways of updating Crossbar.io:
+Since Crossbar.io is under active development, the version of Crossbar installed in the image will often lag behind. There are two ways of updating Crossbar.io:
 
 ### Update to latest release
 
@@ -67,9 +65,7 @@ pip install -U crossbar
 
 ### Update to trunk
 
-To get the most current development version of Crossbar.io, you can update from the GitHub repository. Git is already installed and the repository is cloned into `crossbar_source`. 
-
-To update do
+To get the most current development version of Crossbar.io - which might be broken any time - you can update from the GitHub repository. Git is already installed and the repository is cloned into `crossbar_source`.  To update do
 
 ```
 cd crossbar_source
