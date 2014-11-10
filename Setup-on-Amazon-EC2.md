@@ -1,19 +1,14 @@
-We provide a AMI for Crossbar.io on as a Community AMI to make setup on Amazon EC2 as simple as possible. The image has Crossbar.io running on Ubuntu 14.04LTS (and is thus simply named 'Crossbar.io on Unbuntu 14.04.LTS').
+We provide a **Crossbar.io on Amazon EC2 Virtual Machine Image** as a Community AMI to make setup on [Amazon EC2](http://aws.amazon.com/ec2/) as simple as possible. The image has Crossbar.io running on [Ubuntu Server 14.04 LTS](https://insights.ubuntu.com/2014/04/17/whats-new-in-ubuntu-server-14-04-lts/).
 
-(If you want to install Crossbar.io from scratch, or run it on a different OS, see the [instructions for installation](Home#Installation).)
+If you want to install Crossbar.io from scratch, or run it on a different OS, see the [instructions for installation](Home#Installation).
 
 ## Create an Instance
 
-* Press 'Launch Instance'
-* Select 'Community AMIs' in the list of AMI sources on the left.
-* Search for 'crossbar' using the search box.
-* Select the found AMI.
-
-![Add HTTP Endpoint](https://github.com/crossbario/crossbar/raw/master/docs/figures/ec2_01.png)
-
-* In the setup, when configuring the security group, it makes sense to add a 'Custom TCP Rule' for the 'Port Range' '8080' since the application templates that come with Crossbar are served on this port.
-
-![Add HTTP Endpoint](https://github.com/crossbario/crossbar/raw/master/docs/figures/ec2_02.png)
+1. Press 'Launch Instance'
+2. Select 'Community AMIs' in the list of AMI sources on the left.
+3. Search for 'crossbar' using the search box.
+4. Select the found AMI. ![Add HTTP Endpoint](https://github.com/crossbario/crossbar/raw/master/docs/figures/ec2_01.png)
+5. In the setup, when configuring the security group, it makes sense to add a 'Custom TCP Rule' for the 'Port Range' '8080' since the application templates that come with Crossbar are served on this port. ![Add HTTP Endpoint](https://github.com/crossbario/crossbar/raw/master/docs/figures/ec2_02.png)
 
 ## SSH into the instance
 
