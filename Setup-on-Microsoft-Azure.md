@@ -23,7 +23,8 @@ Now create a virtual machine using the image that you just copied.
 2. The dialog which opens should have 'Compute' and 'Virtual Machine' pre-selected.
 3. Select 'From Gallery' to access the images.
 4. Select 'My Images', and then the Crossbar.io image.
-5. Fill in the required information. > Note regarding keys: You need a key for the SSH connection into the virtual machine. Azure currently only accepts SSH public keys that are encapsulated in a X.509 certificate. Microsoft provides a decent [how to](http://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-use-ssh-key/) for handling this inconvenience. Don't be fooled by the fact that the wizard seemingly accepts any key file here with a 'cer' or 'pem' file type - there's no actual check until later, and the creation of the machine fails entirely at that point!
+5. Fill in the required information.
+  > Note regarding keys: You need a key for the SSH connection into the virtual machine. Azure currently only accepts SSH public keys that are encapsulated in a X.509 certificate. Microsoft provides a decent [how to](http://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-use-ssh-key/) for handling this inconvenience. Don't be fooled by the fact that the wizard seemingly accepts any key file here with a 'cer' or 'pem' file type - there's no actual check until later, and the creation of the machine fails entirely at that point!
 7. Create a cloud service and add a HTTP endpoint. The demos and application templates which Crossbar.io provides are served on port 8080, so best add this.
 
 ![Add HTTP Endpoint](https://github.com/crossbario/crossbar/raw/master/docs/figures/azure_02.png)
