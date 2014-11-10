@@ -34,7 +34,9 @@ Once you finish the creation, the machine now starts up automatically, which tak
 
 Now connect to the machine via SSH software of your choice.
 
-You can find the domain name for your machine in the administration console 'Virtual Machines' --> 'Instances' --> click on the instance, select 'Dashboard', information is on the right-hand side. The user name is 'azureuser', unless you changed it during the creation of the machine.
+You can find the public DNS hostname of your machine in the administration console **Virtual Machines -> Instances -> Click on the instance**, select "Dashboard", information is on the right-hand side.
+
+The user name is 'azureuser', unless you changed it during the creation of the machine.
 
 Once you've logged into the machine, you can set up Crossbar.io using the [command line](First Steps). For example, to set up the votes demo and run it, do
 
