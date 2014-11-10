@@ -8,7 +8,7 @@ If you want to **update to the most current development version** (e.g. for test
 
 ## Cloning the repository
 
-Note: The Amazon EC2 or Microsoft Azure images we provide already have the git repository cloned.
+*Note: The Amazon EC2 or Microsoft Azure images we provide already have the git repository cloned.*
 
 You need to have [git](http://git-scm.com/) installed. 
 
