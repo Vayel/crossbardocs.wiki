@@ -1,4 +1,4 @@
-We provide a [**Crossbar.io on Azure Virtual Machine Image**](https://vmdepot.msopentech.com/Vhd/Show?vhdId=49990&version=51102) on [VM Depot](https://vmdepot.msopentech.com/) to make setup on [Microsoft Azure](azure.microsoft.com/) as simple as possible. The image has Crossbar.io running on [Ubuntu Server 14.04 LTS](https://insights.ubuntu.com/2014/04/17/whats-new-in-ubuntu-server-14-04-lts/).
+We provide a [**Crossbar.io on Azure Virtual Machine Image**](https://vmdepot.msopentech.com/Vhd/Show?vhdId=49990&version=51102) on [VM Depot](https://vmdepot.msopentech.com/) to make setup on [Microsoft Azure](http://azure.microsoft.com/) as simple as possible. The image has Crossbar.io running on [Ubuntu Server 14.04 LTS](https://insights.ubuntu.com/2014/04/17/whats-new-in-ubuntu-server-14-04-lts/).
 
 If you want to install Crossbar.io from scratch, or run it on a different OS, see the [instructions for installation](Home#Installation).
 
