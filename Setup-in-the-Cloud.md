@@ -1,8 +1,8 @@
 If you want to run your own Crossbar.io instance in the cloud, probably the easiest way is to use an Infrastructure-as-a-Service provider like [Microsoft Azure](azure.microsoft.com/) or [Amazon EC2](http://aws.amazon.com/ec2/).
 
-![Microsoft Azure](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/Windows_Azure_logo2.png)
+![Microsoft Azure](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/Windows_Azure_logo.png)
 
-![Amazon Web Services](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/Amazon_Web_Services2.png)
+![Amazon Web Services](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/Amazon_Web_Services.png)
 
 Crossbar.io runs great on these services, you can choose the right virtual machine hardware for your application and have full control over the complete system and your data.
 
