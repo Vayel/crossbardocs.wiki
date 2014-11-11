@@ -1,3 +1,5 @@
+
+
 **Python Components** are worker processes spawned by **Crossbar**.io which *directly* host application classes written in Python deriving from `autobahn.twisted.wamp.ApplicationSession`.
 
 This relieves the application programmer from any boilerplate code for hooking up application components into **Crossbar**.io via WAMP.

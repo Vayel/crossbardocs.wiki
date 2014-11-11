@@ -171,7 +171,7 @@ The signature computed as the Base64 encoding of the following value:
 HMAC[SHA256]_{secret} (key | timestamp | seq | nonce | body)
 ```
 
-Here, `secret` is the secret shared between the pushing application and Crossbar. This value will never travel the wire.
+Here, `secret` is the secret shared between the pushing application and Crossbar. This value will never travel over the wire.
 
 The **HMAC[SHA256]** is computed w.r.t. the `secret`, and over the concatenation
 
@@ -195,7 +195,7 @@ If you only want to run WebSocket and the HTTP Pusher Service (and no other Web 
                "name": "realm1",
                "roles": [
                   {
-                     "name": "role1",
+                     "name": "anonymous",
                      "permissions": [
                         {
                            "uri": "*",
@@ -227,7 +227,7 @@ If you only want to run WebSocket and the HTTP Pusher Service (and no other Web 
                   "/": {
                      "type": "pusher",
                      "realm": "realm1",
-                     "role": "role1"
+                     "role": "anonymous"
                   }
                }
             }

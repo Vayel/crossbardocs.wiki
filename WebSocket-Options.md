@@ -45,6 +45,7 @@ The available options are:
  * `auto_ping_interval`: Send a WebSocket ping every this many ms (default: **null**)
  * `auto_ping_timeout`: Drop the connection if the peer did not respond to a previously sent ping in this many ms (default: **null**)
  * `auto_ping_size`: Payload size for pings sent, must be between **4** and **125** (default: **null**)
+ * `compression` : enable WebSocket compression - see [[WebSocket Compression]]
 
 ## Production Settings
 

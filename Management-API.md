@@ -1,4 +1,6 @@
-The node management router running inside the *Controller* of a **Crossbar**.io node can be accessed via WAMP. For this, you need to start a *Transport*:
+The node management router running inside the *Controller* of a **Crossbar**.io node can be accessed via WAMP. The management router allows the reconfiguration of the node during operation, in addition to the initial configuration on startup via configuration file.
+
+For acces to the management router, you need to start a *Transport*:
 
 ```javascript
 {

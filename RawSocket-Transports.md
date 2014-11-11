@@ -35,4 +35,5 @@ Parameter | Description
 **`endpoint`** | The listening endpoint - please see [Endpoints](Endpoints) (**required**)
 **`serializer`** | the serializer to use - currently one of: `"json"` or `"msgpack"` (**required**)
 **`max_message_size`** | Maximum size in bytes of incoming RawSocket messages accepted. Must be between 1 and 64MB (default: **128kB**)
+**`auth`** | Authentication to be used for this *Endpoint* - see [[Authentication]]
 **`debug`** | Enable transport level debug output. (default: **false**)

@@ -12,7 +12,7 @@ The *Controller* can be configured using the `controller` item in the node's con
          // local management router transport
       },
       "manhole": {
-         // Manhole running in controller
+         // Manhole running in controller (for debugging)
       }
    }
 }

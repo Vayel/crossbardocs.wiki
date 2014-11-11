@@ -19,9 +19,61 @@ For example, when creating a new connection to a WAMP router using [Autobahn|JS]
 var connection = new autobahn.Connection({url: 'ws://127.0.0.1:9000/', realm: 'realm1'});
 ```
 
+## Configuring Realms on a Router
+
+Realms are created on a *Router* as part of the *Router* configuration`:
+
+```javascript
+{
+   "controller": {
+   },
+   "workers": [
+      {
+         "type": "router",
+         "options": {
+            // any router options
+         },
+         "realms": [
+            {
+               "name": "realm1",
+               "roles": [
+                  {
+                     "name": "anonymous",
+                     "permissions": [
+                        {
+                           "uri": "*",
+                           "publish": true,
+                           "subscribe": true,
+                           "call": true,
+                           "register": true
+                        }
+                     ]
+                  }
+               ]
+            }
+         ],
+         "transports": [
+            // WAMP transports run by this router
+         ],
+         "components": [
+            // WAMP app components running side-by-side with this router
+         ],
+         "manhole": {
+            // log live into running router via SSH (for debugging)
+         }
+      }
+   ]
+}
+```
+
+In the above example configuration, the *Router* starts up with a single *Realm* (`realm1`).
+
+Authorization is configured on a per-realm basis. Authorization is role-based. Above, clients connecting as anonymous have full permissions for all URIs. (This makes sense for starting out development of a WAMP application.)
+
 *Read more:*
 
 * [[Router Configuration]]
+* [[Authorization]]
 
 
 

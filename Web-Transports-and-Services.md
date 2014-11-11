@@ -53,10 +53,11 @@ Here is the basic outline of a **Web Transport** configuration
 
 The Web transport has a few parameters:
 
- 1. `type` must be `"web"` (*required*)
- 2. `endpoint` is the endpoint to listen on (*required*)
- 3. `paths` is a dictionary for configuring services on subpaths (*required* - see below). 
- 4. `options` is an optional dictionary for additional transport wide configuration:
+ 1. `id`- The (optional) transport ID - this must be unique within the router this transport runs in (default: **"transportN"** where N is numbered starting with 1)
+ 2. `type` must be `"web"` (*required*)
+ 3. `endpoint` is the endpoint to listen on (*required*)
+ 4. `paths` is a dictionary for configuring services on subpaths (*required* - see below). 
+ 5. `options` is an optional dictionary for additional transport wide configuration:
 
 option | description
 ---|---
@@ -110,11 +111,21 @@ If present, the URL in the WebSocket part of the configuration MUST include the 
  1. [WAMP Long-Poll Service](WAMP Long-Poll Service)
  1. [HTTP Pusher Service](HTTP Pusher Service)
 
-The WebSocket subpath service runs a WebSocket transport as part of a Web transport on a URL subpath.
+The WebSocket subpath service runs a WebSocket transport as part of a Web transport on a URL subpath. This accepts the `options`, `debug`, `url` and `auth` arguments similarly to a regular WebSocket transport.
 
 The Static subpath service can serve static assets from a directory. This directory can be different from the base directory of the containing Web transport.
 
+The Web Redirection subpath service redirects HTTP (and WebSocket) on port 80 to secure HTTPS (and secure WebSocket) on port 443.
+
 The JSON subpath service can expose part of the configuration file under a URL path and return a document of JSON MIME type.
+
+The CGI script subpath service allows you to serve CGI scripts.
+
+The WSGI host subpath service allows you to host [WSGI](http://legacy.python.org/dev/peps/pep-0333/) based Python applications, such as [Flask](http://flask.pocoo.org/), [Pyramid](http://www.pylonsproject.org/projects/pyramid/about) or [Django](https://docs.djangoproject.com/).
+
+The WAMP Longpoll subpath service adds a longpoll transport which can be used as a fallback solution for devices which lack WebSocket support, such as older browsers.
+
+The HTTP Pusher subpath service allows submitting PubSub events via HTTP/POST requests.
 
 Here is an example that combines three services:
 

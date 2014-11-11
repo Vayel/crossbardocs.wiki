@@ -32,7 +32,7 @@ If you want to name the directory differently, just add that directory name at t
 git clone https://github.com/crossbario/crossbar.git crossbar_source
 ```
 
-## Updating & Installing
+## Updating the repo & Crossbar
 
 Unless you've just cloned the repository, you need to update it before installing. In a shell, in the repository directory, do
 
@@ -46,3 +46,7 @@ Then you can update your Crossbar.io installation by doing
 cd crossbar
 python setup.py install
 ```
+
+## Installation from the repository
+
+You can also install from the repository doing the above. On Windows, this will most likely  require installing the [Microsoft Visual C++ Compiler for Python 2.7](http://www.microsoft.com/en-us/download/details.aspx?id=44266). 

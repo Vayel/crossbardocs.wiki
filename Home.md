@@ -46,7 +46,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 
 * [Configuration Overview](Configuration Overview)
   - [Endpoints](Endpoints)
-  - [Native Worker Options](Native Worker Options)
+  - [Native Worker Shared Options](Native Worker Shared Options)
   - [Process Enviroments](Process Environments)
 * [Router Configuration](Router Configuration)
   - [Router Realms](Router Realms)
