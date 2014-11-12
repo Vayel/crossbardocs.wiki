@@ -10,6 +10,7 @@ This is where the *HTTP Pusher Service* of Crossbar can help.
 
 The *HTTP Pusher* is a service that can be configured on a path of a Crossbar Web transport. The service allows to submit PubSub events via plain old HTTP/POST requests. Crossbar will receive the event data via the HTTP/POST and forward the event via standard WAMP to any connected subscribers in real-time.
 
+![](images/crossbar_http_push.png)
 ## Try it
 
 Create a Crossbar sample configuration and code snippets:
