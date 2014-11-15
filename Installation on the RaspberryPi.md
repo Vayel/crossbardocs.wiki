@@ -148,3 +148,11 @@ pi@raspberrypi ~/node1 $ crossbar start
 Now open your browser (not on the Pi, but a machine that is on the same network as the Pi) at `http://<Your Pi IP Address>:8080`.
 
 > Note: You can check the IP address assigned to your Pi by entering `ifconfig`.
+
+To get a list of available application templates, enter
+
+```
+crossbar templates
+```
+
+To learn how to program WAMP application components in different languages, head over to [Choose your Weapon](Choose your Weapon).
