@@ -8,6 +8,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [Why WAMP?](http://wamp.ws/why/)
 * [Features](Features)
 * [Roadmap](Roadmap)
+* [FAQ](FAQ)
 
 ## Getting Started
 
