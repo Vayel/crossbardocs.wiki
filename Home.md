@@ -36,6 +36,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
   * [Installation on Mac OS X](Installation on Mac OS X)
   * [Installation on Windows](Installation on Windows)
   * [Installation from Source](Installation from Source)
+  * [Installation on the RaspberryPi](Installation on the RaspberryPi)
 * [Setup in the Cloud](Setup in the Cloud)
   * [Setup on Microsoft Azure](Setup on Microsoft Azure)
   * [Setup on Amazon EC2](Setup on Amazon EC2)
