@@ -18,9 +18,8 @@ Also, PyPy [has](http://morepypy.blogspot.de/2013/10/incremental-garbage-collect
 
 Short answer: Using CPython is easier and quicker. If you don't need highest possible performance, stick with CPython.
 
-Running on PyPy has downsides as well:
+Running on PyPy will give you a *lot* more performance than CPython though. Of course there are some downsides as well:
 
 * longer startup time compared to CPython (since the JIT compiler will need to do more initial work)
 * it takes some time (seconds to minutes) until Crossbar.io reaches maximum performance (since the JIT compiler needs to warmup on the code hot-paths)
 * it might have higher memory consumption than CPython
-* 
