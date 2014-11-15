@@ -13,7 +13,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 ## Getting Started
 
 * [Quick Start](Quick Start)
-* [First Steps](First-Steps)
+* [First Steps](First Steps)
 * [Appplication Templates](Application Templates)
 
 
