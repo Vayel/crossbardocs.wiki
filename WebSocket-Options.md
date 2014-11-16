@@ -46,6 +46,7 @@ The available options are:
  * `auto_ping_timeout`: Drop the connection if the peer did not respond to a previously sent ping in this many ms (default: **null**)
  * `auto_ping_size`: Payload size for pings sent, must be between **4** and **125** (default: **null**)
  * `compression` : enable WebSocket compression - see [[WebSocket Compression]]
+ * `require_websocket_subprotocol`: require WebSocket clients to properly announce the WAMP-WebSocket subprotocols it wants to speak `(currently one or more of `wamp.2.json`, `wamp.2.msgpack`, `wamp.2.json.batched`, `wamp.2.json.batched`). If deactivated, assume `wamp.2.json` when no WebSocket subprotocol is announced. (default: **true**)
 
 ## Production Settings
 
