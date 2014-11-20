@@ -27,6 +27,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [Getting started with PHP](Getting started with PHP)
 * [Getting started with C#](Getting-started-with-CSharp)
 * [Getting started with Java](Getting-started-with-Java)
+* [Getting started with Tessel](Getting-started-with-Tessel)
 
 ### Installation
 
