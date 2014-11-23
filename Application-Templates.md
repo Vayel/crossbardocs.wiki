@@ -71,7 +71,9 @@ You can additionally use the option to create a subdirectory and to do the initi
 crossbar init --template [template-name] --appdir [name-of-subdirectory]
 ```
 
-Once you've initialized the Crossbar instance, you can start it from within the directory by
+Once you've initialized the Crossbar instance, depending on the template, you may have to do some additional, language-dependent setup for the backend component. You'll find instructions for this in the console output of the above init command.
+
+After you've finished with setup, you can start Crossbar.io it from within the directory by
 
 ```sh
 crossbar start

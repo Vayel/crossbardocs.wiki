@@ -30,32 +30,7 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 >     sudo apt-get update
 >     sudo apt-get install python-software-properties nodejs
 
-Install [AutobahnJS](https://github.com/tavendo/AutobahnJS/) and dependencies [from NPM](https://www.npmjs.org/package/autobahn):
-
-```sh
-sudo npm install -g autobahn
-```
-
-Add the following to your `.profile` (see [here](http://nodejs.org/api/modules.html#modules_loading_from_the_global_folders)):
-
-```sh
-export NODE_PATH=/usr/local/lib/node_modules
-```
-
-and do a `source ~/.profile`. 
-
-For other systems, follow the installation instructions at the [NodeJS website](http://nodejs.org/). E.g. on Windows, `NODE_PATH` usually should point to `C:\Users\oberstet\AppData\Roaming\npm\node_modules` (replacing "oberstet" with your Windows username).
-
-Once you're finished, to check the installation, open a shell and do
-
-```console
-oberstet@ubuntu1404:~$ node
-> var autobahn = require('autobahn');
-undefined
-> autobahn.version
-'0.9.3'
->
-```
+For other systems, follow the installation instructions at the [NodeJS website](http://nodejs.org/). 
 
 # Create an app
 
@@ -87,6 +62,18 @@ Application template initialized
 
 To start your node, run 'crossbar start --cbdir /home/oberstet/hello/.crossbar'
 ```
+
+# Install dependencies
+
+Now install the dependencies (really just AutobahnJS) by doing
+
+```
+npm install
+```
+
+# Adjust the Node.js path
+
+When starting a guest worker, like Node.js, Crossbar.io tries to determine the path to the executable based on the preset in the config. The string `node` which we've set works on most systems, but on some (e.g. Ubuntu), you'll have to open up `.crossbar/config.json` and replace `"executable": "node"` with `"executable": "nodejs"`.
 
 # Start the node
 
