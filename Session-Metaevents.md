@@ -72,3 +72,74 @@ To test:
    </body>
 </html>
 ```
+
+Using this Crossbar.io configuration:
+
+```json
+{
+   "controller": {
+   },
+   "workers": [
+      {
+         "type": "router",
+         "options": {
+            "pythonpath": [".."]
+         },
+         "realms": [
+            {
+               "name": "realm1",
+               "roles": [
+                  {
+                     "name": "anonymous",
+                     "permissions": [
+                        {
+                           "uri": "com.example.*",
+                           "publish": true,
+                           "subscribe": true,
+                           "call": true,
+                           "register": true
+                        }
+                     ]
+                  },
+                  {
+                     "name": "monitor",
+                     "permissions": [
+                        {
+                           "uri": "wamp.metaevent.session.*",
+                           "subscribe": true
+                        }
+                     ]
+                  }
+               ]
+            }
+         ],
+         "transports": [
+            {
+               "type": "web",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 8080
+               },
+               "paths": {
+                  "/": {
+                     "type": "static",
+                     "directory": "../web"
+                  },
+                  "ws": {
+                     "type": "websocket"
+                  }
+               }
+            }
+         ],
+         "components": [
+            {
+               "type": "class",
+               "classname": "monitor.MySessionMonitor",
+               "realm": "realm1",
+               "role": "monitor"
+            }
+         ]
+      }
+   ]
+}
+```
