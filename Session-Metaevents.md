@@ -12,7 +12,9 @@ When a **WAMP session leaves** a realm on the router, a metaevent
 
 will be generated.
 
-**Important: To receive and process these events, your component will need to have *subscribe* permission on the respective topic (see the example configuration below).**
+The WAMP session meta events are dispatched by the router to the *same realm* as the WAMP session was joining or leaving.
+
+**Important**: To receive and process these events, your component will need to have *subscribe* permission on the respective topic (see the example configuration below).
 
 ## Example
 
