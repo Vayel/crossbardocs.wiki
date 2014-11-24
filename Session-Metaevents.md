@@ -12,6 +12,8 @@ When a **WAMP session leaves** a realm on the router, a metaevent
 
 will be generated.
 
+**Important: To receive and process these events, your component will need to have *subscribe* permission on the respective topic (see the example configuration below).**
+
 ## Example
 
 Here is usage from Python:
