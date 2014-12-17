@@ -1,4 +1,4 @@
-When Crossbar.io forms part of your application, there are three approaches of starting Crossbar.io:
+When Crossbar.io forms part of your application, there are four approaches of starting Crossbar.io:
 
 1. Start Crossbar.io from a startup script
 2. Start Crossbar.io from within your application
