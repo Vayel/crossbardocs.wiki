@@ -10,6 +10,8 @@ If you want to install Crossbar.io from scratch, or run it on a different OS, se
 4. Select the found AMI. ![Add HTTP Endpoint](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/ec2_01.png)
 5. In the setup, when configuring the security group, it makes sense to add a 'Custom TCP Rule' for the 'Port Range' '8080' since the application templates that come with Crossbar are served on this port. ![Add HTTP Endpoint](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/ec2_02.png)
 
+Note: There are AMIs for all regions, so this should work no matter where you want to run you EC2 instance.
+
 ## SSH into the instance
 
 Now connect to the machine via SSH software of your choice.
