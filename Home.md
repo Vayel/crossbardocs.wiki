@@ -106,6 +106,8 @@ The following are language specific guides for application developers working wi
   - [Using Schemas](Using Schemas)
   - [[AngularJS Application Components]]
 
+* [Starting and Stopping Crossbar.io](Starting and Stopping Crossbar.io)
+
 ## Contributing
 
 Notes for developers working on the **Crossbar**.io code base (*not* application developers).
