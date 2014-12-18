@@ -9,6 +9,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [Features](Features)
 * [Roadmap](Roadmap)
 * [FAQ](FAQ)
+* [Examples](Examples)
 
 ## Getting Started
 
