@@ -130,3 +130,12 @@ Python          : 2.7.6
 UTF8 Validator  : wsaccel-0.6.2
 XOR Masker      : wsaccel-0.6.2
 ```
+
+## Installation from Source
+
+Recently, Microsoft has published a compiler package specifically for building Python binary extensions on Windows which simplifies matters a lot.
+
+1. Download and install the [compiler package](http://www.microsoft.com/en-us/download/details.aspx?id=44266).
+2. Open "Visual C++ 2008 32-bit Command Prompt" from the "Microsoft Visual C++ Compiler Package for Python 2.7" program folder
+3. Change to the `crossbar/crossbar` directory and type `pip install -e .[all]`
+
