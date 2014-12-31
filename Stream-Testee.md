@@ -32,9 +32,10 @@ Now you can connect e.g. via telnet to the host on port 9000.
 These tests were performed on 2 boxes running FreeBSD 10.1 / x86-64:
 
 ```console
-[oberstet@brummer2 ~]$ sysctl -a | egrep -i 'hw.model|hw.ncpu'
+[oberstet@brummer1 ~]$ sysctl -a | egrep -i 'hw.model|hw.ncpu|hw.physmem'
 hw.model: Intel(R) Xeon(R) CPU E3-1240 v3 @ 3.40GHz
 hw.ncpu: 8
+hw.physmem: 34276188160
 ```
 
 The boxes are networked via 10GbE.
