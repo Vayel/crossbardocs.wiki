@@ -29,6 +29,34 @@ cd test
 crossbar init --template testee
 ```
 
+This will create a Crossbar.io node configuration
+
+```json
+{
+   "workers": [
+      {
+         "type": "router",
+         "transports": [
+            {
+               "type": "websocket.testee",
+               "endpoint": {
+                  "type": "tcp",
+                  "port": 9001,
+                  "backlog": 1000
+               },
+               "options": {
+                  "compression": {
+                     "deflate": {
+                     }
+                  }
+               }
+            }
+         ]
+      }
+   ]
+}
+```
+
 Now create a file `fuzzingclient.json`:
 
 ```javascript
