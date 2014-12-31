@@ -1,6 +1,6 @@
 **Crossbar**.io has best-in-class compliance to the WebSocket protocol (RFC6455).
 
-> Compliance is testified via the [**Autobahn**](Testsuite](http://autobahn.ws/testsuite/), the [industry standard](http://autobahn.ws/testsuite/#users) WebSocket compliance testsuite which includes more than 500 automated test cases. **Crossbar**.io passed *all* tests - 100% strict. No matter what WebSocket server you use, we encourage you to run the testsuite against it and compare.
+> Compliance is testified via the [**Autobahn**Testsuite](http://autobahn.ws/testsuite/), the [industry standard](http://autobahn.ws/testsuite/#users) WebSocket compliance testsuite which includes more than 500 automated test cases. **Crossbar**.io passed *all* tests - 100% strict. No matter what WebSocket server you use, we encourage you to run the testsuite against it and compare.
 
 Protocol compliance is very important for two reasons:
 * interoperability
@@ -12,24 +12,13 @@ You don't want an evil client disturb or break your servers, or fail to serve cl
 
 ## Testing yourself
 
-**Currently unworking: see [here](https://github.com/crossbario/crossbar/issues/90)**
-
 Install the testsuite:
 
 ```
 pip install -U autobahntestsuite
 ```
 
-Create a **Crossbar**.io node with a testee configuration
-
-```
-cd $HOME
-mkdir test
-cd test
-crossbar init --template testee
-```
-
-This will create a Crossbar.io node configuration
+Create a **Crossbar**.io node with a node configuration starting a WebSocket testee transport:
 
 ```json
 {
@@ -42,7 +31,7 @@ This will create a Crossbar.io node configuration
                "endpoint": {
                   "type": "tcp",
                   "port": 9001,
-                  "backlog": 1000
+                  "backlog": 1024
                },
                "options": {
                   "compression": {
@@ -59,14 +48,14 @@ This will create a Crossbar.io node configuration
 
 Now create a file `fuzzingclient.json`:
 
-```javascript
+```json
 {
    "servers": [
                   {
+                     "agent": "Crossbar.io",
                      "url": "ws://127.0.0.1:9001"
                   }
                ],
-
    "cases": ["*"],
    "exclude-cases": [],
    "exclude-agent-cases": {}
@@ -87,15 +76,4 @@ and start the testsuite in a second terminal
 wstest -m fuzzingclient -s fuzzingclient.json
 ```
 
-Testing will take some time. It runs over 500 test cases. In the end, it'll leave HTML report files:
-
-```
-oberstet@COREI7 /c/Temp
-$ ls -la reports/servers/ | wc -l
-   1047
-oberstet@COREI7 /c/Temp
-$ ls -la reports/servers/index.html
--rw-r--r--    1 oberstet Administ   452867 Mar 19 11:02 reports/servers/index.html
-```
-
-Open the `reports/servers/index.html` overview page in your browser - click on the green "Pass" links to view the case detail reports.
+Testing will take some time. It runs over 500 test cases. In the end, it'll generate HTML report files. Open the `reports/servers/index.html` overview page in your browser - click on the green "Pass" links to view the case detail reports.
