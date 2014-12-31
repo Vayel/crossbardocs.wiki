@@ -26,10 +26,23 @@ Here is an example configuration:
 
 Now you can connect e.g. via telnet to the host on port 9000.
 
-http://stackoverflow.com/a/1824817/884770
-http://www.lenholgate.com/blog/2005/11/windows-tcpip-server-performance.html
 
 # Results
+
+These tests were performed on 2 boxes running FreeBSD 10.1 / x86-64:
+
+```console
+[oberstet@brummer2 ~]$ sysctl -a | egrep -i 'hw.model|hw.ncpu'
+hw.model: Intel(R) Xeon(R) CPU E3-1240 v3 @ 3.40GHz
+hw.ncpu: 8
+```
+
+The boxes are networked via 10GbE.
+
+## Accept Rate
+
+http://stackoverflow.com/a/1824817/884770
+http://www.lenholgate.com/blog/2005/11/windows-tcpip-server-performance.html
 
 ```
 oberstet@THINKPAD-T410S /c/Temp
@@ -188,7 +201,7 @@ bytes  bytes   bytes    secs.    10^6bits/sec
  65536  32768  32768    60.01    46675.42
 ```
 
-Over **loopback** to Crossbar.io:
+Over **loopback** to Crossbar.io / PyPy 2.4:
 
 ```console
 [oberstet@brummer1 ~]$ netperf -N -H 127.0.0.1 -t TCP_STREAM -l 10 -- -P 9000
@@ -199,4 +212,17 @@ Size   Size    Size     Time     Throughput
 bytes  bytes   bytes    secs.    10^6bits/sec
 
      0  32768  32768    10.04    11420.84
+```
+
+Over **loopback** to Crossbar.io / CPython 2.7.9:
+
+```console
+[oberstet@brummer1 ~]$ netperf -N -H 127.0.0.1 -t TCP_STREAM -l 10 -- -P 9000
+TCP STREAM TEST from 0.0.0.0 (0.0.0.0) port 9000 AF_INET to 127.0.0.1 () port 9000 AF_INET : no control : histogram : interval : dirty data : demo
+Recv   Send    Send
+Socket Socket  Message  Elapsed
+Size   Size    Size     Time     Throughput
+bytes  bytes   bytes    secs.    10^6bits/sec
+
+     0  32768  32768    10.02    10335.18
 ```
