@@ -227,3 +227,33 @@ bytes  bytes   bytes    secs.    10^6bits/sec
 
      0  32768  32768    10.02    10335.18
 ```
+
+### TCP_CRR
+
+Over **10GbE** to netserver:
+
+```console
+[oberstet@brummer2 ~]$ netperf -H 10.0.0.10 -t TCP_CRR -l 60
+TCP Connect/Request/Response TEST from 0.0.0.0 (0.0.0.0) port 0 AF_INET to 10.0.0.10 () port 0 AF_INET : histogram : interval : dirty data : demo
+Local /Remote
+Socket Size   Request  Resp.   Elapsed  Trans.
+Send   Recv   Size     Size    Time     Rate
+bytes  Bytes  bytes    bytes   secs.    per sec
+
+32768  65536  1        1       60.02    13206.10
+32768  65536
+```
+
+Over **loopback** to netserver:
+
+```console
+[oberstet@brummer1 ~]$ netperf -H 127.0.0.1 -t TCP_CRR -l 60
+TCP Connect/Request/Response TEST from 0.0.0.0 (0.0.0.0) port 0 AF_INET to 127.0.0.1 () port 0 AF_INET : histogram : interval : dirty data : demo
+Local /Remote
+Socket Size   Request  Resp.   Elapsed  Trans.
+Send   Recv   Size     Size    Time     Rate
+bytes  Bytes  bytes    bytes   secs.    per sec
+
+32768  65536  1        1       60.04    45586.91
+32768  65536
+```
