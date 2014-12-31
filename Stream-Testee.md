@@ -42,8 +42,8 @@ The boxes are networked via 10GbE.
 
 ## Accept Rate
 
-http://stackoverflow.com/a/1824817/884770
-http://www.lenholgate.com/blog/2005/11/windows-tcpip-server-performance.html
+* http://stackoverflow.com/a/1824817/884770
+* http://www.lenholgate.com/blog/2005/11/windows-tcpip-server-performance.html
 
 ```
 oberstet@THINKPAD-T410S /c/Temp
@@ -257,3 +257,8 @@ bytes  Bytes  bytes    bytes   secs.    per sec
 32768  65536  1        1       60.04    45586.91
 32768  65536
 ```
+
+# Resources
+
+* [Why is TCP accept performance so bad under Xen?](http://serverfault.com/questions/272483/why-is-tcp-accept-performance-so-bad-under-xen)
+* [Why virtualization reduces network performance](https://news.ycombinator.com/item?id=2574702)
