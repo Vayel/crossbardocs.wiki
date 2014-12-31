@@ -89,8 +89,9 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 
 ### Compliance and Performance
 
-* [WebSocket Compliance Testing](WebSocket Compliance Testing)
 * [Browser Support](Browser Support)
+* [WebSocket Compliance Testing](WebSocket Compliance Testing)
+* [Stream Testee](Stream Testee)
 
 ## Programming
 
