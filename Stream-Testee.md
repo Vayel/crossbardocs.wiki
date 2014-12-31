@@ -64,7 +64,7 @@ bytes  Bytes  bytes    bytes   secs.    per sec
 32768  65536
 ```
 
-Over **10GbE** to Crossbar.io:
+Over **10GbE** to Crossbar.io / PyPy 2.4:
 
 ```console
 [oberstet@brummer2 ~]$ netperf -N -H 10.0.0.10 -t TCP_RR -l 60 -- -P 9000
@@ -75,6 +75,20 @@ Send   Recv   Size     Size    Time     Rate
 bytes  Bytes  bytes    bytes   secs.    per sec
 
 32768  65536  1        1       60.03    20524.63
+0      0
+```
+
+Over **10GbE** to Crossbar.io / CPython 2.7.9:
+
+```console
+[oberstet@brummer2 ~]$ netperf -N -H 10.0.0.10 -t TCP_RR -l 60 -- -P 9000
+TCP REQUEST/RESPONSE TEST from 0.0.0.0 (0.0.0.0) port 9000 AF_INET to 10.0.0.10 () port 9000 AF_INET : no control : histogram : interval : dirty data : demo : first burst 0
+Local /Remote
+Socket Size   Request  Resp.   Elapsed  Trans.
+Send   Recv   Size     Size    Time     Rate
+bytes  Bytes  bytes    bytes   secs.    per sec
+
+32768  65536  1        1       60.01    13342.51
 0      0
 ```
 
@@ -92,7 +106,7 @@ bytes  Bytes  bytes    bytes   secs.    per sec
 32768  65536
 ```
 
-Over **loopback** to Crossbar.io:
+Over **loopback** to Crossbar.io / PyPy 2.4:
 
 ```console
 [oberstet@brummer1 ~]$ netperf -N -H 127.0.0.1 -t TCP_RR -l 60 -- -P 9000
@@ -103,6 +117,20 @@ Send   Recv   Size     Size    Time     Rate
 bytes  Bytes  bytes    bytes   secs.    per sec
 
 32768  65536  1        1       60.02    63572.31
+0      0
+```
+
+Over **loopback** to Crossbar.io / CPython 2.7.9:
+
+```console
+[oberstet@brummer1 ~]$ netperf -N -H 127.0.0.1 -t TCP_RR -l 60 -- -P 9000
+TCP REQUEST/RESPONSE TEST from 0.0.0.0 (0.0.0.0) port 9000 AF_INET to 127.0.0.1 () port 9000 AF_INET :                                                                            no control : histogram : interval : dirty data : demo : first burst 0
+Local /Remote
+Socket Size   Request  Resp.   Elapsed  Trans.
+Send   Recv   Size     Size    Time     Rate
+bytes  Bytes  bytes    bytes   secs.    per sec
+
+32768  65536  1        1       60.00    25266.67
 0      0
 ```
 
@@ -121,7 +149,7 @@ bytes  bytes   bytes    secs.    10^6bits/sec
  65536  32768  32768    60.00    9918.16
 ```
 
-Over **10GbE** to Crossbar.io:
+Over **10GbE** to Crossbar.io / PyPy 2.4:
 
 ```console
 [oberstet@brummer2 ~]$ netperf -N -H 10.0.0.10 -t TCP_STREAM -l 60 -- -P 9000
@@ -132,6 +160,19 @@ Size   Size    Size     Time     Throughput
 bytes  bytes   bytes    secs.    10^6bits/sec
 
      0  32768  32768    60.00    1202.82
+```
+
+Over **10GbE** to Crossbar.io / CPython 2.7.9:
+
+```console
+[oberstet@brummer2 ~]$ netperf -N -H 10.0.0.10 -t TCP_STREAM -l 60 -- -P 9000
+TCP STREAM TEST from 0.0.0.0 (0.0.0.0) port 9000 AF_INET to 10.0.0.10 () port 9000 AF_INET : no control : histogram : interval : dirty data : demo
+Recv   Send    Send
+Socket Socket  Message  Elapsed
+Size   Size    Size     Time     Throughput
+bytes  bytes   bytes    secs.    10^6bits/sec
+
+     0  32768  32768    60.02    1368.46
 ```
 
 Over **loopback** to netserver:
