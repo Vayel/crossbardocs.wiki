@@ -15,7 +15,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 
 * [Quick Start](Quick Start)
 * [First Steps](First Steps)
-* [Appplication Templates](Application Templates)
+* [Application Templates](Application Templates)
 
 
 ### Choose your Weapon
