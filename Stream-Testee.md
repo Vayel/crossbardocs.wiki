@@ -42,9 +42,7 @@ The boxes are networked via 10GbE.
 
 ## Netperf
 
-The following is a dump of performance results using [netperf](http://linux.die.net/man/1/netperf).
-
-[Here](https://gist.github.com/cgbystrom/985475) are some numbers to compare the results with.
+The following is a dump of performance results using [netperf](http://linux.die.net/man/1/netperf). [Here](https://gist.github.com/cgbystrom/985475) are some numbers to compare the results with. [Link](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/netperf_benchmark_results.png) to full picture.
 
 ![Crossbar.io raw TCP performance](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/netperf_benchmark_results.png)
 
