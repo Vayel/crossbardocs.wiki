@@ -42,6 +42,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [Setup in the Cloud](Setup in the Cloud)
   * [Setup on Microsoft Azure](Setup on Microsoft Azure)
   * [Setup on Amazon EC2](Setup on Amazon EC2)
+  * [Setup on Heroku](Setup on Heroku)
 * [Updating from the Repository](Updating from the Repository)
 
 ## Administration
