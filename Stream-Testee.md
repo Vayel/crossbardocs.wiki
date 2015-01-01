@@ -66,6 +66,8 @@ The following is a dump of performance results using [netperf](http://linux.die.
 
 [Here](https://gist.github.com/cgbystrom/985475) are some numbers to compare the results with.
 
+![Crossbar.io raw TCP performance](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/netperf_benchmark_results.png)
+
 ### TCP_RR
 
 Over **10GbE** to netserver:
