@@ -40,31 +40,11 @@ hw.physmem: 34276188160
 
 The boxes are networked via 10GbE.
 
-## Accept Rate
-
-* http://stackoverflow.com/a/1824817/884770
-* http://www.lenholgate.com/blog/2005/11/windows-tcpip-server-performance.html
-
-```
-oberstet@THINKPAD-T410S /c/Temp
-$ ./EchoServerTest.exe -server 127.0.0.1 -port 9000 -connections 60000 -connectionBatchSize 1000 -connectionBatchDelay 600 -hold -pause
-Creating 60000 connections
-1000 connections created
-2000 connections created
-...
-59000 connections created
-60000 connections created
-All connections in progress
-All connections complete in 47545ms
-60000 established. 0 failed.
-Press return to close connections
-```
-
 ## Netperf
 
-The following is a dump of performance results using [netperf](http://linux.die.net/man/1/netperf).
+The following is a dump of performance results using [netperf](http://linux.die.net/man/1/netperf). [Here](https://gist.github.com/cgbystrom/985475) are some numbers to compare the results with. [Link](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/netperf_benchmark_results.png) to full picture.
 
-[Here](https://gist.github.com/cgbystrom/985475) are some numbers to compare the results with.
+![Crossbar.io raw TCP performance](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/netperf_benchmark_results.png)
 
 ### TCP_RR
 
@@ -260,6 +240,28 @@ bytes  Bytes  bytes    bytes   secs.    per sec
 
 32768  65536  1        1       60.04    45586.91
 32768  65536
+```
+
+## Accept Rate
+
+These tests were performed on a notebook running Windows 7.
+
+* http://stackoverflow.com/a/1824817/884770
+* http://www.lenholgate.com/blog/2005/11/windows-tcpip-server-performance.html
+
+```
+oberstet@THINKPAD-T410S /c/Temp
+$ ./EchoServerTest.exe -server 127.0.0.1 -port 9000 -connections 60000 -connectionBatchSize 1000 -connectionBatchDelay 600 -hold -pause
+Creating 60000 connections
+1000 connections created
+2000 connections created
+...
+59000 connections created
+60000 connections created
+All connections in progress
+All connections complete in 47545ms
+60000 established. 0 failed.
+Press return to close connections
 ```
 
 # Resources
