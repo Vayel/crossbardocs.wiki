@@ -28,10 +28,10 @@ Installing a Crossbar.io project on Heroku is pretty straightforward once you're
 	2. git init
 	3. git add .
 	4. git commit -m "Initial commit"
-11. Create the app on Heroku: Now you should be all set to create an instance of the app: heroku create (check the output of this command, on the second line it will tell you the URL of your app - it should be something like random-heroku-assigned-name.herokuapp.com. You can also find it through your account page on Heroku)
+11. Create the app on Heroku: Now you should be all set to create an instance of the app: heroku create (NOTE: check the output of this command, on the second line it will tell you the URL of your app - it should be something like random-heroku-assigned-name.herokuapp.com. You can also find it through your account page on Heroku)
 12. Deploy: to deploy and start the app you push it using Git and Heroku should take care of the rest: git push heroku master
 13. You can check the logs of your application once it's deployed by using the logs command: heroku logs --tail
-14. Point your browser to the address that Heroku assigned to your app and you should see the Hello WAMP! page (see the hello:python template for more information). NOTE: Use http instead of https to access the page.
+14. Point your browser to the address that Heroku assigned to your app and you should see the Hello WAMP! page (see the hello:python template for more information). (NOTE: Use http instead of https to access the page.)
 
 
 ## Crossbar.io configuration
