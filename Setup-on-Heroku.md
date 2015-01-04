@@ -4,35 +4,34 @@
 Crossbar.io can be run on Heroku. Here we describe what you need to do.
 This walkthrough assumes that you have created an account on Heroku and have installed the Heroku tool belt. 
 
-To sign up for a free Heroku account go to: https://signup.heroku.com/
+To sign up for a free Heroku account go [here](https://signup.heroku.com/).
 
-Once you've created an account install the Heroku toolbelt. You can find the tool belt here: https://toolbelt.heroku.com/
+Once you've created an account install the Heroku toolbelt. You can find the tool belt [here](https://toolbelt.heroku.com/).
 
-Heroku also has very thorough walkthroughs for creating apps using a variety of languages. You can find the walkthroughs here: https://devcenter.heroku.com/start
+Heroku also has very thorough [walkthroughs](https://devcenter.heroku.com/start) for creating apps using a variety of languages.
 
 Installing a Crossbar.io project on Heroku is pretty straightforward once you're familiar with the above but here is a step by step guide in case you need some extra guidance.
 
 1. Create project folder
-2. Create virtual environment (Optional but strongly recommended): You can find out more about virtual environments here: http://docs.python-guide.org/en/latest/dev/virtualenvs/ to create a virtual environment:
-	1. Install virtual env: If you haven't already, install virtualenv through pip: pip install virtualenv
-	2. Go to your project: Open a terminal window and navigate to your project folder: cd my_project
-	3. Create the virtual environment: virtualenv venv
-	4. Activate the virtual environment: source venv/bin/activate
-3. Install Crossbar: pip install crossbar
-4. Create project (hello:python template): crossbar init --template hello:python
-6. Freeze requirements: Create a requirements file  so that Heroku knows what to install for your project: pip freeze > requirements.txt
-7. Create Procfile: Heroku uses a Procfile to determine what commands to use to start your app: echo "web: crossbar start" > Procfile
-9. Modify Config file: Heroku uses a dynamic urls and ports so you'll need to use config file like the one described in the Crossbar.io configuration below (or copy the one below). You can find your config file in the .crossbar directory of your project folder (assuming you followed the steps above)
-10. Create git repo: You deploy to Heroku via Git. If you don't have Git installed you can find out how to do so here: http://git-scm.com/book/en/v2/Getting-Started-Installing-Git. To create a git repository:
-	1. cd my_project_path
-	2. git init
-	3. git add .
-	4. git commit -m "Initial commit"
-11. Create the app on Heroku: Now you should be all set to create an instance of the app: heroku create (NOTE: check the output of this command, on the second line it will tell you the URL of your app - it should be something like random-heroku-assigned-name.herokuapp.com. You can also find it through your account page on Heroku)
-12. Deploy: to deploy and start the app you push it using Git and Heroku should take care of the rest: git push heroku master
-13. You can check the logs of your application once it's deployed by using the logs command: heroku logs --tail
-14. Point your browser to the address that Heroku assigned to your app and you should see the Hello WAMP! page (see the hello:python template for more information). (NOTE: Use http instead of https to access the page.)
-
+2. Create virtual environment (Optional but strongly recommended): You can find out more about virtual environments [here](http://docs.python-guide.org/en/latest/dev/virtualenvs/) to create a virtual environment:
+	1. Install virtual env: If you haven't already, install virtualenv through pip: `pip install virtualenv`
+	2. Go to your project: Open a terminal window and navigate to your project folder: `cd my_project`
+	3. Create the virtual environment: `virtualenv venv`
+	4. Activate the virtual environment: `source venv/bin/activate`
+3. Install Crossbar: `pip install crossbar`
+4. Create project (hello:python template): `crossbar init --template hello:python`
+6. Freeze requirements: Create a requirements file  so that Heroku knows what to install for your project: `pip freeze > requirements.txt`
+7. Create Procfile: Heroku uses a Procfile to determine what commands to use to start your app: `echo "web: crossbar start" > Procfile`
+9. Modify Config file: Heroku uses a dynamic urls and ports so you'll need to use config file like the one described in the Crossbar.io configuration below (or copy the one below). You can find your config file in the `.crossbar` directory of your project folder (assuming you followed the steps above)
+10. Create git repo: You deploy to Heroku via Git. If you don't have Git installed you can find out how to do so [here](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git). To create a git repository:
+	1. `cd my_project_path`
+	2. `git init`
+	3. `git add .`
+	4. `git commit -m "Initial commit"`
+11. Create the app on Heroku: Now you should be all set to create an instance of the app: `heroku create` (NOTE: check the output of this command, on the second line it will tell you the URL of your app - it should be something like `random-heroku-assigned-name.herokuapp.com`. You can also find it through your account page on Heroku)
+12. Deploy: to deploy and start the app you push it using Git and Heroku should take care of the rest: `git push heroku master`
+13. You can check the logs of your application once it's deployed by using the logs command: `heroku logs --tail`
+14. Point your browser to the address that Heroku assigned to your app and you should see the Hello WAMP! page (see the hello:python template for more information). (NOTE: Use `http` instead of `https` to access the page.)
 
 ## Crossbar.io configuration
 
