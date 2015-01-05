@@ -101,11 +101,13 @@ The following are language specific guides for application developers working wi
 * WAMP Programming
   - [WAMP Programming in Python](http://autobahn.ws/python/wamp/programming.html)
   - [WAMP Programming in JavaScript](http://autobahn.ws/js/programming.html)
+
 * Writing Application Components
   - [HTML5 Application Components](HTML5 Application Components)
   - [Node.js Application Components](Node.js Application Components)
   - [Python Application Components](Python Application Components)
   - [Cplusplus Application Components](Cplusplus Application Components)
+
 * Advanced Topics
   - [Database Programming with PostgreSQL](Database Programming with PostgreSQL)
   - [Session Metaevents](Session Metaevents)
