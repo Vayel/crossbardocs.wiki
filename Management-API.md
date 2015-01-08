@@ -1,10 +1,12 @@
 **Important: The management API is not (yet) officially supported. The API as described below works, but it will change in the upcoming. Do NOT use this!**
 
+> How will the API change? Currently, the API is exposed by providing a listening endpoint on the (local) Crossbar.io node where management clients connect to. In the future, the (local) Crossbar.io node will connect to an upstream management service over which then this former node, as well as other nodes in a network/cluster of Crossbar.io nodes can be managed.
+
 # Introduction
 
 The node management router running inside the *Controller* of a **Crossbar**.io node can be accessed via WAMP. The management router allows the reconfiguration of the node during operation, in addition to the initial configuration on startup via configuration file.
 
-For acces to the management router, you need to start a *Transport*:
+For access to the management router, you need to start a *Transport*:
 
 ```javascript
 {
