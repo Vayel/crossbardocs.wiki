@@ -95,7 +95,7 @@ You can find the backend code in `./hello/hello.py` (for the Python variant) and
 
 ## What now?
 
-Go to [First Steps](First Steps) to learn about the Crossbar.io command line tool or jump into one of the language specific getting starteds:
+Go to [The Command Line](The Command Line) to learn about the Crossbar.io command line tool or jump into one of the language specific getting starteds:
 
   * [Getting started with Python](Getting started with Python)
   * [Getting started with NodeJS](Getting started with NodeJS)
