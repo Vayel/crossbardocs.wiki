@@ -15,7 +15,7 @@ Over which WAMP transport an application component is connected to a router does
 
 Crossbar.io currently supports **18** WAMP transports in total:
 
-![Crossbar.io: supported WAMP Transports](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_transports_1.png)
+![Crossbar.io: supported WAMP Transports](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/gen/crossbar_transports_1.png)
 
 References:
 
@@ -27,7 +27,7 @@ References:
 
 The most common transports are the following:
 
-![Common WAMP Transports](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_transports_2.png)
+![Common WAMP Transports](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/gen/crossbar_transports_2.png)
 
 ## Web Transports
 

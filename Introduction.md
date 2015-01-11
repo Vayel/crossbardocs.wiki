@@ -6,7 +6,7 @@ WAMP libraries exist for multiple languages (currently: [JavaScript](http://auto
 
 This enables application architectures such as
 
-![Crossbar.io Node](https://github.com/crossbario/crossbar/raw/master/docs/figures/gen/crossbar_integration.png)
+![Crossbar.io Node](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/gen/crossbar_integration.png)
 
 More [Application Scenarios](Application Scenarios).
 
