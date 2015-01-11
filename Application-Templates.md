@@ -10,9 +10,9 @@ Once you've installed Crossbar, you can get a list of the available application 
 crossbar templates
 ```
 
-There are templates for various languages for which WAMP client libraries exist, and instructions for each how to get the libraries set up.
+The 'default' template sets up Crossbar.io with a WebSocket transport and a static Web server. Just doing `crossbar init` without any further arguments uses the default template.
 
-The 'Hello' demo shows both RPC and PubSub functionality. A backend offers a simple addition as a procedure to be called, and publishes a counter as a PubSub event. A HTML5 frontend, served by Crossbar's integrated Web server, calls the procedure, and subscribes to the counter event.
+The 'Hello' tempaltes show both RPC and PubSub functionality. A backend offers a simple addition as a procedure to be called, and publishes a counter as a PubSub event. A HTML5 frontend, served by Crossbar's integrated Web server, calls the procedure, and subscribes to the counter event.
 
 The backend is available for the following languages & runtimes:
 
@@ -22,6 +22,8 @@ The backend is available for the following languages & runtimes:
 * C# (using [WampSharp](https://github.com/Code-Sharp/WampSharp))
 * Erlang (using [Erwa](https://github.com/bwegh/erwa))
 * PHP (using [Thruway](https://github.com/voryx/Thruway))
+* Java (using [jawampa](https://github.com/Matthias247/jawampa))
+* JavaScript on the [Tessel](https://tessel.io/) microcontroller
 
 ## Initializing an application template
 
@@ -47,18 +49,18 @@ After you've finished with setup, you can start Crossbar.io it from within the d
 crossbar start
 ```
 
-Once Crossbar has started, with any application template which includes a HTML5 client, you can access this under `http://localhost:8080`.
+Once Crossbar has started you can access the HTML5 client under `http://localhost:8080`.
 
 
 ## Additional Examples & Demos
 
 In addition to the simple 'Hello' templates, there are [examples](https://github.com/crossbario/crossbarexamples) and [demos](https://github.com/crossbario/crossbardemo).
 
-The [examples](https://github.com/crossbario/crossbarexamples) provide working code illustrating various aspects and features of using Crossbar.io, whereas the [demos](https://github.com/crossbario/crossbardemo) are mini-applications.
+The [examples](https://github.com/crossbario/crossbarexamples) provide working code illustrating various aspects and features of using Crossbar.io, whereas the [demos](https://github.com/crossbario/crossbardemo) are mini-applications. To use the examples, just clone the repo, and do `crossbar start` in the respective folder in the repo.
 
-To use the examples, just clone the repo, and do `crossbar start` in the respective folder in the repo.
+More information can be found on the [examples page](Examples).
 
-The demos mostly illustrate PubSub functionality, and were mostly created during the development of a previous version of Crossbar.io. They require the installation of an additional Python package (`pip install crossbardemo`). Due to their heritage, these may not always provide the best guidance for how to do HTML5/WAMP applications.
+The demos mainly illustrate PubSub functionality, and were mostly created during the development of a previous version of Crossbar.io. They require the installation of an additional Python package (`pip install crossbardemo`). Due to their heritage, these may not always provide the best guidance for how to do HTML5/WAMP applications.
 
 
 
