@@ -103,42 +103,34 @@ Available Crossbar.io node templates:
 
 To start your **Crossbar**.io node:
 
-```
-cd node1
-crossbar start
+```console
+oberstet@ubuntu1404:~/mynode$ crossbar start
+2015-01-11 21:41:13+0100 [Controller   4374] Log opened.
+2015-01-11 21:41:13+0100 [Controller   4374] ==================== Crossbar.io ====================
+	
+2015-01-11 21:41:13+0100 [Controller   4374] Crossbar.io 0.9.12-2 starting
+2015-01-11 21:41:13+0100 [Controller   4374] Running on CPython using EPollReactor reactor
+2015-01-11 21:41:13+0100 [Controller   4374] Starting from node directory /home/oberstet/mynode/.crossbar
+2015-01-11 21:41:13+0100 [Controller   4374] Starting from local configuration '/home/oberstet/mynode/.crossbar/config.json'
+2015-01-11 21:41:13+0100 [Controller   4374] No WAMPlets detected in enviroment.
+2015-01-11 21:41:13+0100 [Controller   4374] Starting Router with ID 'worker1' ..
+2015-01-11 21:41:13+0100 [Controller   4374] Entering reactor event loop ...
+2015-01-11 21:41:13+0100 [Router       4383] Log opened.
+2015-01-11 21:41:14+0100 [Router       4383] Running under CPython using EPollReactor reactor
+2015-01-11 21:41:14+0100 [Router       4383] Entering event loop ..
+2015-01-11 21:41:14+0100 [Controller   4374] Router with ID 'worker1' and PID 4383 started
+2015-01-11 21:41:14+0100 [Controller   4374] Router 'worker1': realm 'realm1' started
+2015-01-11 21:41:14+0100 [Controller   4374] Router 'worker1': role 'role1' started on realm 'realm1'
+2015-01-11 21:41:14+0100 [Router       4383] Site starting on 8080
+2015-01-11 21:41:14+0100 [Controller   4374] Router 'worker1': transport 'transport1' started
+^C2015-01-11 21:41:18+0100 [Controller   4374] Received SIGINT, shutting down.
+2015-01-11 21:41:18+0100 [Controller   4374] Main loop terminated.
+...
 ```
 
 In this case, **Crossbar**.io has automatically detected the node directory by its canonical name `.crossbar` and used the configuration `.crossbar/config.json`.
 
 You can set a different node directory via the command line option `--cbdir` or via an environment variable `CROSSBAR_DIR`.
-
-When **Crossbar**.io starts, it'll give you some log output:
-
-```
-oberstet@THINKPAD-T410S ~/node1
-$ crossbar start
-2014-06-03 22:09:53+0200 [Controller   4332] Log opened.
-2014-06-03 22:09:53+0200 [Controller   4332] ============================== Crossbar.io ==============================
-
-2014-06-03 22:09:53+0200 [Controller   4332] Crossbar.io 0.9.4 starting
-2014-06-03 22:09:55+0200 [Controller   4332] Running on CPython using IOCPReactor reactor
-2014-06-03 22:09:55+0200 [Controller   4332] Starting from node directory c:\Users\oberstet\node1\.crossbar
-2014-06-03 22:09:55+0200 [Controller   4332] Starting from local configuration 'c:\Users\oberstet\node1\.crossbar\config.json'
-2014-06-03 22:09:55+0200 [Controller   4332] Warning, could not set process title (setproctitle not installed)
-2014-06-03 22:09:55+0200 [Controller   4332] Detected 2 WAMPlets in environment:
-2014-06-03 22:09:55+0200 [Controller   4332] WAMPlet votegame.backend
-2014-06-03 22:09:55+0200 [Controller   4332] WAMPlet wamplet1.component1
-2014-06-03 22:09:55+0200 [Controller   4332] Starting Router with ID 'worker1' ..
-2014-06-03 22:09:55+0200 [Router       2044] Log opened.
-2014-06-03 22:09:55+0200 [Router       2044] Warning: could not set worker process title (setproctitle not installed)
-2014-06-03 22:09:57+0200 [Router       2044] Running under CPython using IOCPReactor reactor
-2014-06-03 22:09:57+0200 [Router       2044] Entering event loop ..
-2014-06-03 22:09:57+0200 [Controller   4332] Router with ID 'worker1' and PID 2044 started
-2014-06-03 22:09:57+0200 [Router       2044] Monkey-patched MIME table (0 of 389 entries)
-2014-06-03 22:09:57+0200 [Router       2044] Site starting on 8080
-2014-06-03 22:09:57+0200 [Controller   4332] Router 'worker1': transport 'transport1' started
-...
-```
 
 Open **http://localhost:8080** in your browser. You should see a 404 page rendered by **Crossbar**.io. Which means: it works!
 
