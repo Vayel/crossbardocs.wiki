@@ -114,7 +114,7 @@ oberstet@vbox-ubuntu1310:~/hello$ crossbar start
 
 Open [`http://localhost:8080/`](http://localhost:8080/) in your browser. When you watch the browser's JavaScript console, you should see
 
-![WAMP client running in browser](https://raw.githubusercontent.com/crossbario/crossbar/master/docs/shots/hello_python.png)
+![WAMP client running in browser](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/shots/hello_python.png)
 
 **Hooray! That means: it works;)**
 
