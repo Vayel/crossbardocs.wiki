@@ -1,4 +1,4 @@
-If you want to contribute:
+If you want to contribute code to the project:
 
 ## Fork us on GitHub
 
