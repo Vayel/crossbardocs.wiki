@@ -17,43 +17,11 @@ With *static credentials*, you configure users and secrets in the Crossbar.io no
 
 With *dynamic credentials*, you specify the URI of a regular WAMP procedure in the Crossbar.io node configuration. The procedure will then be called to actually retrieve the secret for a given user at authentication time. You can use this to hook into your application's user database.
 
+## Authenticating Components
 
-## App Templates
+### JavaScript
 
-Crossbar.io comes with ready-to-run application templates, including two templates for WAMP-CRA authentication.
-
-To try WAMP-CRA with *static credential checking*, create a new empty node directory
-
-```console
-mkdir ~/mynode
-cd ~/mynode
-```
-
-initialize the template
-
-```console
-crossbar init --template authenticate:wampcra
-```
-
-start the node
-
-```console
-crossbar start
-```
-
-open [http://localhost:8080](http://localhost:8080) in your browser and watch the JavaScript and Crossbar.io log output.
-
-To try WAMP-CRA with *dynamic credential checking*, initialize the template by doing
-
-```console
-crossbar init --template authenticate:wampcradynamic
-```
-
-## JavaScript Frontend
-
-Both app templates also include an AutobahnJS frontend which authenticates via WAMP-CRA.
-
-The code in AutobahnJS looks like this (unsalted passwords):
+Here is a WAMP component written in JavaScript/AutobahnJS that authenticates via WAMP-CRA (unsalted passwords).
 
 ```javascript
 var user = "joe";
@@ -85,11 +53,9 @@ connection.onopen = function (session, details) {
 connection.open();
 ```
 
-## Python Frontend
+### Python Frontend
 
-Both app templates also include an AutobahnPython frontend which authenticates via WAMP-CRA.
-
-The code in AutobahnPython looks like this (unsalted passwords):
+Here is a WAMP component written in Python/AutobahnPython that authenticates via WAMP-CRA (unsalted passwords).
 
 ```python
 class MyFrontendComponent(wamp.ApplicationSession):
@@ -113,7 +79,11 @@ class MyFrontendComponent(wamp.ApplicationSession):
 
 ## Static Credentials
 
-With *static credentials*, you configure users and secrets in the Crossbar.io node configuration. E.g. here is part of a Crossbar.io node configuration:
+With *static credentials*, you configure users and secrets in the Crossbar.io node configuration.
+
+You can find a complete example [here](https://github.com/crossbario/crossbarexamples/tree/master/authenticate/wampcra).
+
+E.g. here is part of a Crossbar.io node configuration:
 
 ```json
 {
