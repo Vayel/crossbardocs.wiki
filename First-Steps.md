@@ -141,4 +141,4 @@ $ crossbar start
 
 Open **http://localhost:8080** in your browser. You should see a 404 page rendered by **Crossbar**.io. Which means: it works!
 
-![Crossbar.io 404 page](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/gen/shots/crossbar_404.png)
+![Crossbar.io 404 page](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/shots/crossbar_404.png)
