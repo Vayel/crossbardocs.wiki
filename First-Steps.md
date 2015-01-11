@@ -1,18 +1,24 @@
+## Quick Reference
+
+* `crossbar version`: Print Crossbar.io version
+* `crossbar init`: Initializes a new Crossbar.io node from an application template
+* `crossbar start`: Starts a Crossbar.io node
+* `crossbar stop`: Stops a Crossbar.io node
+* `crossbar restart`: Restarts a Crossbar.io node
+* `crossbar status`: Check if a Crossbar.io node is running
+* `crossbar convert`: Converts a Crossbar.io node configuration file from JSON to YAML and vice-versa
+
 ## The command line
 
 **Crossbar**.io comes as a command line tool `crossbar` which works identical across all supported platforms.
 
-To get help, type
+To get help, type `crossbar --help`:
 
 ```console
-$ crossbar --help
-```
-
-which should log 
-
-```console
+oberstet@ubuntu1404:~$ crossbar --help
 usage: crossbar [-h] [-d] [--reactor {select,poll,epoll,kqueue,iocp}]
-                {version,init,templates,start,check} ...
+                {version,init,templates,start,stop,restart,status,check,convert}
+                ...
 
 Crossbar.io - Polyglot application router - http://crossbar.io
 
@@ -23,25 +29,25 @@ optional arguments:
                         Explicit Twisted reactor selection
 
 commands:
-  {version,init,templates,start,check}
+  {version,init,templates,start,stop,restart,status,check,convert}
                         Crossbar.io command to run
     version             Print software versions.
     init                Initialize a new Crossbar.io node.
     templates           List templates available for initializing a new
                         Crossbar.io node.
     start               Start a Crossbar.io node.
+    stop                Stop a Crossbar.io node.
+    restart             Restart a Crossbar.io node.
+    status              Checks whether a Crossbar.io node is running.
     check               Check a Crossbar.io node`s local configuration file.
+    convert             Convert a Crossbar.io node`s local configuration file
+                        from JSON to YAML or vice versa.
 ```
 
-The `crossbar` tool has multiple subcommands, and you can get help on those also, e.g.
+The `crossbar` tool has multiple subcommands, and you can get help on those also, e.g. `crossbar init --help`:
 
 ```console
-$ crossbar init --help
-```
-
-which logs
-
-```console
+oberstet@ubuntu1404:~$ crossbar init --help
 usage: crossbar init [-h] [--template TEMPLATE] [--appdir APPDIR]
 
 optional arguments:
@@ -58,45 +64,40 @@ optional arguments:
 You can initialize a new node by doing:
 
 ```console
-$ crossbar init --template default --appdir node1
-```
-
-which logs
-
-```console
-Crossbar.io application directory 'node1' created
-Initializing application template 'default'
-Creating directory c:\Users\oberstet\node1\.crossbar
-Creating file      c:\Users\oberstet\node1\.crossbar\config.json
+oberstet@ubuntu1404:~$ mkdir mynode
+oberstet@ubuntu1404:~$ cd mynode
+oberstet@ubuntu1404:~/mynode$ crossbar init --template default
+Initializing application template 'default' in directory '/home/oberstet/mynode'
+Using template from '/home/oberstet/python278/lib/python2.7/site-packages/crossbar-0.9.12.post2-py2.7.egg/crossbar/templates/default'
+Creating directory /home/oberstet/mynode/.crossbar
+Creating file      /home/oberstet/mynode/.crossbar/config.json
 Application template initialized
 
-To start your node, run 'crossbar start --cbdir c:\Users\oberstet\node1\.crossbar'
-```
+To start your node, run 'crossbar start --cbdir /home/oberstet/mynode/.crossbar'
 
-In this example, `c:\Users\oberstet\node1\.crossbar` is the **Crossbar**.io *node directory*.
+```
+In this example, `/home/oberstet/mynode/.crossbar` is the **Crossbar**.io *node directory*.
 
 The initialization above was done using the default template. Node templates are a quick and easy way of creating a new node. There are additional templates besides the basic default one. Some of these create working sample application for a specific language.
 
-You can list the available templates by doing:
+You can list the available templates by running `crossbar templates`:
 
 ```console
-$ crossbar templates
-```
+oberstet@ubuntu1404:~$ crossbar templates
 
-which, at the time of writing, logs:
-
-```console
 Available Crossbar.io node templates:
 
-  hello:nodejs         A minimal NodeJS WAMP application hosted in a router and a HTML5 client.
-  default              A WAMP router speaking WebSocket plus Web server.
-  pusher               A WAMP router with a HTTP gateway for pushing events.
-  hello:cpp            A minimal C++11/AutobahnCpp WAMP application hosted in a router and a HTML5 client.
-  hello:php            A minimal PHP/Thruway WAMP application hosted in a router and a HTML5 client.
-  hello:python         A minimal Python WAMP application hosted in a router and a HTML5 client.
-  hello:erlang         A minimal Erlang/Erwa WAMP application hosted in a router and a HTML5 client.
-```
+  default          A WAMP router speaking WebSocket plus a static Web server.
+  hello:python     A minimal Python WAMP application hosted in a router and a HTML5 client.
+  hello:nodejs     A minimal NodeJS WAMP application hosted in a router and a HTML5 client.
+  hello:cpp        A minimal C++11/AutobahnCpp WAMP application hosted in a router and a HTML5 client.
+  hello:csharp     A minimal C#/WampSharp WAMP application hosted in a router and a HTML5 client.
+  hello:erlang     A minimal Erlang/Erwa WAMP application hosted in a router and a HTML5 client.
+  hello:php        A minimal PHP/Thruway WAMP application hosted in a router and a HTML5 client.
+  hello:java       A minimal Java/jawampa WAMP application hosted in a router and a HTML5 client.
+  hello:tessel     A minimal JavaScript/wamp-tessel WAMP application running on a Tessel and with a HTML5 client.
 
+```
 
 ## Starting a Node
 
