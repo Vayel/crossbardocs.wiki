@@ -1,4 +1,4 @@
-Since Windows does not have any kind of dependency package management for applications, running Crossbar.io requires installing some dependencies manually.
+Crossbar.io is a Python application, with a few additional dependencies. Since Windows does not have any kind of dependency package management for applications, running Crossbar.io requires installing some of these dependencies manually.
 
 There are two possibilities to install Crossbar.io:
 
@@ -32,7 +32,7 @@ To verify that the installation was successful, in the shell do
 crossbar version
 ```
 
-which should output:
+which should output something like:
 
 ```sh
 C:\Python27\lib\site-packages\twisted\internet\iocpreactor\reactor.py:30: UserWarning: pyOpenSSL 0.10 or newer is required for SSL support in iocpreactor. It is missing, so the reactor will not support SSL APIs. 
@@ -55,7 +55,7 @@ The initial warning is about the missing SSL support - which does not affect you
 To start exploring what Crossbar.io can do, and to get a basis for hacking your own applications, we suggest using the [application templates](Application Templates) which come with Crossbar.io. Using these, you can initialize a Crossbar.io instance which automatically starts a fully functioning (small) demo application. For example
 
 ```sh
-crossbar init --template votes:browser
+crossbar init --template hello:python
 ```
 
 and then
@@ -64,21 +64,17 @@ and then
 crossbar start
 ```
 
-will start up a Crossbar.io instance which serves the files for a small voting application at `http://localhost:8080`.
+will start up a Crossbar.io instance which serves the files for a small demo application at `http://localhost:8080`.
 
 
 ## Full Installation
 
 The full installation requires you to install more dependencies. 
 
-For convenience, we provide a bundle with binary installers for these dependencies  [here](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip). For building yourself, see [here](https://github.com/oberstet/scratchbox/wiki/Creating-Windows-Installers-for-Python-Extension-Packages).
-
-The binaries are setting up the latest **Python 2.7 32-bit** (which we recommend for both Windows 32-bit and Windows 64-bit).
-
-Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/crossbar_deps_py27_win32.zip), and then install the following **required packages**:
+The functionality is enabled by installing
 
 1. [Python](http://www.python.org/)
-2. [pip](https://pypi.python.org/pypi/pip)
+2. [pip](https://bootstrap.pypa.io/get-pip.py)
 3. [Microsoft Visual C++ 2008 Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=29)
 4. [OpenSSL](http://www.openssl.org/related/binaries.html)
 5. [cffi](https://pypi.python.org/pypi/cffi)
@@ -90,19 +86,12 @@ Download and unpack the [bundle](http://crossbar.io.s3.amazonaws.com/download/cr
 11. [psutil](https://pypi.python.org/pypi/psutil)
 12. [pywin32](http://sourceforge.net/projects/pywin32/)
 
+> Make sure to add `C:\Python27\` and `C:\Python27\Scripts` on your `PATH` after installing Python!
+
 **Optionally**, for higher performance, install:
 
 1. [wsaccel](https://pypi.python.org/pypi/wsaccel/)
 32. [ujson](https://pypi.python.org/pypi/ujson)
-
-**Optionally**, for Oracle and/or PostgreSQL integration, install:
-
-1. [cx_Oracle](http://cx-oracle.sourceforge.net/)
-2. [psycopg2](https://pypi.python.org/pypi/psycopg2/)
-
-Note that for Oracle you will need Oracle database drivers installed as well.
-
-> Make sure to add `C:\Python27\` and `C:\Python27\Scripts` on your `PATH` after installing Python!
 
 Once you have installed all the dependencies, open a Windows command shell and then install [Crossbar.io](https://pypi.python.org/pypi/crossbar/) by doing:
 
