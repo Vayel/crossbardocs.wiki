@@ -235,10 +235,16 @@ Instead of a static list of user credentials, we now simply provide the URI `com
 The procedure will be called with two arguments, the `realm` and the `authid` of the WAMP session that wants to authenticate via WAMP-CRA:
 
 ```python
-def authenticate(realm, authid):
+def authenticate(realm, authid, details):
    ## return credentials (secret + role) for user 'authid'
    return {'secret': 'mypassword', 'role': 'sales'}
 ```
+
+The arguments are:
+
+* `realm`: The realm the client wishes to join
+* `authid`: The authentication ID the client announced (e.g. username).
+* `details`: Additional information on the WAMP client that wishes to authenticate (such as transport level data, e.g. IP address or HTTP headers)
 
 The return value must be a dictionary with two mandatory attributes:
 
