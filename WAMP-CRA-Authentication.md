@@ -2,7 +2,7 @@
 
 Crossbar.io supports authenticating WAMP sessions using different mechanisms. One of those is [WAMP-Challenge-Response-Authentication](https://github.com/tavendo/WAMP/blob/master/spec/advanced.md#wamp-challenge-response-authentication), or WAMP-CRA in short.
 
-WAMP-CRA is a [challenge-response authentication](http://en.wikipedia.org/wiki/Challenge%E2%80%93response_authentication) mechnism using a secret shared between the client and server side:
+WAMP-CRA is a [challenge-response authentication](http://en.wikipedia.org/wiki/Challenge%E2%80%93response_authentication) mechanism using a secret shared between the client and server side:
 
 * The secret never travels the wire, hence WAMP-CRA can be used via non-TLS connections. Also, WAMP-CRA is protected from replay attacks.
 * WAMP-CRA also supports the use of [salted passwords](http://en.wikipedia.org/wiki/Salt_%28cryptography%29), using the [PBKDF2](http://en.wikipedia.org/wiki/PBKDF2) key derivation algorithm.
@@ -198,6 +198,8 @@ Optional attributes are all related to the (optional) pbkdf2-based password salt
 
 With *dynamic credentials*, you specify the URI of a regular WAMP procedure in the Crossbar.io node configuration. The procedure will then be called by Crossbar.io during authentication of (other) users.
 
+You can find complete examples for different languages [here](https://github.com/crossbario/crossbarexamples/tree/master/authenticate/wampcradynamic).
+
 Here is part of a Crossbar.io node configuration:
 
 ```json
@@ -289,8 +291,8 @@ class MyAuthenticator(ApplicationSession):
    @inlineCallbacks
    def onJoin(self, details):
 
-      def authenticate(realm, authid):
-         print("authenticate called: realm = '{}', authid = '{}'".format(realm, authid))
+      def authenticate(realm, authid, details):
+         print("authenticate called: realm = '{}', authid = '{}', details = '{}'".format(realm, authid, details))
 
          if authid in self.USERDB:
             return self.USERDB[authid]
