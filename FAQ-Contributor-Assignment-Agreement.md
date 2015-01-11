@@ -10,12 +10,11 @@ This document closely follows a template established by the [Harmony project](ht
 
 Contributor agreements are required by almost all open source projects which are non-trivial in scope.
 
-
 # Why do we need this agreement?
 
-Without this agreement, you issue a license to your code to anybody who uses the project as is, i.e. under the current license. 
+Without this agreement, you issue a license to your code to anybody who uses the project as is, i.e. under the current license.
 
-This means that the legal relationship which is established is between you and users of the project – but not with us as the project maintainers.
+This means that the legal relationship which is established is between you and users of the project - but not with us as the project maintainers.
 
 This brings two problems with it:
 
@@ -23,7 +22,7 @@ This brings two problems with it:
 With the assignment, Tavendo can sue on behalf of the project.
 
 2. License changes would in the majority of cases require that all contributors to the project, across the entire project history, give their explicit, written consent to the change. 
-This makes license changes pretty much impossible. If you’re interested, the case of re-licensing VLC from the GPL to the LGPL is a good [case study](http://lwn.net/Articles/525718/). 
+This makes license changes pretty much impossible. If you're interested, the case of re-licensing VLC from the GPL to the LGPL is a good [case study](http://lwn.net/Articles/525718/). 
 
 The license agreement also gives us the right to license the code commercially. This dual-licensing model was e.g. used by MySQL.
 
@@ -33,4 +32,4 @@ It does not take away any rights of open-source users of the project.
 
 The code is and remains available under the open source license applicable at the time of contribution. This open source license (the AGPL v3 at the time of writing) is not modified or limited in any way by the possibility of parallel licensing under a different license.
 
-So the dual license does not affect you as an open source user – but without the possibility for dual licensing, we would not have released Crossbar.io as open source.
+So the dual license does not affect you as an open source user - but without the possibility for dual licensing, we would not have released Crossbar.io as open source.

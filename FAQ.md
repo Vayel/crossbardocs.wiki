@@ -94,3 +94,4 @@ Crossbar.io is hosted on GitHub, so you need to be familiar with the git develop
 Additionally, before we can accept your first contribution, you need to sign a <a href="">Contributor Assignment Agreement (CAA)</a> and mail this to us.
 
 This is needed in order for the Crossbar.io project to have all necessary rights to the code, e.g. to be able to switch licenses in the future.
+
