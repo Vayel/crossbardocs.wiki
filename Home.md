@@ -59,14 +59,14 @@ Some more information about Programming in WAMP can be found under
 
 The default configuration is intended for development purposes, and is maximally permissive. 
 
-* [Configuration] covers configuring the basics of Crossbar.io, e.g. realms, transports and workers.
-* [Going to Production] covers security issues and fine-tuning of advanced options.
+* [Configuration](Configuration) covers configuring the basics of Crossbar.io, e.g. realms, transports and workers.
+* [Going to Production](Going to Production) covers security issues and fine-tuning of advanced options.
 
 ## Support
 
 For questions not covered in this documentation, your first stop should be the 
 
-[mailing list](http://www.websocket.org/quantum.html)
+[mailing list](https://groups.google.com/forum/#!forum/crossbario)
 
 or the 
 

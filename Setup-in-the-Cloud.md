@@ -15,3 +15,5 @@ We've created VM images with preinstalled Crossbar.io running on Linux and step-
 Additionally, Crossbar.io can be run on [Heroku](https://www.heroku.com/). 
 
 * [[Setup on Heroku]]
+
+![Heroku](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/Heroku_logo.png)
