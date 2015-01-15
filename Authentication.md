@@ -11,6 +11,7 @@ Crossbar.io supports authentication via:
  3. [**Cookie**](Cookie-Authentication)
  3. [**One-time-token based**](OTP-Authentication) (e.g. for Google Authenticator) 
  3. **Client TLS Certificates** *(under develeopment)*
+ 4. [**Dynamic Authentication**](Dynamic Authentication) via a custom authenticator component
  
 
 During (successful) authentication, Crossbar.io will determine an **authid** for the client connecting.
