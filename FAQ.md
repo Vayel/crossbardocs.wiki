@@ -60,7 +60,7 @@ What does Crossbar.io's open-source license mean for me when I use it for a proj
 
 The license ([AGPL v3](http://www.gnu.org/licenses/agpl-3.0.html)) does not have any effect on your application.
 
-The APGL only affects code which is joined to a AGPL licensed project, i.e. the Crossbar.io code in this case.
+The APGL only affects code which is joined to a AGPL licensed project's code.
 
 When using Crossbar.io for an application, your application code just sends and receives WAMP messages, which Crossbar.io routes. This does not join your code to the code of Crossbar.io.
 
@@ -85,13 +85,13 @@ What this means is that you cannot use Crossbar.io as the basis for developing c
 
 I want to contribute to Crossbar.io - what do I need to do?
 
-There are <a href="{{ url_for('page_contribute') }}">full instructions for how to contribute</a>.
+There are [full instructions](Contributing to the project) for how to contribute</a>.
 
 The short version:
 
 Crossbar.io is hosted on GitHub, so you need to be familiar with the git development model.
 
-Additionally, before we can accept your first contribution, you need to sign a <a href="">Contributor Assignment Agreement (CAA)</a> and mail this to us.
+Additionally, before we can accept your first contribution, you need to sign a Contributor Assignment Agreement (CAA) and mail this to us.
 
 This is needed in order for the Crossbar.io project to have all necessary rights to the code, e.g. to be able to switch licenses in the future.
 
