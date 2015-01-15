@@ -49,15 +49,51 @@ You can implement components/microservices for a WAMP/Crossbar.io application in
 * [JavaScript/Tessel](Getting-started-with-Tessel)
 
 
-
-
 ## Programming
 
+Some more information about Programming in WAMP can be found under
+
+[Programming](Programming)
 
 ## Administration
 
+The default configuration is intended for development purposes, and is maximally permissive. 
+
+* [Configuration] covers configuring the basics of Crossbar.io, e.g. realms, transports and workers.
+* [Going to Production] covers security issues and fine-tuning of advanced options.
 
 ## Support
 
+For questions not covered in this documentation, your first stop should be the 
+
+[mailing list](http://www.websocket.org/quantum.html)
+
+or the 
+
+IRC channel (freenode/autobahn) 
+
+You can also reach us on Twitter 
+
+[@crossbario](https://twitter.com/crossbario) 
+
+(though 140 characters is not the best for asking programming questions).
+
+## The WAMP ecosystem
+
+Crossbar.io is part of the wider WAMP ecosystem, which consists of client libraries for multiple languages, as well as other WAMP router implementations. For an overview see the 
+
+[WAMP implementations page](http://wamp.ws/implementations/)
+
 
 ## Contributing
+
+This is an open source project, and all kinds of contributions are highly welcome.
+
+You could:
+
+* fix & extend the documentation on the [GitHub wiki](https://github.com/crossbario/crossbar/wiki)
+* add code examples for specific features, or adapt an existing example for another language (send a pull request to the [Examples repo](https://github.com/crossbario/crossbarexamples))
+* contribute to Crossbar.io itself - see [these instructions](Contributing to the project)
+
+
+

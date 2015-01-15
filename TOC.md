@@ -23,6 +23,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [Overview](Choose your Weapon)
 * [Getting started with Python](Getting started with Python)
 * [Getting started with NodeJS](Getting started with NodeJS)
+* [Getting started with JavaScript/Browser](Getting started with JavaScript in the Browser)
 * [Getting started with C++](Getting started with Cplusplus)
 * [Getting started with Erlang](Getting started with Erlang)
 * [Getting started with PHP](Getting started with PHP)
@@ -47,7 +48,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 
 ## [Administration](Administration)
 
-### Configuration
+### [Configuration](Configuration)
 
 * [Configuration Overview](Configuration Overview)
   - [Endpoints](Endpoints)
@@ -77,7 +78,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
 * [Container Configuration](Container Configuration)
 * [Guest Configuration](Guest Configuration)
 
-### Going to Production
+### [Going to Production](Going to Production)
 
 * [Running on privileged ports](Running on privileged ports)
 * [Secure WebSocket and HTTPS](Secure WebSocket and HTTPS)
