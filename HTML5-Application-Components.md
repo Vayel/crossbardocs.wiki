@@ -125,7 +125,7 @@ $ crossbar start
 
 Now open `http://127.0.0.1:8080` in your browser in **two** tabs. In each browser tab, open the JavaScript console (hit F12) to see logging messages. Hit the "Publish" button and watch the event arrive in the other tab.
 
-![](https://raw.github.com/crossbario/crossbar/master/docs/shots/html5_minimal_example.png)
+![](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/shots/html5_minimal_example.png)
 
 > Note: By default, an event published will not be sent to the publisher, even if the latter is also subscribed. This behavior can be modified using the `exclude_me` option.
 

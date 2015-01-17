@@ -63,16 +63,16 @@ To configure Crossbar.io to enforce the above set of permissions, the following 
                {
                   "uri": "*",
                   "call": true,
-				      "register": false,
+                  "register": false,
                   "subscribe": true,
-				      "publish": false
+                  "publish": false
                },
                {
                   "uri": "com.example.frontend.*",
                   "call": true,
-                  "register": false
-				      "subscribe": true,
-				      "publish": true
+                  "register": false,
+                  "subscribe": true,
+                  "publish": true
                }
             ]
          }
@@ -262,9 +262,6 @@ Above could be used in a node configuration like this:
                   },
                   "ws": {
                      "type": "websocket",
-                     "cookie": {
-                        "database": "cookies.db"
-                     },
                      "auth": {
                         "anonymous": {
                            "role": "frontend"

@@ -9,7 +9,6 @@ Here is an example Guest process:
       {
          "type": "guest",
          "executable": "/usr/bin/env",
-         "stdout": "log",
          "options": {
             "env": {
                "inherit": false,
@@ -39,11 +38,10 @@ If `options.env.inherit` is a `list`, the values in the list specify the environ
 
 ```javascript
 {
-   "processes": [
+   "workers": [
       {
          "type": "guest",
          "executable": "/usr/bin/env",
-         "stdout": "log",
          "options": {
             "env": {
                "inherit": ["HOME", "JAVA_HOME"],

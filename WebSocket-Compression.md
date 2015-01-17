@@ -37,7 +37,7 @@ That's it.
 
 Here is how the WebSocket opening handshake will look like (Chrome as client) with further parameters set (see below):
 
-![](https://github.com/crossbario/crossbar/raw/master/docs/shots/ws_compr1.png)
+![](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/shots/ws_compr1.png)
 
 ## Compression Options
 

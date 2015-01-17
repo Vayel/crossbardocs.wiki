@@ -85,7 +85,6 @@ A *Web Transport* defines services on URL paths - the **Web Transport** allows t
       },
       "ws": {
          "type": "websocket",
-         "url": "ws://localhost:8080/ws"
       }
    }
 }
@@ -137,7 +136,6 @@ Here is an example that combines three services:
    },
    "ws": {
       "type": "websocket",
-      "url": "ws://localhost:8080/ws",
    },
    "downloads": {
       "type": "static",

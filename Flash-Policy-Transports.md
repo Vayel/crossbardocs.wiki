@@ -4,15 +4,9 @@ When using Adobe Flash to open a TCP socket, Flash will only allow the (outgoing
 
 Crossbar.io includes a *pseudo transport* for serving a Flash policy file. It is a *pseudo* transport, since in itself, it does not provide a WAMP transport, but its only purpose is to serve the Flash policy.
 
-You can try this via an application template included:
+The [Crossbar.io examples repository](https://github.com/crossbario/crossbarexamples) contains a [working example](https://github.com/crossbario/crossbarexamples/tree/master/flash) for this.
 
-```console
-$ cd ~/mynode1
-$ crossbar init --template flash
-$ crossbar start
-```
-
-When you look at the node configuration generated (`.crossbar/config.json`), you'll find:
+In the configuration (`.crossbar/config.json`), you'll find:
 
 ```json
 {

@@ -1,5 +1,7 @@
 ## Mozilla Persona
 
+> Mozilla Persona authentication is currently broken - see [issue #158](https://github.com/crossbario/crossbar/issues/158)
+
 To quote Mozilla:
 > [Persona](http://www.mozilla.org/en-US/persona/) allows you to sign in to sites using any of your existing email addresses; and if you use Yahoo! or Gmail for email, you will be able to sign in without having to create a new password.
 
@@ -99,4 +101,3 @@ var connection = new autobahn.Connection({
    onchallenge: onchallenge
 });
 ```
-You can find a complete example [here](https://github.com/crossbario/crossbar/tree/master/example/persona).

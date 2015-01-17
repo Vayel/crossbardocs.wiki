@@ -6,7 +6,7 @@ WAMP *authorization* is described [here](Authorization). This chapter is about *
 
 Crossbar.io supports authentication via:
 
- 1. [**Mozilla Persona**](Mozilla Persona)
+ 1. [**Mozilla Persona**](Mozilla Persona) (currently broken)
  2. [**WAMP Challenge-Response (WAMP-CRA)**](WAMP CRA Authentication)
  3. [**Cookie**](Cookie-Authentication)
  3. [**One-time-token based**](OTP-Authentication) (e.g. for Google Authenticator) 

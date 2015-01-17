@@ -31,7 +31,6 @@ Here is an example **Web Transport** configuration that includes a **Static Web 
       },
       "ws": {
          "type": "websocket",
-         "url": "ws://localhost:8080/ws"
       }
    }
 }
@@ -70,8 +69,7 @@ You can also put (another) **Static Web Service** on a **subpath** serving asset
       "directory": ".."
    },
    "ws": {
-      "type": "websocket",
-      "url": "ws://localhost:8080/ws",
+      "type": "websocket"
    },
    "download": {
       "type": "static",

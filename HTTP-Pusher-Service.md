@@ -13,26 +13,7 @@ The *HTTP Pusher* is a service that can be configured on a path of a Crossbar We
 ![](https://raw.githubusercontent.com/wiki/crossbario/crossbar/images/crossbar_http_push.png)
 ## Try it
 
-Create a Crossbar sample configuration and code snippets:
-
-```console
-mkdir $HOME/test1
-cd $HOME/test1
-crossbar init --template pusher
-```
-
-This will create the following files:
-
-```console
-./.crossbar
-./.crossbar/config.json
-./publish.py
-./publish_signed.py
-./README.md
-./web
-./web/autobahn.min.js
-./web/index.html
-```
+Clone the [Crossbar.io examples repository](https://github.com/crossbario/crossbarexamples), and got to the `pusher` subdirectory.
 
 Now start Crossbar:
 
@@ -71,7 +52,7 @@ client = crossbarconnect.Client("http://127.0.0.1:8080/push")
 client.publish("com.myapp.topic1", "Hello, world!", 23)
 ```
 
-The app template `pusher` from which we create a Crossbar demo node above also created two Python scripts for testing unsigned requests
+The example also contains two Python scripts for testing unsigned requests
 
 ```console
 python publish.py
