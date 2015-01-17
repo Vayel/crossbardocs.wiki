@@ -18,7 +18,7 @@ The CAA closely follows a template established by the [Harmony project](http://h
 
 ### What we need you to do:
  
-1. Download the [Individual CAA (PDF)](https://github.com/crossbario/crossbar/raw/master/docs/legal/individual_caa.pdf).
+1. Download the [Individual CAA (PDF)](https://github.com/crossbario/crossbar/raw/master/legal/individual_caa.pdf).
 
 2. Fill in the required information that identifies you and sign the CAA.
   
@@ -26,7 +26,7 @@ The CAA closely follows a template established by the [Harmony project](http://h
 
 4. Email the scan or photo to service@tavendo.de with the subject line "Crossbar.io project contributor assignment agreement"
 
-*If your write contributions as part of your work for a company, you also need to send us a [Entity CAA (PDF)](https://github.com/crossbario/crossbar/raw/master/docs/legal/entity_caa.pdf) signed by somebody responsible in the company.*
+*If your write contributions as part of your work for a company, you also need to send us a [Entity CAA (PDF)](https://github.com/crossbario/crossbar/raw/master/legal/entity_caa.pdf) signed by somebody responsible in the company.*
 
 **You only need to do this once - all future contributions are covered!**
 
