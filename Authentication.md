@@ -11,12 +11,12 @@ Crossbar.io supports authentication via:
  3. [**Cookie**](Cookie-Authentication)
  3. [**One-time-token based**](OTP-Authentication) (e.g. for Google Authenticator) 
  3. **Client TLS Certificates** *(under develeopment)*
- 4. [**Dynamic Authentication**](Dynamic Authentication) via a custom authenticator component
- 
 
 During (successful) authentication, Crossbar.io will determine an **authid** for the client connecting.
 The **authid** is then mapped to an **authrole**, and the **realm** together with the **authrole** will determine the permissions the client will have.
 
 In case of Mozilla Persona, the **authid** will be the email address of the authenticated user.
 In case of client TLS certificates, the **authid** will be the Common Name ("CN") of the certificate, most likely the fully qualified domain name of the host connecting.
+
+In addition to credentials defined in the Crossbar.io configuration, some authentications methods allow for dynamic authentication, where you define a WAMP component as the authentication handler.
 
