@@ -14,7 +14,7 @@ Crossbar.io is a Python application. In addition to Python, setup requires the P
 * Download [Python for Windows](https://www.python.org/downloads/windows/) - we recommend the latest 2.7.x 32-bit version (even on 64-bit systems).
 * Once you've installed Python, add `C:\Python27\` and `C:\Python27\Scripts` to your `PATH`
 * Download [PyWin32](http://sourceforge.net/projects/pywin32/files/pywin32/) - make sure you download the 32-bit version if you've installed a 32-bit Python (as recommended)
-* To install `pip`, download the [`get-pip` script](https://bootstrap.pypa.io/get-pip.py) and run this (works from Windows Explorer or the download dialog of your browser).
+* If you're on any Python version previous to 2.7.9, you need to install `pip`. Download the [`get-pip` script](https://bootstrap.pypa.io/get-pip.py) and run this (works from Windows Explorer or the download dialog of your browser).
 
 You now have all the dependencies for a basic Crossbar.io installation. 
 

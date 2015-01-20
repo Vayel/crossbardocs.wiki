@@ -45,6 +45,10 @@ option | description
 **`debug`** | A boolean that activates debug output for this service. (default: **false**).
 **`debug_transport_id`** | If given (e.g. `"kjmd3sBLOUnb3Fyr"`), use this fixed transport ID. (default: **null**).
 
+## Example using Autobahn|JS
+
+You can find a working example for longpolling using AutobahnJS in the [Crossbar.io examples](https://github.com/crossbario/crossbarexamples/tree/master/longpoll).
+
 ## Testing
 
 Here is how to test the *Long-Poll Service* using [curl](http://curl.haxx.se/).
@@ -118,7 +122,13 @@ curl -H "Content-Type: application/json" \
    http://127.0.0.1:8080/lp/open
 ```
 
-then **receive** WAMP messages by long-polling:
+and **subscribe** to a topic by sending a `SUBSCRIBE` message:
+
+```console
+
+```
+
+then get ready to **receive** WAMP messages by long-polling:
 
 ```console
 curl -H "Content-Type: application/json" -d "" \
@@ -133,7 +143,7 @@ curl -H "Content-Type: application/json" \
    http://127.0.0.1:8080/lp/kjmd3sBLOUnb3Fyr/send
 ```
 
-and **subscribe** to a topic by sending a `SUBSCRIBE` message:
+and **send** a message:
 
 ```console
 curl -H "Content-Type: application/json" \
