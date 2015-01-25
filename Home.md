@@ -34,11 +34,11 @@ Download the following two HTML pages (right click & save)
 * [Component 1](https://raw.githubusercontent.com/crossbario/crossbardemo/master/crossbardemo/crossbardemo/web/demo/minimal/component_01.html)
 * [Component 2](https://raw.githubusercontent.com/crossbario/crossbardemo/master/crossbardemo/crossbardemo/web/demo/minimal/component_02.html)
 
-and run them locally (double click on the file).
+and open them in your browser (double click on the file).
 
 They connect to an online demo instance of Crossbar.io. Each registers a procedure, calls a procedure on the other, subscribes to one topic, and publishes to another.
 
-Open the browser console to see the output.
+Open the browser console to see the output. Open the files in your editor to see how little code is needed.
 
 (There will be an initial registration error if more than one person tries this at the same time  - only a single component can register a procedure. The calls and subscribes will still work though.)
 
