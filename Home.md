@@ -27,6 +27,21 @@ With Crossbar.io you can develop distributed, cross-platform, polyglot applicati
 * [[Roadmap]] shows were the project is going. Many new features are coming in 2015!
 
 
+## Try out Crossbar.io in the browser - without any installation
+
+Download the following two HTML pages
+
+* [Component 1](https://raw.githubusercontent.com/crossbario/crossbardemo/master/crossbardemo/crossbardemo/web/demo/minimal/component_01.html)
+* [Component 2](https://raw.githubusercontent.com/crossbario/crossbardemo/master/crossbardemo/crossbardemo/web/demo/minimal/component_02.html)
+
+and run them locally (double click on the file).
+
+They connect to an online demo instance of Crossbar.io. Each registers a procedure, calls a procedure on the other, subscribes to one topic, and publishes to another.
+
+Open the browser console to see the output.
+
+(There may be errors if multiple people try this at the same time - only a single component can register a procedure at any time.)
+
 ## Installation Options
 
 Crossbar.io runs pretty much anywhere you can install Python. There are guides for
