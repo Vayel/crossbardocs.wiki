@@ -29,7 +29,7 @@ With Crossbar.io you can develop distributed, cross-platform, polyglot applicati
 
 ## Try out Crossbar.io in the browser - without any installation
 
-Download the following two HTML pages
+Download the following two HTML pages (right click & save)
 
 * [Component 1](https://raw.githubusercontent.com/crossbario/crossbardemo/master/crossbardemo/crossbardemo/web/demo/minimal/component_01.html)
 * [Component 2](https://raw.githubusercontent.com/crossbario/crossbardemo/master/crossbardemo/crossbardemo/web/demo/minimal/component_02.html)
@@ -40,7 +40,7 @@ They connect to an online demo instance of Crossbar.io. Each registers a procedu
 
 Open the browser console to see the output.
 
-(There may be errors if multiple people try this at the same time - only a single component can register a procedure at any time.)
+(There will be an initial registration error if more than one person tries this at the same time  - only a single component can register a procedure. The calls and subscribes will still work though.)
 
 ## Installation Options
 
