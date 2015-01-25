@@ -74,6 +74,7 @@ Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. Jump into th
      - [Mozilla Persona](Mozilla Persona)
      - [Cookie](Cookie-Authentication)
      - [OTP](OTP-Authentication)
+     - [Anonymous Authentication](Anonymous Authentication)
   - [Authorization](Authorization)
 * [Container Configuration](Container Configuration)
 * [Guest Configuration](Guest Configuration)
