@@ -36,7 +36,7 @@ Here is an example **Web Transport** configuration that includes a **Static Web 
 }
 ```
 
-This will make the subpath **/ws** into a WebSocket transport. All other paths (other than **/ws**) will serve static assets from the directory specified. The directory path can be absolute or relative to the node directory (`.crossbar`).
+This will make the subpath **/ws** into a WebSocket transport. All other paths (other than **/ws**) will serve static assets from the directory specified. The directory path can be absolute or relative to the node directory (`.crossbar`). Unless a HTML file is specified, the server will attempt to serve a file "index.html" from the specified directory.
 
 A **Static Web Service** has a couple of options you can configure using an `options` dictionary:
 
@@ -57,7 +57,7 @@ The available options are:
 
 option | description
 ---|---
-**`enable_directory_listing`** | set to `true` to enable rendering of directory listings (default: **false**)
+**`enable_directory_listing`** | set to `true` to enable rendering of directory listings (default: **false**). If a file `index.html` is present in the directory, this will render instead of the listing.
 **`mime_types`** | a dictionary of (additional) MIME types to set, e.g. `{".jgz": "text/javascript", ".svg": "image/svg+xml"}` (default: **{}**)
 
 You can also put (another) **Static Web Service** on a **subpath** serving assets from a directory and this directory can be different from the base directory of the containing **Web Transport**:
