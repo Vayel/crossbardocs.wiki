@@ -79,7 +79,13 @@ The default configuration is intended for development purposes, and is maximally
 
 ## Support
 
-For questions not covered in this documentation, your first stop should be the 
+First take a look at the 
+
+[FAQ](FAQ)
+
+since there's a chance your particular question has come up before.
+
+For new questions, your first stop should be the 
 
 [mailing list](https://groups.google.com/forum/#!forum/crossbario)
 

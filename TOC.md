@@ -125,5 +125,7 @@ Notes for developers working on the **Crossbar**.io code base (*not* application
 * [Manhole](Manhole)
 * [Management API](Management API)
 
+## Licenses
 
-[License details](License)
+* [Crossbar License](Crossbar License)
+* [Documentation License](Documentation License)
