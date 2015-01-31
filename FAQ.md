@@ -32,7 +32,7 @@ Applications developed with Crossbar.io can use any WAMP client library. This, o
 
 
 
-# Crossbar.io License
+# Licenses
 
 ## What does Crossbar.io's open-source license mean for me when I use it for a project?
 
@@ -44,7 +44,11 @@ Your code remains yours, and you can license it in whichever way you want.
 
 If you need further assurance, you can email us at service@tavendo.de for a signed letter asserting our view on the license.
 
+## What is the license for the application templates?
 
+We license all examples and other materials that you can use in creating your own applications as liberally as possible. 
+
+In the case of the application templates, these are licensed either under the BSD 2-clause license or the Apache 2.0 license. Both allow you to use the code in your own applications, irrespective of which license you are using. And yes, this includes commercial & closed source.
 
 
 # Modifying & Contributing
