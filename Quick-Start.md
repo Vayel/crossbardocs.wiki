@@ -71,7 +71,7 @@ When initializing an application template, a directory will be created with a co
 
 Here, `./.crossbar/config.json` is a configuration file for a Crossbar.io node while the other files are for the application itself.
 
-For further information about getting started with specific languages, see this [overview](Choose your weapon).
+For further information about getting started with specific languages, see this [overview](Choose your Weapon).
 
 ## Run the Application
 
