@@ -7,7 +7,7 @@ The frontend and backend components will talk with each other using all four mai
  3. publish an event to a topic
  4. subscribe to a topic to receive events
 
-We will run the whole application with **Crossbar**.io serving as a WAMP router, static Web server and Python/Autobahn application component host.
+We will run the whole application with **Crossbar**.io serving as a WAMP router, static Web server and Python/Autobahn application component host. (Python application components *can* be run by Crossbar.io, but they can equally run [completely separately](http://autobahn.ws/python/wamp/programming.html).)
 
 # Prerequisites
 
@@ -268,3 +268,6 @@ connection.onclose = function (reason, details) {
 //
 connection.open();
 ```
+
+
+For more information on Python components, see the [Autobah Python documentation](http://autobahn.ws/python/index.html).
