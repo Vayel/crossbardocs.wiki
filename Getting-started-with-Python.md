@@ -270,4 +270,4 @@ connection.open();
 ```
 
 
-For more information on Python components, see the [Autobah Python documentation](http://autobahn.ws/python/index.html).
+For more information on Python components, see the [Autobahn Python documentation](http://autobahn.ws/python/index.html).
