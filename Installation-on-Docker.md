@@ -22,7 +22,7 @@ FROM debian:jessie
 
 RUN apt-get update && apt-get -y install build-essential libssl-dev libffi-dev libreadline-dev libbz2-dev libsqli\
 te3-dev libncurses5-dev python-pip python-dev
-RUN pip install crossbar[tls,msgpack,manhole,system]
+RUN pip install crossbar[all]
 
 # This creates the default "hello world" application.
 RUN crossbar init --template hello:python --appdir /hello
