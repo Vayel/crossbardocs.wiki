@@ -11,3 +11,4 @@ In case of problems or specific installation needs, take a look at the following
 * [Installation on FreeBSD](Installation on FreeBSD)
 * [Installation on Mac OS X](Installation on Mac OS X)
 * [Installation on Windows](Installation on Windows)
+* [Installation on Docker](Installation on Docker)
