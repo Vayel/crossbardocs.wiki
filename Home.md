@@ -2,11 +2,7 @@ Welcome to the Crossbar.io documentation!
 
 This page links to content answering fundamental questions regarding Crossbar.io.
 
-The 
-
-[Table of Contents](TOC) 
-
-gives an overview of the full contents of the documentation.
+The [Table of Contents](TOC) gives an overview of the full contents of the documentation.
 
 ## What is Crossbar.io?
 
@@ -79,24 +75,13 @@ The default configuration is intended for development purposes, and is maximally
 
 ## Support
 
-First take a look at the 
-
-[FAQ](FAQ)
-
-since there's a chance your particular question has come up before.
+First take a look at the [FAQ](FAQ) since there's a chance your particular question has come up before.
 
 For new questions, your first stop should be the 
+[mailing list](https://groups.google.com/forum/#!forum/crossbario) or the IRC 
+channel (freenode/autobahn) 
 
-[mailing list](https://groups.google.com/forum/#!forum/crossbario)
-
-or the 
-
-IRC channel (freenode/autobahn) 
-
-You can also reach us on Twitter 
-
-[@crossbario](https://twitter.com/crossbario) 
-
+You can also reach us on Twitter [@crossbario](https://twitter.com/crossbario) 
 (though 140 characters is not the best for asking programming questions).
 
 ## The WAMP ecosystem
@@ -115,6 +100,3 @@ You could:
 * fix & extend the documentation on the [GitHub wiki](https://github.com/crossbario/crossbar/wiki)
 * add code examples for specific features, or adapt an existing example for another language (send a pull request to the [Examples repo](https://github.com/crossbario/crossbarexamples))
 * contribute to Crossbar.io itself - see [these instructions](Contributing to the project)
-
-
-
