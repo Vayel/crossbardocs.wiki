@@ -1,102 +1,141 @@
-Welcome to the Crossbar.io documentation!
+Welcome to the [**Crossbar**.io](http://crossbar.io) documentation. See the 
+[homepage](http://crossbar.io) if you did not.
 
-This page links to content answering fundamental questions regarding Crossbar.io.
+## How it Works
 
-The [Table of Contents](TOC) gives an overview of the full contents of the documentation.
+Learn the underlying concepts of Crossbar.io.
 
-## What is Crossbar.io?
+### Introduction
 
-Crossbar.io is a unified application router. It routes RPCs and PubSub events between application components/microservices using the Web Application Messaging Protocol (WAMP), enabling distributed, cross-platform, polyglot applications.
+Some text.
 
-The [landing page of the project website](http://crossbar.io) is the best place to get a quick overview, including some code and links to live demos.
+* [Introduction](Introduction)
+* [Application Scenarios](Application Scenarios)
+* [Crossbar.io Architecture](Architecture)
+* [Why WAMP?](http://wamp.ws/why/)
+* [Features](Features)
+* [Roadmap](Roadmap)
+* [FAQ](FAQ)
+* [Examples](Examples)
 
-You may also want to take a look at the [WAMP project page](http://wamp.ws/why) to learn more about the motivation behind the protocol.
+### Contributing
 
+Notes for developers working on the **Crossbar**.io code base (*not* application developers).
 
-## What can I do with Crossbar.io?
+* [Contributing to the project](Contributing to the project)
+* [Manhole](Manhole)
+* [Management API](Management API)
 
-With Crossbar.io you can develop distributed, cross-platform, polyglot applications with loosely coupled components/microservices. Microservices can run on anything from embedded devices to servers. All microservices can publish events, subscribe to topics, register and call procedures. 
+### Licenses
 
-* [[Application Scenarios]] shows some of the possibilities.
-* [Live Demos](https://demo.crossbar.io/) present some browser frontends (mostly focussing on PubSub)
-* [Feature List](Features) gives an overview of the capabilities, and the
-* [[Roadmap]] shows were the project is going. Many new features are coming in 2015!
+Some text.
 
+* [Crossbar License](Crossbar License)
+* [Documentation License](Documentation License)
 
-## Try out Crossbar.io in the browser - without any installation
+## How to Use
 
-Download the following two HTML pages (right click & save)
+Some text.
 
-* [Component 1](https://raw.githubusercontent.com/crossbario/crossbardemo/master/crossbardemo/crossbardemo/web/demo/minimal/component_01.html)
-* [Component 2](https://raw.githubusercontent.com/crossbario/crossbardemo/master/crossbardemo/crossbardemo/web/demo/minimal/component_02.html)
+### Getting Started
 
-and open them in your browser (double click on the file).
+Some text.
 
-They connect to an online demo instance of Crossbar.io. Each registers a procedure, calls a procedure on the other, subscribes to one topic, and publishes to another.
+#### Installation
 
-Open the browser console to see the output. Open the files in your editor to see how little code is needed.
+Some text.
 
-(There will be an initial registration error if more than one person tries this at the same time  - only a single component can register a procedure. The calls and subscribes will still work though.)
+* [Local Installation](Local Installation)
+  * [Installation on Linux](Installation on Linux)
+  * [Installation on FreeBSD](Installation on FreeBSD)
+  * [Installation on Mac OS X](Installation on Mac OS X)
+  * [Installation on Windows](Installation on Windows)
+  * [Installation from Source](Installation from Source)
+  * [Installation on the RaspberryPi](Installation on the RaspberryPi)
+* [Setup in the Cloud](Setup in the Cloud)
+  * [Setup on Microsoft Azure](Setup on Microsoft Azure)
+  * [Setup on Amazon EC2](Setup on Amazon EC2)
+  * [Setup on Heroku](Setup on Heroku)
+* [Updating from the Repository](Updating from the Repository)
 
-## Installation Options
+#### Quick Start
 
-Crossbar.io runs pretty much anywhere you can install Python. There are guides for
+Some text.
 
-* [[Local Installation]] 
-* [[Setup in the Cloud]]
-
-## Language Options
-
-You can implement components/microservices for a WAMP/Crossbar.io application in any language and platform for which a WAMP client library exists. To get you started in your language of choice, we have guides for
-
-* [Python](Getting started with Python)
-* [C++](Getting started with Cplusplus)
-* [Erlang](Getting started with Erlang)
-* [PHP](Getting started with PHP)
-* [C#](Getting-started-with-CSharp)
-* [Java](Getting-started-with-Java)
-* [JavaScript/Browser](Getting started with JavaScript in the browser)
-* [JavaScript/Node.js](Getting started with NodeJS)#
-* [JavaScript/Tessel](Getting-started-with-Tessel)
-
-
-## Programming
-
-Some more information about Programming in WAMP can be found under
-
-[Programming](Programming)
-
-## Administration
-
-The default configuration is intended for development purposes, and is maximally permissive. 
-
-* [Configuration](Configuration) covers configuring the basics of Crossbar.io, e.g. realms, transports and workers.
-* [Going to Production](Going to Production) covers security issues and fine-tuning of advanced options.
-
-## Support
-
-First take a look at the [FAQ](FAQ) since there's a chance your particular question has come up before.
-
-For new questions, your first stop should be the 
-[mailing list](https://groups.google.com/forum/#!forum/crossbario) or the IRC 
-channel (freenode/autobahn) 
-
-You can also reach us on Twitter [@crossbario](https://twitter.com/crossbario) 
-(though 140 characters is not the best for asking programming questions).
-
-## The WAMP ecosystem
-
-Crossbar.io is part of the wider WAMP ecosystem, which consists of client libraries for multiple languages, as well as other WAMP router implementations. For an overview see the 
-
-[WAMP implementations page](http://wamp.ws/implementations/)
+* [Quick Start](Quick Start)
+* [The Command Line](The Command Line)
+* [Application Templates](Application Templates)
 
 
-## Contributing
+### Programming
 
-This is an open source project, and all kinds of contributions are highly welcome.
+Some text.
 
-You could:
+* [Overview](Choose your Weapon)
+* [Getting started with Python](Getting started with Python)
+* [Getting started with NodeJS](Getting started with NodeJS)
+* [Getting started with JavaScript/Browser](Getting started with JavaScript in the Browser)
+* [Getting started with C++](Getting started with Cplusplus)
+* [Getting started with Erlang](Getting started with Erlang)
+* [Getting started with PHP](Getting started with PHP)
+* [Getting started with C#](Getting-started-with-CSharp)
+* [Getting started with Java](Getting-started-with-Java)
+* [Getting started with Tessel](Getting-started-with-Tessel)
 
-* fix & extend the documentation on the [GitHub wiki](https://github.com/crossbario/crossbar/wiki)
-* add code examples for specific features, or adapt an existing example for another language (send a pull request to the [Examples repo](https://github.com/crossbario/crossbarexamples))
-* contribute to Crossbar.io itself - see [these instructions](Contributing to the project)
+### [Administration](Administration)
+
+Some text.
+
+#### [Configuration](Configuration)
+
+Some text.
+
+* [Configuration Overview](Configuration Overview)
+  - [Endpoints](Endpoints)
+  - [Native Worker Shared Options](Native Worker Shared Options)
+  - [Process Enviroments](Process Environments)
+* [Router Configuration](Router Configuration)
+  - [Router Realms](Router Realms)
+  - [Router Transports](Router Transports)
+     - [WebSocket Transports](WebSocket Transports)
+     - [RawSocket Transports](RawSocket Transports)
+     - [Web Transports and Services](Web Transports and Services)
+        - [Static Web Service](Static Web Service)
+        - [Web Redirection Service](Web Redirection Service)
+        - [JSON Value Service](JSON Value Service)
+        - [CGI Script Service](CGI Script Service)
+        - [WSGI Host Service](WSGI Host Service)
+        - [WAMP Long-Poll Service](WAMP Long-Poll Service)
+        - [HTTP Pusher Service](HTTP Pusher Service)
+     - [Flash Policy Transports](Flash-Policy-Transports)
+  - [Router Components](Router Components)
+  - [Authentication](Authentication)
+     - [WAMP CRA (Challenge-Response Authentication)](WAMP CRA Authentication)
+     - [Mozilla Persona](Mozilla Persona)
+     - [Cookie](Cookie-Authentication)
+     - [OTP](OTP-Authentication)
+     - [Anonymous Authentication](Anonymous Authentication)
+  - [Authorization](Authorization)
+* [Container Configuration](Container Configuration)
+* [Guest Configuration](Guest Configuration)
+
+#### [Going to Production](Going to Production)
+
+Some text.
+
+* [Running on privileged ports](Running on privileged ports)
+* [Secure WebSocket and HTTPS](Secure WebSocket and HTTPS)
+* [WebSocket Options](WebSocket Options)
+* [WebSocket Compression](WebSocket Compression)
+* [Automatic startup and restart](Automatic startup and restart)
+* [Network Tuning](Network Tuning)
+* [Reverse Proxies](Reverse Proxies)
+* [SSL/TLS Interception Proxies](SSL-TLS-Interception-Proxies)
+
+#### Compliance and Performance
+
+Some text.
+
+* [Browser Support](Browser Support)
+* [WebSocket Compliance Testing](WebSocket Compliance Testing)
+* [Stream Testee](Stream Testee)
